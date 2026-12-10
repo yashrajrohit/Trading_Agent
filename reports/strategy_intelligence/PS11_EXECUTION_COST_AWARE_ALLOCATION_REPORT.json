@@ -1,0 +1,21 @@
+{
+  "report_id": "PS11CST_69B732F9A6",
+  "start_date": "2026-01-01",
+  "end_date": "2026-10-30",
+  "gross_allocation_return_pct": -3.14,
+  "net_after_tx_return_pct": -3.16,
+  "net_after_conservative_slip_pct": -3.2,
+  "capacity_constrained_return_pct": -3.16,
+  "liquidity_aware_return_pct": -3.19,
+  "combined_cost_aware_return_pct": -3.16,
+  "equal_weight_net_return_pct": -3.2,
+  "high_turnover_warning_strategies": [
+    "pullback"
+  ],
+  "cost_erosion_pct": 0.06,
+  "notes": [
+    "Integrates PS-10 statutory NSE cash-equity charges (~11-16 bps baseline) & conservative 20 bps slippage sensitivity.",
+    "Cost-aware allocation reduces turnover churn vs unconstrained adaptive rotation."
+  ],
+  "created_at_utc": "2026-11-11T19:52:58.296851+00:00"
+}

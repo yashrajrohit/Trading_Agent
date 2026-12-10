@@ -1,0 +1,2193 @@
+{
+  "analysis_id": "PS10LIQ_F5BAE69666",
+  "as_of_date": "2026-11-06",
+  "lookback_sessions": 20,
+  "safe_participation_cap_pct": 5.0,
+  "symbols_evaluated": 50,
+  "tier_counts": {
+    "HIGH_LIQUIDITY": 49,
+    "INSUFFICIENT_DATA": 1
+  },
+  "items": [
+    {
+      "symbol": "ADANIENT.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 2745.8,
+      "adv_shares": 1353371.3,
+      "median_daily_volume": 1240723.0,
+      "adv_value_inr": 3532478255.23,
+      "median_daily_value_inr": 3375943904.95,
+      "volume_volatility_cv": 0.4008,
+      "annualized_price_vol_pct": 33.2656,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 176623912.76,
+      "max_5d_capacity_inr_at_cap": 883119563.8,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 13533.7,
+          "max_daily_inr": 35324782.55,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 27067.4,
+          "max_daily_inr": 70649565.1,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 67668.6,
+          "max_daily_inr": 176623912.76,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 135337.1,
+          "max_daily_inr": 353247825.52,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 203005.7,
+          "max_daily_inr": 529871738.28,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "ADANIPORTS.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1936.6,
+      "adv_shares": 3668453.55,
+      "median_daily_volume": 2482926.0,
+      "adv_value_inr": 6625536887.42,
+      "median_daily_value_inr": 4424675205.17,
+      "volume_volatility_cv": 0.7784,
+      "annualized_price_vol_pct": 31.3262,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 331276844.37,
+      "max_5d_capacity_inr_at_cap": 1656384221.85,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 36684.5,
+          "max_daily_inr": 66255368.87,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 73369.1,
+          "max_daily_inr": 132510737.75,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 183422.7,
+          "max_daily_inr": 331276844.37,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 366845.4,
+          "max_daily_inr": 662553688.74,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 550268.0,
+          "max_daily_inr": 993830533.11,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "APOLLOHOSP.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 8446.0,
+      "adv_shares": 595560.15,
+      "median_daily_volume": 488616.5,
+      "adv_value_inr": 4798304593.27,
+      "median_daily_value_inr": 3870040400.0,
+      "volume_volatility_cv": 0.5174,
+      "annualized_price_vol_pct": 30.0923,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 239915229.66,
+      "max_5d_capacity_inr_at_cap": 1199576148.3,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 5955.6,
+          "max_daily_inr": 47983045.93,
+          "days_to_execute_sample_order": 0.002
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 11911.2,
+          "max_daily_inr": 95966091.87,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 29778.0,
+          "max_daily_inr": 239915229.66,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 59556.0,
+          "max_daily_inr": 479830459.33,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 89334.0,
+          "max_daily_inr": 719745688.99,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "ASIANPAINT.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 2546.0,
+      "adv_shares": 997485.0,
+      "median_daily_volume": 834734.0,
+      "adv_value_inr": 2367161635.98,
+      "median_daily_value_inr": 1943640838.0,
+      "volume_volatility_cv": 0.6385,
+      "annualized_price_vol_pct": 26.0711,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 118358081.8,
+      "max_5d_capacity_inr_at_cap": 591790409.0,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 9974.9,
+          "max_daily_inr": 23671616.36,
+          "days_to_execute_sample_order": 0.004
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 19949.7,
+          "max_daily_inr": 47343232.72,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 49874.2,
+          "max_daily_inr": 118358081.8,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 99748.5,
+          "max_daily_inr": 236716163.6,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 149622.8,
+          "max_daily_inr": 355074245.4,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "AXISBANK.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1322.9,
+      "adv_shares": 7005314.5,
+      "median_daily_volume": 7236591.5,
+      "adv_value_inr": 8739012309.87,
+      "median_daily_value_inr": 9001998625.58,
+      "volume_volatility_cv": 0.3858,
+      "annualized_price_vol_pct": 29.0121,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 436950615.49,
+      "max_5d_capacity_inr_at_cap": 2184753077.45,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 70053.1,
+          "max_daily_inr": 87390123.1,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 140106.3,
+          "max_daily_inr": 174780246.2,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 350265.7,
+          "max_daily_inr": 436950615.49,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 700531.5,
+          "max_daily_inr": 873901230.99,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 1050797.2,
+          "max_daily_inr": 1310851846.48,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "BAJAJ-AUTO.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 10900.0,
+      "adv_shares": 333109.35,
+      "median_daily_volume": 292521.5,
+      "adv_value_inr": 3465851084.65,
+      "median_daily_value_inr": 3005124957.5,
+      "volume_volatility_cv": 0.5739,
+      "annualized_price_vol_pct": 22.9059,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 173292554.23,
+      "max_5d_capacity_inr_at_cap": 866462771.15,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 3331.1,
+          "max_daily_inr": 34658510.85,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 6662.2,
+          "max_daily_inr": 69317021.69,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 16655.5,
+          "max_daily_inr": 173292554.23,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 33310.9,
+          "max_daily_inr": 346585108.47,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 49966.4,
+          "max_daily_inr": 519877662.7,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "BAJAJFINSV.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1864.7,
+      "adv_shares": 1167817.8,
+      "median_daily_volume": 1105377.5,
+      "adv_value_inr": 2003265000.64,
+      "median_daily_value_inr": 1872901957.5,
+      "volume_volatility_cv": 0.3981,
+      "annualized_price_vol_pct": 25.9264,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 100163250.03,
+      "max_5d_capacity_inr_at_cap": 500816250.15,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 11678.2,
+          "max_daily_inr": 20032650.01,
+          "days_to_execute_sample_order": 0.005
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 23356.4,
+          "max_daily_inr": 40065300.01,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 58390.9,
+          "max_daily_inr": 100163250.03,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 116781.8,
+          "max_daily_inr": 200326500.06,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 175172.7,
+          "max_daily_inr": 300489750.1,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1087.75,
+      "adv_shares": 9546560.4,
+      "median_daily_volume": 7747542.0,
+      "adv_value_inr": 9327283696.07,
+      "median_daily_value_inr": 7550054347.23,
+      "volume_volatility_cv": 0.6078,
+      "annualized_price_vol_pct": 39.5537,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 466364184.8,
+      "max_5d_capacity_inr_at_cap": 2331820924.0,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 95465.6,
+          "max_daily_inr": 93272836.96,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 190931.2,
+          "max_daily_inr": 186545673.92,
+          "days_to_execute_sample_order": 0.0
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 477328.0,
+          "max_daily_inr": 466364184.8,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 954656.0,
+          "max_daily_inr": 932728369.61,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 1431984.1,
+          "max_daily_inr": 1399092554.41,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "BEL.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 396.0,
+      "adv_shares": 10978224.55,
+      "median_daily_volume": 9161094.5,
+      "adv_value_inr": 4145265370.76,
+      "median_daily_value_inr": 3479371963.03,
+      "volume_volatility_cv": 0.3844,
+      "annualized_price_vol_pct": 24.7094,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 207263268.54,
+      "max_5d_capacity_inr_at_cap": 1036316342.7,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 109782.2,
+          "max_daily_inr": 41452653.71,
+          "days_to_execute_sample_order": 0.002
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 219564.5,
+          "max_daily_inr": 82905307.42,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 548911.2,
+          "max_daily_inr": 207263268.54,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 1097822.5,
+          "max_daily_inr": 414526537.08,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 1646733.7,
+          "max_daily_inr": 621789805.61,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "BHARTIARTL.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 2107.2,
+      "adv_shares": 10220241.3,
+      "median_daily_volume": 9373754.5,
+      "adv_value_inr": 19949810391.49,
+      "median_daily_value_inr": 17826777199.75,
+      "volume_volatility_cv": 0.5468,
+      "annualized_price_vol_pct": 26.6755,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 997490519.57,
+      "max_5d_capacity_inr_at_cap": 4987452597.85,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 102202.4,
+          "max_daily_inr": 199498103.91,
+          "days_to_execute_sample_order": 0.0
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 204404.8,
+          "max_daily_inr": 398996207.83,
+          "days_to_execute_sample_order": 0.0
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 511012.1,
+          "max_daily_inr": 997490519.57,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 1022024.1,
+          "max_daily_inr": 1994981039.15,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 1533036.2,
+          "max_daily_inr": 2992471558.72,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "BPCL.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 319.9,
+      "adv_shares": 5280532.0,
+      "median_daily_volume": 3646605.5,
+      "adv_value_inr": 1564482520.53,
+      "median_daily_value_inr": 1085084549.87,
+      "volume_volatility_cv": 0.837,
+      "annualized_price_vol_pct": 29.9511,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 78224126.03,
+      "max_5d_capacity_inr_at_cap": 391120630.15,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 52805.3,
+          "max_daily_inr": 15644825.21,
+          "days_to_execute_sample_order": 0.006
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 105610.6,
+          "max_daily_inr": 31289650.41,
+          "days_to_execute_sample_order": 0.003
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 264026.6,
+          "max_daily_inr": 78224126.03,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 528053.2,
+          "max_daily_inr": 156448252.05,
+          "days_to_execute_sample_order": 0.001
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 792079.8,
+          "max_daily_inr": 234672378.08,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "BRITANNIA.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 4785.0,
+      "adv_shares": 261486.25,
+      "median_daily_volume": 251601.5,
+      "adv_value_inr": 1244174860.44,
+      "median_daily_value_inr": 1165907259.79,
+      "volume_volatility_cv": 0.5128,
+      "annualized_price_vol_pct": 33.9264,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 62208743.02,
+      "max_5d_capacity_inr_at_cap": 311043715.1,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 2614.9,
+          "max_daily_inr": 12441748.6,
+          "days_to_execute_sample_order": 0.008
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 5229.7,
+          "max_daily_inr": 24883497.21,
+          "days_to_execute_sample_order": 0.004
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 13074.3,
+          "max_daily_inr": 62208743.02,
+          "days_to_execute_sample_order": 0.002
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 26148.6,
+          "max_daily_inr": 124417486.04,
+          "days_to_execute_sample_order": 0.001
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 39222.9,
+          "max_daily_inr": 186626229.07,
+          "days_to_execute_sample_order": 0.001
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "CIPLA.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1411.0,
+      "adv_shares": 1301073.8,
+      "median_daily_volume": 1280634.0,
+      "adv_value_inr": 1765134743.54,
+      "median_daily_value_inr": 1746645294.33,
+      "volume_volatility_cv": 0.5694,
+      "annualized_price_vol_pct": 12.3797,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 88256737.18,
+      "max_5d_capacity_inr_at_cap": 441283685.9,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 13010.7,
+          "max_daily_inr": 17651347.44,
+          "days_to_execute_sample_order": 0.005
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 26021.5,
+          "max_daily_inr": 35302694.87,
+          "days_to_execute_sample_order": 0.003
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 65053.7,
+          "max_daily_inr": 88256737.18,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 130107.4,
+          "max_daily_inr": 176513474.35,
+          "days_to_execute_sample_order": 0.001
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 195161.1,
+          "max_daily_inr": 264770211.53,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "COALINDIA.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 400.0,
+      "adv_shares": 7631252.95,
+      "median_daily_volume": 6082044.5,
+      "adv_value_inr": 3068782597.15,
+      "median_daily_value_inr": 2440483608.49,
+      "volume_volatility_cv": 0.5743,
+      "annualized_price_vol_pct": 27.8553,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 153439129.86,
+      "max_5d_capacity_inr_at_cap": 767195649.3,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 76312.5,
+          "max_daily_inr": 30687825.97,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 152625.1,
+          "max_daily_inr": 61375651.94,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 381562.6,
+          "max_daily_inr": 153439129.86,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 763125.3,
+          "max_daily_inr": 306878259.71,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 1144687.9,
+          "max_daily_inr": 460317389.57,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "DRREDDY.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1373.0,
+      "adv_shares": 2217982.65,
+      "median_daily_volume": 1792771.0,
+      "adv_value_inr": 2874441048.31,
+      "median_daily_value_inr": 2415130704.0,
+      "volume_volatility_cv": 0.8552,
+      "annualized_price_vol_pct": 28.4436,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 143722052.42,
+      "max_5d_capacity_inr_at_cap": 718610262.1,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 22179.8,
+          "max_daily_inr": 28744410.48,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 44359.7,
+          "max_daily_inr": 57488820.97,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 110899.1,
+          "max_daily_inr": 143722052.42,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 221798.3,
+          "max_daily_inr": 287444104.83,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 332697.4,
+          "max_daily_inr": 431166157.25,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "EICHERMOT.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 7669.5,
+      "adv_shares": 439716.85,
+      "median_daily_volume": 394036.5,
+      "adv_value_inr": 3203309599.75,
+      "median_daily_value_inr": 2841296060.5,
+      "volume_volatility_cv": 0.3358,
+      "annualized_price_vol_pct": 24.5027,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 160165479.99,
+      "max_5d_capacity_inr_at_cap": 800827399.95,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 4397.2,
+          "max_daily_inr": 32033096.0,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 8794.3,
+          "max_daily_inr": 64066192.0,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 21985.8,
+          "max_daily_inr": 160165479.99,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 43971.7,
+          "max_daily_inr": 320330959.98,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 65957.5,
+          "max_daily_inr": 480496439.96,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "GRASIM.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 3227.0,
+      "adv_shares": 468392.5,
+      "median_daily_volume": 328385.0,
+      "adv_value_inr": 1418799565.88,
+      "median_daily_value_inr": 949382326.39,
+      "volume_volatility_cv": 0.6377,
+      "annualized_price_vol_pct": 21.3012,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 70939978.29,
+      "max_5d_capacity_inr_at_cap": 354699891.45,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 4683.9,
+          "max_daily_inr": 14187995.66,
+          "days_to_execute_sample_order": 0.007
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 9367.9,
+          "max_daily_inr": 28375991.32,
+          "days_to_execute_sample_order": 0.003
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 23419.6,
+          "max_daily_inr": 70939978.29,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 46839.2,
+          "max_daily_inr": 141879956.59,
+          "days_to_execute_sample_order": 0.001
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 70258.9,
+          "max_daily_inr": 212819934.88,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "HCLTECH.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1440.0,
+      "adv_shares": 4975704.6,
+      "median_daily_volume": 3883736.5,
+      "adv_value_inr": 6827445774.87,
+      "median_daily_value_inr": 5454629499.11,
+      "volume_volatility_cv": 0.8804,
+      "annualized_price_vol_pct": 35.2552,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 341372288.74,
+      "max_5d_capacity_inr_at_cap": 1706861443.7,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 49757.0,
+          "max_daily_inr": 68274457.75,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 99514.1,
+          "max_daily_inr": 136548915.5,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 248785.2,
+          "max_daily_inr": 341372288.74,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 497570.5,
+          "max_daily_inr": 682744577.49,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 746355.7,
+          "max_daily_inr": 1024116866.23,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 788.25,
+      "adv_shares": 34209883.4,
+      "median_daily_volume": 28735554.0,
+      "adv_value_inr": 24639350406.66,
+      "median_daily_value_inr": 20322575669.86,
+      "volume_volatility_cv": 0.4854,
+      "annualized_price_vol_pct": 27.7003,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 1231967520.33,
+      "max_5d_capacity_inr_at_cap": 6159837601.65,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 342098.8,
+          "max_daily_inr": 246393504.07,
+          "days_to_execute_sample_order": 0.0
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 684197.7,
+          "max_daily_inr": 492787008.13,
+          "days_to_execute_sample_order": 0.0
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 1710494.2,
+          "max_daily_inr": 1231967520.33,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 3420988.3,
+          "max_daily_inr": 2463935040.67,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 5131482.5,
+          "max_daily_inr": 3695902561.0,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "HDFCLIFE.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 565.3,
+      "adv_shares": 2331631.9,
+      "median_daily_volume": 1982700.5,
+      "adv_value_inr": 1260169463.13,
+      "median_daily_value_inr": 1071799744.15,
+      "volume_volatility_cv": 0.5611,
+      "annualized_price_vol_pct": 25.1167,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 63008473.16,
+      "max_5d_capacity_inr_at_cap": 315042365.8,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 23316.3,
+          "max_daily_inr": 12601694.63,
+          "days_to_execute_sample_order": 0.008
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 46632.6,
+          "max_daily_inr": 25203389.26,
+          "days_to_execute_sample_order": 0.004
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 116581.6,
+          "max_daily_inr": 63008473.16,
+          "days_to_execute_sample_order": 0.002
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 233163.2,
+          "max_daily_inr": 126016946.31,
+          "days_to_execute_sample_order": 0.001
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 349744.8,
+          "max_daily_inr": 189025419.47,
+          "days_to_execute_sample_order": 0.001
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "HEROMOTOCO.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 5513.0,
+      "adv_shares": 567301.55,
+      "median_daily_volume": 538225.5,
+      "adv_value_inr": 2958031983.6,
+      "median_daily_value_inr": 2743131546.75,
+      "volume_volatility_cv": 0.3683,
+      "annualized_price_vol_pct": 28.4524,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 147901599.18,
+      "max_5d_capacity_inr_at_cap": 739507995.9,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 5673.0,
+          "max_daily_inr": 29580319.84,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 11346.0,
+          "max_daily_inr": 59160639.67,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 28365.1,
+          "max_daily_inr": 147901599.18,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 56730.2,
+          "max_daily_inr": 295803198.36,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 85095.2,
+          "max_daily_inr": 443704797.54,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "HINDALCO.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 958.4,
+      "adv_shares": 4540633.0,
+      "median_daily_volume": 3698455.0,
+      "adv_value_inr": 4120277809.0,
+      "median_daily_value_inr": 3285940209.75,
+      "volume_volatility_cv": 0.5461,
+      "annualized_price_vol_pct": 24.9283,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 206013890.45,
+      "max_5d_capacity_inr_at_cap": 1030069452.25,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 45406.3,
+          "max_daily_inr": 41202778.09,
+          "days_to_execute_sample_order": 0.002
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 90812.7,
+          "max_daily_inr": 82405556.18,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 227031.7,
+          "max_daily_inr": 206013890.45,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 454063.3,
+          "max_daily_inr": 412027780.9,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 681094.9,
+          "max_daily_inr": 618041671.35,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "HINDUNILVR.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1998.4,
+      "adv_shares": 1704734.1,
+      "median_daily_volume": 1304606.5,
+      "adv_value_inr": 3194563596.4,
+      "median_daily_value_inr": 2451845984.68,
+      "volume_volatility_cv": 0.5528,
+      "annualized_price_vol_pct": 23.4503,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 159728179.82,
+      "max_5d_capacity_inr_at_cap": 798640899.1,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 17047.3,
+          "max_daily_inr": 31945635.96,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 34094.7,
+          "max_daily_inr": 63891271.93,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 85236.7,
+          "max_daily_inr": 159728179.82,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 170473.4,
+          "max_daily_inr": 319456359.64,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 255710.1,
+          "max_daily_inr": 479184539.46,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1571.2,
+      "adv_shares": 15127429.5,
+      "median_daily_volume": 11563341.0,
+      "adv_value_inr": 21587186221.3,
+      "median_daily_value_inr": 16077706446.82,
+      "volume_volatility_cv": 0.635,
+      "annualized_price_vol_pct": 31.9472,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 1079359311.07,
+      "max_5d_capacity_inr_at_cap": 5396796555.35,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 151274.3,
+          "max_daily_inr": 215871862.21,
+          "days_to_execute_sample_order": 0.0
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 302548.6,
+          "max_daily_inr": 431743724.43,
+          "days_to_execute_sample_order": 0.0
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 756371.5,
+          "max_daily_inr": 1079359311.07,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 1512743.0,
+          "max_daily_inr": 2158718622.13,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 2269114.4,
+          "max_daily_inr": 3238077933.2,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "INDUSINDBK.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 910.25,
+      "adv_shares": 2915325.9,
+      "median_daily_volume": 2012004.0,
+      "adv_value_inr": 2541570238.03,
+      "median_daily_value_inr": 1715239586.0,
+      "volume_volatility_cv": 0.7136,
+      "annualized_price_vol_pct": 33.6936,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 127078511.9,
+      "max_5d_capacity_inr_at_cap": 635392559.5,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 29153.3,
+          "max_daily_inr": 25415702.38,
+          "days_to_execute_sample_order": 0.004
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 58306.5,
+          "max_daily_inr": 50831404.76,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 145766.3,
+          "max_daily_inr": 127078511.9,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 291532.6,
+          "max_daily_inr": 254157023.8,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 437298.9,
+          "max_daily_inr": 381235535.7,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "INFY.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1181.4,
+      "adv_shares": 16846310.4,
+      "median_daily_volume": 15468779.0,
+      "adv_value_inr": 19122343908.46,
+      "median_daily_value_inr": 17668120283.05,
+      "volume_volatility_cv": 0.376,
+      "annualized_price_vol_pct": 38.6028,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 956117195.42,
+      "max_5d_capacity_inr_at_cap": 4780585977.1,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 168463.1,
+          "max_daily_inr": 191223439.08,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 336926.2,
+          "max_daily_inr": 382446878.17,
+          "days_to_execute_sample_order": 0.0
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 842315.5,
+          "max_daily_inr": 956117195.42,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 1684631.0,
+          "max_daily_inr": 1912234390.85,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 2526946.6,
+          "max_daily_inr": 2868351586.27,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "ITC.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 283.15,
+      "adv_shares": 20240742.45,
+      "median_daily_volume": 17352299.0,
+      "adv_value_inr": 5399749540.84,
+      "median_daily_value_inr": 4691607409.06,
+      "volume_volatility_cv": 0.3895,
+      "annualized_price_vol_pct": 21.6287,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 269987477.04,
+      "max_5d_capacity_inr_at_cap": 1349937385.2,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 202407.4,
+          "max_daily_inr": 53997495.41,
+          "days_to_execute_sample_order": 0.002
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 404814.8,
+          "max_daily_inr": 107994990.82,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 1012037.1,
+          "max_daily_inr": 269987477.04,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 2024074.2,
+          "max_daily_inr": 539974954.08,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 3036111.4,
+          "max_daily_inr": 809962431.13,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "JSWSTEEL.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1357.1,
+      "adv_shares": 2174284.3,
+      "median_daily_volume": 2268560.0,
+      "adv_value_inr": 2740209092.66,
+      "median_daily_value_inr": 2768309127.37,
+      "volume_volatility_cv": 0.4366,
+      "annualized_price_vol_pct": 33.7826,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 137010454.63,
+      "max_5d_capacity_inr_at_cap": 685052273.15,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 21742.8,
+          "max_daily_inr": 27402090.93,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 43485.7,
+          "max_daily_inr": 54804181.85,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 108714.2,
+          "max_daily_inr": 137010454.63,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 217428.4,
+          "max_daily_inr": 274020909.27,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 326142.6,
+          "max_daily_inr": 411031363.9,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "KOTAKBANK.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 480.0,
+      "adv_shares": 23268787.5,
+      "median_daily_volume": 21606543.0,
+      "adv_value_inr": 10467841092.27,
+      "median_daily_value_inr": 9914954239.27,
+      "volume_volatility_cv": 0.3419,
+      "annualized_price_vol_pct": 25.4566,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 523392054.61,
+      "max_5d_capacity_inr_at_cap": 2616960273.05,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 232687.9,
+          "max_daily_inr": 104678410.92,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 465375.8,
+          "max_daily_inr": 209356821.85,
+          "days_to_execute_sample_order": 0.0
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 1163439.4,
+          "max_daily_inr": 523392054.61,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 2326878.8,
+          "max_daily_inr": 1046784109.23,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 3490318.1,
+          "max_daily_inr": 1570176163.84,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "LT.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 4117.7,
+      "adv_shares": 2304888.4,
+      "median_daily_volume": 2039401.0,
+      "adv_value_inr": 8751350747.01,
+      "median_daily_value_inr": 7738917953.62,
+      "volume_volatility_cv": 0.4905,
+      "annualized_price_vol_pct": 21.088,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 437567537.35,
+      "max_5d_capacity_inr_at_cap": 2187837686.75,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 23048.9,
+          "max_daily_inr": 87513507.47,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 46097.8,
+          "max_daily_inr": 175027014.94,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 115244.4,
+          "max_daily_inr": 437567537.35,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 230488.8,
+          "max_daily_inr": 875135074.7,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 345733.3,
+          "max_daily_inr": 1312702612.05,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "M&M.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 3287.2,
+      "adv_shares": 2876137.1,
+      "median_daily_volume": 2226224.5,
+      "adv_value_inr": 8554019496.63,
+      "median_daily_value_inr": 6396724159.88,
+      "volume_volatility_cv": 0.7233,
+      "annualized_price_vol_pct": 32.2315,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 427700974.83,
+      "max_5d_capacity_inr_at_cap": 2138504874.15,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 28761.4,
+          "max_daily_inr": 85540194.97,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 57522.7,
+          "max_daily_inr": 171080389.93,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 143806.9,
+          "max_daily_inr": 427700974.83,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 287613.7,
+          "max_daily_inr": 855401949.66,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 431420.6,
+          "max_daily_inr": 1283102924.49,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 12750.0,
+      "adv_shares": 517606.1,
+      "median_daily_volume": 420503.5,
+      "adv_value_inr": 6056462307.85,
+      "median_daily_value_inr": 4860729287.0,
+      "volume_volatility_cv": 0.4775,
+      "annualized_price_vol_pct": 27.6231,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 302823115.39,
+      "max_5d_capacity_inr_at_cap": 1514115576.95,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 5176.1,
+          "max_daily_inr": 60564623.08,
+          "days_to_execute_sample_order": 0.002
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 10352.1,
+          "max_daily_inr": 121129246.16,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 25880.3,
+          "max_daily_inr": 302823115.39,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 51760.6,
+          "max_daily_inr": 605646230.79,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 77640.9,
+          "max_daily_inr": 908469346.18,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "NESTLEIND.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1282.1,
+      "adv_shares": 2303001.65,
+      "median_daily_volume": 1807052.5,
+      "adv_value_inr": 2898192786.9,
+      "median_daily_value_inr": 2294812626.86,
+      "volume_volatility_cv": 0.6572,
+      "annualized_price_vol_pct": 42.263,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 144909639.34,
+      "max_5d_capacity_inr_at_cap": 724548196.7,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 23030.0,
+          "max_daily_inr": 28981927.87,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 46060.0,
+          "max_daily_inr": 57963855.74,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 115150.1,
+          "max_daily_inr": 144909639.34,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 230300.2,
+          "max_daily_inr": 289819278.69,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 345450.2,
+          "max_daily_inr": 434728918.03,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "NTPC.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 323.45,
+      "adv_shares": 9607174.35,
+      "median_daily_volume": 8797080.5,
+      "adv_value_inr": 3000016871.08,
+      "median_daily_value_inr": 2746733990.25,
+      "volume_volatility_cv": 0.2731,
+      "annualized_price_vol_pct": 21.2041,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 150000843.55,
+      "max_5d_capacity_inr_at_cap": 750004217.75,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 96071.7,
+          "max_daily_inr": 30000168.71,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 192143.5,
+          "max_daily_inr": 60000337.42,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 480358.7,
+          "max_daily_inr": 150000843.55,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 960717.4,
+          "max_daily_inr": 300001687.11,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 1441076.2,
+          "max_daily_inr": 450002530.66,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "ONGC.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 231.76,
+      "adv_shares": 10493881.65,
+      "median_daily_volume": 8814907.0,
+      "adv_value_inr": 2391663872.25,
+      "median_daily_value_inr": 1962914558.73,
+      "volume_volatility_cv": 0.5523,
+      "annualized_price_vol_pct": 22.9908,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 119583193.61,
+      "max_5d_capacity_inr_at_cap": 597915968.05,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 104938.8,
+          "max_daily_inr": 23916638.72,
+          "days_to_execute_sample_order": 0.004
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 209877.6,
+          "max_daily_inr": 47833277.44,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 524694.1,
+          "max_daily_inr": 119583193.61,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 1049388.2,
+          "max_daily_inr": 239166387.22,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 1574082.2,
+          "max_daily_inr": 358749580.84,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "POWERGRID.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 259.9,
+      "adv_shares": 10948435.65,
+      "median_daily_volume": 11358177.5,
+      "adv_value_inr": 2792209482.03,
+      "median_daily_value_inr": 2861685698.67,
+      "volume_volatility_cv": 0.3047,
+      "annualized_price_vol_pct": 21.6689,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 139610474.1,
+      "max_5d_capacity_inr_at_cap": 698052370.5,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 109484.4,
+          "max_daily_inr": 27922094.82,
+          "days_to_execute_sample_order": 0.004
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 218968.7,
+          "max_daily_inr": 55844189.64,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 547421.8,
+          "max_daily_inr": 139610474.1,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 1094843.6,
+          "max_daily_inr": 279220948.2,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 1642265.3,
+          "max_daily_inr": 418831422.3,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1320.0,
+      "adv_shares": 20966739.55,
+      "median_daily_volume": 16398918.5,
+      "adv_value_inr": 26020508828.4,
+      "median_daily_value_inr": 19790735918.26,
+      "volume_volatility_cv": 0.8306,
+      "annualized_price_vol_pct": 46.9862,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 1301025441.42,
+      "max_5d_capacity_inr_at_cap": 6505127207.1,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 209667.4,
+          "max_daily_inr": 260205088.28,
+          "days_to_execute_sample_order": 0.0
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 419334.8,
+          "max_daily_inr": 520410176.57,
+          "days_to_execute_sample_order": 0.0
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 1048337.0,
+          "max_daily_inr": 1301025441.42,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 2096674.0,
+          "max_daily_inr": 2602050882.84,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 3145010.9,
+          "max_daily_inr": 3903076324.26,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "SBILIFE.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1784.0,
+      "adv_shares": 1295718.85,
+      "median_daily_volume": 1221804.5,
+      "adv_value_inr": 2165169806.02,
+      "median_daily_value_inr": 2042143140.87,
+      "volume_volatility_cv": 0.3785,
+      "annualized_price_vol_pct": 19.156,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 108258490.3,
+      "max_5d_capacity_inr_at_cap": 541292451.5,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 12957.2,
+          "max_daily_inr": 21651698.06,
+          "days_to_execute_sample_order": 0.004
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 25914.4,
+          "max_daily_inr": 43303396.12,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 64785.9,
+          "max_daily_inr": 108258490.3,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 129571.9,
+          "max_daily_inr": 216516980.6,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 194357.8,
+          "max_daily_inr": 324775470.9,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "SBIN.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1018.5,
+      "adv_shares": 11449551.25,
+      "median_daily_volume": 9832263.0,
+      "adv_value_inr": 11136039308.07,
+      "median_daily_value_inr": 9566206916.56,
+      "volume_volatility_cv": 0.5193,
+      "annualized_price_vol_pct": 22.7306,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 556801965.4,
+      "max_5d_capacity_inr_at_cap": 2784009827.0,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 114495.5,
+          "max_daily_inr": 111360393.08,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 228991.0,
+          "max_daily_inr": 222720786.16,
+          "days_to_execute_sample_order": 0.0
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 572477.6,
+          "max_daily_inr": 556801965.4,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 1144955.1,
+          "max_daily_inr": 1113603930.81,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 1717432.7,
+          "max_daily_inr": 1670405896.21,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "SHRIRAMFIN.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 961.15,
+      "adv_shares": 6059460.5,
+      "median_daily_volume": 5791904.0,
+      "adv_value_inr": 5426197343.15,
+      "median_daily_value_inr": 5128205554.75,
+      "volume_volatility_cv": 0.4338,
+      "annualized_price_vol_pct": 50.5003,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 271309867.16,
+      "max_5d_capacity_inr_at_cap": 1356549335.8,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 60594.6,
+          "max_daily_inr": 54261973.43,
+          "days_to_execute_sample_order": 0.002
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 121189.2,
+          "max_daily_inr": 108523946.86,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 302973.0,
+          "max_daily_inr": 271309867.16,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 605946.1,
+          "max_daily_inr": 542619734.31,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 908919.1,
+          "max_daily_inr": 813929601.47,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "SUNPHARMA.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1860.0,
+      "adv_shares": 2107131.05,
+      "median_daily_volume": 1585298.0,
+      "adv_value_inr": 3738671759.11,
+      "median_daily_value_inr": 2767086711.01,
+      "volume_volatility_cv": 0.61,
+      "annualized_price_vol_pct": 15.8762,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 186933587.96,
+      "max_5d_capacity_inr_at_cap": 934667939.8,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 21071.3,
+          "max_daily_inr": 37386717.59,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 42142.6,
+          "max_daily_inr": 74773435.18,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 105356.6,
+          "max_daily_inr": 186933587.96,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 210713.1,
+          "max_daily_inr": 373867175.91,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 316069.7,
+          "max_daily_inr": 560800763.87,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "TATACONSUM.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1086.3,
+      "adv_shares": 1936276.1,
+      "median_daily_volume": 1497404.0,
+      "adv_value_inr": 1943522148.78,
+      "median_daily_value_inr": 1508924505.39,
+      "volume_volatility_cv": 0.7911,
+      "annualized_price_vol_pct": 34.0812,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 97176107.44,
+      "max_5d_capacity_inr_at_cap": 485880537.2,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 19362.8,
+          "max_daily_inr": 19435221.49,
+          "days_to_execute_sample_order": 0.005
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 38725.5,
+          "max_daily_inr": 38870442.98,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 96813.8,
+          "max_daily_inr": 97176107.44,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 193627.6,
+          "max_daily_inr": 194352214.88,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 290441.4,
+          "max_daily_inr": 291528322.32,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "TATAMOTORS.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 0,
+      "last_close": null,
+      "adv_shares": null,
+      "median_daily_volume": null,
+      "adv_value_inr": null,
+      "median_daily_value_inr": null,
+      "volume_volatility_cv": null,
+      "annualized_price_vol_pct": null,
+      "liquidity_tier": "INSUFFICIENT_DATA",
+      "max_1d_capacity_inr_at_cap": null,
+      "max_5d_capacity_inr_at_cap": null,
+      "participation_scenarios": {},
+      "provenance": "UNAVAILABLE",
+      "warnings": [
+        "MISSING_OHLCV_HISTORY"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 186.3,
+      "adv_shares": 22322366.15,
+      "median_daily_volume": 20671496.5,
+      "adv_value_inr": 3902495159.59,
+      "median_daily_value_inr": 3663091831.98,
+      "volume_volatility_cv": 0.3617,
+      "annualized_price_vol_pct": 29.2886,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 195124757.98,
+      "max_5d_capacity_inr_at_cap": 975623789.9,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 223223.7,
+          "max_daily_inr": 39024951.6,
+          "days_to_execute_sample_order": 0.002
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 446447.3,
+          "max_daily_inr": 78049903.19,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 1116118.3,
+          "max_daily_inr": 195124757.98,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 2232236.6,
+          "max_daily_inr": 390249515.96,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 3348354.9,
+          "max_daily_inr": 585374273.94,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "TCS.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 2498.5,
+      "adv_shares": 6197300.6,
+      "median_daily_volume": 4629694.5,
+      "adv_value_inr": 14879599632.17,
+      "median_daily_value_inr": 11632435026.5,
+      "volume_volatility_cv": 0.5486,
+      "annualized_price_vol_pct": 36.2512,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 743979981.61,
+      "max_5d_capacity_inr_at_cap": 3719899908.05,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 61973.0,
+          "max_daily_inr": 148795996.32,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 123946.0,
+          "max_daily_inr": 297591992.64,
+          "days_to_execute_sample_order": 0.0
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 309865.0,
+          "max_daily_inr": 743979981.61,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 619730.1,
+          "max_daily_inr": 1487959963.22,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 929595.1,
+          "max_daily_inr": 2231939944.82,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "TECHM.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 1831.0,
+      "adv_shares": 4273878.7,
+      "median_daily_volume": 3264412.5,
+      "adv_value_inr": 7439343725.69,
+      "median_daily_value_inr": 5658061958.9,
+      "volume_volatility_cv": 0.9827,
+      "annualized_price_vol_pct": 43.7841,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 371967186.28,
+      "max_5d_capacity_inr_at_cap": 1859835931.4,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 42738.8,
+          "max_daily_inr": 74393437.26,
+          "days_to_execute_sample_order": 0.001
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 85477.6,
+          "max_daily_inr": 148786874.51,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 213693.9,
+          "max_daily_inr": 371967186.28,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 427387.9,
+          "max_daily_inr": 743934372.57,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 641081.8,
+          "max_daily_inr": 1115901558.85,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "TITAN.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 5000.0,
+      "adv_shares": 876348.0,
+      "median_daily_volume": 618211.5,
+      "adv_value_inr": 4041065594.6,
+      "median_daily_value_inr": 2711386814.38,
+      "volume_volatility_cv": 0.9256,
+      "annualized_price_vol_pct": 24.4759,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 202053279.73,
+      "max_5d_capacity_inr_at_cap": 1010266398.65,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 8763.5,
+          "max_daily_inr": 40410655.95,
+          "days_to_execute_sample_order": 0.002
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 17527.0,
+          "max_daily_inr": 80821311.89,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 43817.4,
+          "max_daily_inr": 202053279.73,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 87634.8,
+          "max_daily_inr": 404106559.46,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 131452.2,
+          "max_daily_inr": 606159839.19,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "TRENT.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 3079.0,
+      "adv_shares": 977377.4,
+      "median_daily_volume": 798632.5,
+      "adv_value_inr": 2874252474.48,
+      "median_daily_value_inr": 2257595699.0,
+      "volume_volatility_cv": 0.8556,
+      "annualized_price_vol_pct": 32.4563,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 143712623.72,
+      "max_5d_capacity_inr_at_cap": 718563118.6,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 9773.8,
+          "max_daily_inr": 28742524.74,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 19547.5,
+          "max_daily_inr": 57485049.49,
+          "days_to_execute_sample_order": 0.002
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 48868.9,
+          "max_daily_inr": 143712623.72,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 97737.7,
+          "max_daily_inr": 287425247.45,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 146606.6,
+          "max_daily_inr": 431137871.17,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "ULTRACEMCO.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 12450.0,
+      "adv_shares": 292196.7,
+      "median_daily_volume": 274170.0,
+      "adv_value_inr": 3286523515.65,
+      "median_daily_value_inr": 3147607860.0,
+      "volume_volatility_cv": 0.4348,
+      "annualized_price_vol_pct": 24.577,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 164326175.78,
+      "max_5d_capacity_inr_at_cap": 821630878.9,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 2922.0,
+          "max_daily_inr": 32865235.16,
+          "days_to_execute_sample_order": 0.003
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 5843.9,
+          "max_daily_inr": 65730470.31,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 14609.8,
+          "max_daily_inr": 164326175.78,
+          "days_to_execute_sample_order": 0.001
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 29219.7,
+          "max_daily_inr": 328652351.57,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 43829.5,
+          "max_daily_inr": 492978527.35,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    },
+    {
+      "symbol": "WIPRO.NS",
+      "as_of_date": "2026-11-06",
+      "observations_used": 20,
+      "last_close": 198.0,
+      "adv_shares": 21649029.35,
+      "median_daily_volume": 16324091.5,
+      "adv_value_inr": 4026041914.66,
+      "median_daily_value_inr": 3076222424.06,
+      "volume_volatility_cv": 0.7351,
+      "annualized_price_vol_pct": 36.4686,
+      "liquidity_tier": "HIGH_LIQUIDITY",
+      "max_1d_capacity_inr_at_cap": 201302095.73,
+      "max_5d_capacity_inr_at_cap": 1006510478.65,
+      "participation_scenarios": {
+        "1pct_ADV": {
+          "max_daily_shares": 216490.3,
+          "max_daily_inr": 40260419.15,
+          "days_to_execute_sample_order": 0.002
+        },
+        "2pct_ADV": {
+          "max_daily_shares": 432980.6,
+          "max_daily_inr": 80520838.29,
+          "days_to_execute_sample_order": 0.001
+        },
+        "5pct_ADV": {
+          "max_daily_shares": 1082451.5,
+          "max_daily_inr": 201302095.73,
+          "days_to_execute_sample_order": 0.0
+        },
+        "10pct_ADV": {
+          "max_daily_shares": 2164902.9,
+          "max_daily_inr": 402604191.47,
+          "days_to_execute_sample_order": 0.0
+        },
+        "15pct_ADV": {
+          "max_daily_shares": 3247354.4,
+          "max_daily_inr": 603906287.2,
+          "days_to_execute_sample_order": 0.0
+        }
+      },
+      "provenance": "EOD_ESTIMATE",
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "Liquidity tiers use configurable NSE cash research thresholds (>=50Cr HIGH, >=10Cr MODERATE, >=2Cr LOW) on EOD volume."
+  ],
+  "created_at_utc": "2026-11-11T18:35:38.094567+00:00"
+}

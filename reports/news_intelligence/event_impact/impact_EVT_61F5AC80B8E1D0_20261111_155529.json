@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "impact_id": "IMP_3366E5D62C",
+      "event_id": "EVT_61F5AC80B8E1D0",
+      "symbol": "RELIANCE.NS",
+      "event_date": "2026-08-28",
+      "available_at_utc": "2026-08-28T14:15:52+00:00",
+      "window_label": "1D",
+      "methodology": "MARKET_ADJUSTED_DAILY_OHLCV",
+      "benchmark": "^NSEI",
+      "entry_session_date": "2026-08-28",
+      "exit_session_date": "2026-08-31",
+      "raw_return_pct": -0.777,
+      "benchmark_return_pct": -0.394,
+      "abnormal_return_pct": -0.383,
+      "sector_return_pct": null,
+      "sector_relative_return_pct": null,
+      "volume_change_ratio": 3.962,
+      "post_event_drawdown_pct": 1.2432,
+      "reaction_classification": "NO_MEASURABLE_REACTION",
+      "overlapping_events_count": 34,
+      "data_quality": "VALID",
+      "notes": [
+        "Post-event abnormal return reflects correlation over daily bars, NOT proven causality.",
+        "Cannot measure intraday reaction ticks from daily OHLCV storage.",
+        "Event arrived >= 15:30 IST; anchor close set cleanly at market close prior to next-session open."
+      ]
+    },
+    {
+      "impact_id": "IMP_FF3E111926",
+      "event_id": "EVT_61F5AC80B8E1D0",
+      "symbol": "RELIANCE.NS",
+      "event_date": "2026-08-28",
+      "available_at_utc": "2026-08-28T14:15:52+00:00",
+      "window_label": "3D",
+      "methodology": "MARKET_ADJUSTED_DAILY_OHLCV",
+      "benchmark": "^NSEI",
+      "entry_session_date": "2026-08-28",
+      "exit_session_date": "2026-09-02",
+      "raw_return_pct": 2.028,
+      "benchmark_return_pct": -1.0804,
+      "abnormal_return_pct": 3.1084,
+      "sector_return_pct": null,
+      "sector_relative_return_pct": null,
+      "volume_change_ratio": 3.962,
+      "post_event_drawdown_pct": 1.2432,
+      "reaction_classification": "REVERSAL",
+      "overlapping_events_count": 34,
+      "data_quality": "VALID",
+      "notes": [
+        "Post-event abnormal return reflects correlation over daily bars, NOT proven causality.",
+        "Cannot measure intraday reaction ticks from daily OHLCV storage.",
+        "Event arrived >= 15:30 IST; anchor close set cleanly at market close prior to next-session open."
+      ]
+    },
+    {
+      "impact_id": "IMP_18C281DB87",
+      "event_id": "EVT_61F5AC80B8E1D0",
+      "symbol": "RELIANCE.NS",
+      "event_date": "2026-08-28",
+      "available_at_utc": "2026-08-28T14:15:52+00:00",
+      "window_label": "5D",
+      "methodology": "MARKET_ADJUSTED_DAILY_OHLCV",
+      "benchmark": "^NSEI",
+      "entry_session_date": "2026-08-28",
+      "exit_session_date": "2026-09-04",
+      "raw_return_pct": 2.7195,
+      "benchmark_return_pct": -1.1497,
+      "abnormal_return_pct": 3.8692,
+      "sector_return_pct": null,
+      "sector_relative_return_pct": null,
+      "volume_change_ratio": 3.962,
+      "post_event_drawdown_pct": 1.2432,
+      "reaction_classification": "REVERSAL",
+      "overlapping_events_count": 34,
+      "data_quality": "VALID",
+      "notes": [
+        "Post-event abnormal return reflects correlation over daily bars, NOT proven causality.",
+        "Cannot measure intraday reaction ticks from daily OHLCV storage.",
+        "Event arrived >= 15:30 IST; anchor close set cleanly at market close prior to next-session open."
+      ]
+    },
+    {
+      "impact_id": "IMP_767A52A611",
+      "event_id": "EVT_61F5AC80B8E1D0",
+      "symbol": "RELIANCE.NS",
+      "event_date": "2026-08-28",
+      "available_at_utc": "2026-08-28T14:15:52+00:00",
+      "window_label": "10D",
+      "methodology": "MARKET_ADJUSTED_DAILY_OHLCV",
+      "benchmark": "^NSEI",
+      "entry_session_date": "2026-08-28",
+      "exit_session_date": "2026-09-11",
+      "raw_return_pct": -2.2922,
+      "benchmark_return_pct": -3.2163,
+      "abnormal_return_pct": 0.9241,
+      "sector_return_pct": null,
+      "sector_relative_return_pct": null,
+      "volume_change_ratio": 3.962,
+      "post_event_drawdown_pct": 2.6418,
+      "reaction_classification": "REVERSAL",
+      "overlapping_events_count": 34,
+      "data_quality": "VALID",
+      "notes": [
+        "Post-event abnormal return reflects correlation over daily bars, NOT proven causality.",
+        "Cannot measure intraday reaction ticks from daily OHLCV storage.",
+        "Event arrived >= 15:30 IST; anchor close set cleanly at market close prior to next-session open."
+      ]
+    }
+  ]
+}

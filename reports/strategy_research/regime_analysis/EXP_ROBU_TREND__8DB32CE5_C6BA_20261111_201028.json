@@ -1,0 +1,26 @@
+{
+  "experiment_id": "EXP_ROBU_TREND__8DB32CE5_C6BA",
+  "experiment_type": "ROBUSTNESS",
+  "strategy_id": "trend_following",
+  "strategy_version_id": "SVER_TREND_FO_76BACD05A9",
+  "experiment_config_hash": "8db32ce592ffa172",
+  "data_manifest_hash": "b4ec972c20b5417e",
+  "period": "2026-07-01..2026-08-05",
+  "random_seed": 42,
+  "eligibility_status": "ELIGIBLE_WITH_LIMITATIONS",
+  "is_survivorship_bias_free": false,
+  "universe_method": "CURRENT_UNIVERSE_FALLBACK",
+  "generated_at": "2026-11-11T20:10:28.680985+05:30",
+  "results": {
+    "experiment_id": "EXP_ROBU_TREND__8DB32CE5_C6BA",
+    "run_id": "REGRUN_A54A678F57",
+    "strategy_id": "trend_following",
+    "regime_model_version": "WatchlistMarketRegimeDetector_v1",
+    "breakdown": [],
+    "regime_fragile": false,
+    "dominant_regime": null,
+    "notes": [
+      "Zero trades executed across any regime during period."
+    ]
+  }
+}

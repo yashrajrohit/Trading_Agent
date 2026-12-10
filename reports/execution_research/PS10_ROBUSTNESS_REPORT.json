@@ -1,0 +1,96 @@
+{
+  "experiment_id": "PS10ROB_TREND__EABCEDD9",
+  "strategy_id": "trend_following",
+  "start_date": "2026-07-01",
+  "end_date": "2026-08-31",
+  "scenarios": [
+    {
+      "scenario_name": "baseline_1x_5bps_5pct",
+      "cost_multiplier": 1.0,
+      "slippage_bps": 5.0,
+      "participation_cap_pct": 5.0,
+      "net_pnl_inr": -10533.54,
+      "gross_pnl_inr": -4818.5,
+      "total_costs_inr": 5715.02,
+      "total_slippage_inr": 2571.31,
+      "sharpe_ratio": -1.342,
+      "maximum_drawdown_pct": 3.19,
+      "viability_status": "UNPROFITABLE_EVEN_GROSS",
+      "provenance": "SIMULATED"
+    },
+    {
+      "scenario_name": "stress_1.5x_7.5bps",
+      "cost_multiplier": 1.5,
+      "slippage_bps": 7.5,
+      "participation_cap_pct": 5.0,
+      "net_pnl_inr": -6005.82,
+      "gross_pnl_inr": 2569.4,
+      "total_costs_inr": 8575.21,
+      "total_slippage_inr": 3858.58,
+      "sharpe_ratio": -1.075,
+      "maximum_drawdown_pct": 2.8,
+      "viability_status": "UNPROFITABLE_AFTER_COSTS",
+      "provenance": "SIMULATED"
+    },
+    {
+      "scenario_name": "stress_2x_10bps",
+      "cost_multiplier": 2.0,
+      "slippage_bps": 10.0,
+      "participation_cap_pct": 5.0,
+      "net_pnl_inr": -18502.77,
+      "gross_pnl_inr": -7149.52,
+      "total_costs_inr": 11353.17,
+      "total_slippage_inr": 5107.95,
+      "sharpe_ratio": -1.865,
+      "maximum_drawdown_pct": 3.33,
+      "viability_status": "UNPROFITABLE_EVEN_GROSS",
+      "provenance": "SIMULATED"
+    },
+    {
+      "scenario_name": "stress_3x_15bps",
+      "cost_multiplier": 3.0,
+      "slippage_bps": 15.0,
+      "participation_cap_pct": 5.0,
+      "net_pnl_inr": -26319.23,
+      "gross_pnl_inr": -9440.23,
+      "total_costs_inr": 16879.07,
+      "total_slippage_inr": 7593.77,
+      "sharpe_ratio": -2.361,
+      "maximum_drawdown_pct": 3.46,
+      "viability_status": "UNPROFITABLE_EVEN_GROSS",
+      "provenance": "SIMULATED"
+    },
+    {
+      "scenario_name": "reduced_adv_1pct_cap",
+      "cost_multiplier": 1.0,
+      "slippage_bps": 5.0,
+      "participation_cap_pct": 1.0,
+      "net_pnl_inr": -10533.54,
+      "gross_pnl_inr": -4818.5,
+      "total_costs_inr": 5715.02,
+      "total_slippage_inr": 2571.31,
+      "sharpe_ratio": -1.342,
+      "maximum_drawdown_pct": 3.19,
+      "viability_status": "UNPROFITABLE_EVEN_GROSS",
+      "provenance": "SIMULATED"
+    },
+    {
+      "scenario_name": "high_slip_30bps_delay",
+      "cost_multiplier": 1.0,
+      "slippage_bps": 30.0,
+      "participation_cap_pct": 5.0,
+      "net_pnl_inr": -23005.94,
+      "gross_pnl_inr": -17353.4,
+      "total_costs_inr": 5652.5,
+      "total_slippage_inr": 15256.59,
+      "sharpe_ratio": -2.148,
+      "maximum_drawdown_pct": 3.43,
+      "viability_status": "UNPROFITABLE_EVEN_GROSS",
+      "provenance": "SIMULATED"
+    }
+  ],
+  "conclusions": [
+    "Hypothetical cost, slippage & participation sensitivity across identical baseline strategy signals."
+  ],
+  "created_at_utc": "2026-11-11T18:51:50.681078+00:00"
+}

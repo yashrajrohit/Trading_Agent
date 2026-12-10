@@ -1,0 +1,4 @@
+strategy_id,strategy_version_id,experiment_id,total_trades,win_rate_pct,total_return_pct,net_pnl,maximum_drawdown_pct,sharpe_ratio,expectancy_inr,total_costs,composite_score,is_survivorship_bias_free
+trend_following,SVER_TREND_FO_76BACD05A9,EXP_BASE_TREND__6B545739_ACD1,0,,0.0,0.0,0.0,,,0.0,-5.0,False
+mean_reversion,SVER_MEAN_REV_55F50C79C4,EXP_BASE_MEAN_R_3C4F6D3C_44D8,0,,0.0,0.0,0.0,,,0.0,-5.0,False
+breakout,SVER_BREAKOUT_C92B66CB19,EXP_BASE_BREAKO_A9E12CF2_241D,0,,0.0,0.0,0.0,,,0.0,-5.0,False

@@ -1,0 +1,702 @@
+[
+  {
+    "Company Name": "ABB India Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "ABB",
+    "Series": "EQ",
+    "ISIN Code": "INE117A01022"
+  },
+  {
+    "Company Name": "Adani Energy Solutions Ltd.",
+    "Industry": "Power",
+    "Symbol": "ADANIENSOL",
+    "Series": "EQ",
+    "ISIN Code": "INE931S01010"
+  },
+  {
+    "Company Name": "Adani Enterprises Ltd.",
+    "Industry": "Metals & Mining",
+    "Symbol": "ADANIENT",
+    "Series": "EQ",
+    "ISIN Code": "INE423A01024"
+  },
+  {
+    "Company Name": "Adani Green Energy Ltd.",
+    "Industry": "Power",
+    "Symbol": "ADANIGREEN",
+    "Series": "EQ",
+    "ISIN Code": "INE364U01010"
+  },
+  {
+    "Company Name": "Adani Ports and Special Economic Zone Ltd.",
+    "Industry": "Services",
+    "Symbol": "ADANIPORTS",
+    "Series": "EQ",
+    "ISIN Code": "INE742F01042"
+  },
+  {
+    "Company Name": "Adani Power Ltd.",
+    "Industry": "Power",
+    "Symbol": "ADANIPOWER",
+    "Series": "EQ",
+    "ISIN Code": "INE814H01029"
+  },
+  {
+    "Company Name": "Ambuja Cements Ltd.",
+    "Industry": "Construction Materials",
+    "Symbol": "AMBUJACEM",
+    "Series": "EQ",
+    "ISIN Code": "INE079A01024"
+  },
+  {
+    "Company Name": "Apollo Hospitals Enterprise Ltd.",
+    "Industry": "Healthcare",
+    "Symbol": "APOLLOHOSP",
+    "Series": "EQ",
+    "ISIN Code": "INE437A01024"
+  },
+  {
+    "Company Name": "Asian Paints Ltd.",
+    "Industry": "Consumer Durables",
+    "Symbol": "ASIANPAINT",
+    "Series": "EQ",
+    "ISIN Code": "INE021A01026"
+  },
+  {
+    "Company Name": "Avenue Supermarts Ltd.",
+    "Industry": "Consumer Services",
+    "Symbol": "DMART",
+    "Series": "EQ",
+    "ISIN Code": "INE192R01011"
+  },
+  {
+    "Company Name": "Axis Bank Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "AXISBANK",
+    "Series": "EQ",
+    "ISIN Code": "INE238A01034"
+  },
+  {
+    "Company Name": "BSE Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "BSE",
+    "Series": "EQ",
+    "ISIN Code": "INE118H01025"
+  },
+  {
+    "Company Name": "Bajaj Auto Ltd.",
+    "Industry": "Automobile and Auto Components",
+    "Symbol": "BAJAJ-AUTO",
+    "Series": "EQ",
+    "ISIN Code": "INE917I01010"
+  },
+  {
+    "Company Name": "Bajaj Finance Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "BAJFINANCE",
+    "Series": "EQ",
+    "ISIN Code": "INE296A01032"
+  },
+  {
+    "Company Name": "Bajaj Finserv Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "BAJAJFINSV",
+    "Series": "EQ",
+    "ISIN Code": "INE918I01026"
+  },
+  {
+    "Company Name": "Bajaj Holdings & Investment Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "BAJAJHLDNG",
+    "Series": "EQ",
+    "ISIN Code": "INE118A01012"
+  },
+  {
+    "Company Name": "Bank of Baroda",
+    "Industry": "Financial Services",
+    "Symbol": "BANKBARODA",
+    "Series": "EQ",
+    "ISIN Code": "INE028A01039"
+  },
+  {
+    "Company Name": "Bharat Electronics Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "BEL",
+    "Series": "EQ",
+    "ISIN Code": "INE263A01024"
+  },
+  {
+    "Company Name": "Bharat Petroleum Corporation Ltd.",
+    "Industry": "Oil Gas & Consumable Fuels",
+    "Symbol": "BPCL",
+    "Series": "EQ",
+    "ISIN Code": "INE029A01011"
+  },
+  {
+    "Company Name": "Bharti Airtel Ltd.",
+    "Industry": "Telecommunication",
+    "Symbol": "BHARTIARTL",
+    "Series": "EQ",
+    "ISIN Code": "INE397D01024"
+  },
+  {
+    "Company Name": "Bosch Ltd.",
+    "Industry": "Automobile and Auto Components",
+    "Symbol": "BOSCHLTD",
+    "Series": "EQ",
+    "ISIN Code": "INE323A01026"
+  },
+  {
+    "Company Name": "Britannia Industries Ltd.",
+    "Industry": "Fast Moving Consumer Goods",
+    "Symbol": "BRITANNIA",
+    "Series": "EQ",
+    "ISIN Code": "INE216A01030"
+  },
+  {
+    "Company Name": "CG Power and Industrial Solutions Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "CGPOWER",
+    "Series": "EQ",
+    "ISIN Code": "INE067A01029"
+  },
+  {
+    "Company Name": "Canara Bank",
+    "Industry": "Financial Services",
+    "Symbol": "CANBK",
+    "Series": "EQ",
+    "ISIN Code": "INE476A01022"
+  },
+  {
+    "Company Name": "Cholamandalam Investment and Finance Company Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "CHOLAFIN",
+    "Series": "EQ",
+    "ISIN Code": "INE121A01024"
+  },
+  {
+    "Company Name": "Cipla Ltd.",
+    "Industry": "Healthcare",
+    "Symbol": "CIPLA",
+    "Series": "EQ",
+    "ISIN Code": "INE059A01026"
+  },
+  {
+    "Company Name": "Coal India Ltd.",
+    "Industry": "Oil Gas & Consumable Fuels",
+    "Symbol": "COALINDIA",
+    "Series": "EQ",
+    "ISIN Code": "INE522F01014"
+  },
+  {
+    "Company Name": "Cummins India Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "CUMMINSIND",
+    "Series": "EQ",
+    "ISIN Code": "INE298A01020"
+  },
+  {
+    "Company Name": "DLF Ltd.",
+    "Industry": "Realty",
+    "Symbol": "DLF",
+    "Series": "EQ",
+    "ISIN Code": "INE271C01023"
+  },
+  {
+    "Company Name": "Divi's Laboratories Ltd.",
+    "Industry": "Healthcare",
+    "Symbol": "DIVISLAB",
+    "Series": "EQ",
+    "ISIN Code": "INE361B01024"
+  },
+  {
+    "Company Name": "Dr. Reddy's Laboratories Ltd.",
+    "Industry": "Healthcare",
+    "Symbol": "DRREDDY",
+    "Series": "EQ",
+    "ISIN Code": "INE089A01031"
+  },
+  {
+    "Company Name": "Eicher Motors Ltd.",
+    "Industry": "Automobile and Auto Components",
+    "Symbol": "EICHERMOT",
+    "Series": "EQ",
+    "ISIN Code": "INE066A01021"
+  },
+  {
+    "Company Name": "Eternal Ltd.",
+    "Industry": "Consumer Services",
+    "Symbol": "ETERNAL",
+    "Series": "EQ",
+    "ISIN Code": "INE758T01015"
+  },
+  {
+    "Company Name": "GAIL (India) Ltd.",
+    "Industry": "Oil Gas & Consumable Fuels",
+    "Symbol": "GAIL",
+    "Series": "EQ",
+    "ISIN Code": "INE129A01019"
+  },
+  {
+    "Company Name": "Godrej Consumer Products Ltd.",
+    "Industry": "Fast Moving Consumer Goods",
+    "Symbol": "GODREJCP",
+    "Series": "EQ",
+    "ISIN Code": "INE102D01028"
+  },
+  {
+    "Company Name": "Grasim Industries Ltd.",
+    "Industry": "Construction Materials",
+    "Symbol": "GRASIM",
+    "Series": "EQ",
+    "ISIN Code": "INE047A01021"
+  },
+  {
+    "Company Name": "HCL Technologies Ltd.",
+    "Industry": "Information Technology",
+    "Symbol": "HCLTECH",
+    "Series": "EQ",
+    "ISIN Code": "INE860A01027"
+  },
+  {
+    "Company Name": "HDFC Asset Management Company Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "HDFCAMC",
+    "Series": "EQ",
+    "ISIN Code": "INE127D01025"
+  },
+  {
+    "Company Name": "HDFC Bank Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "HDFCBANK",
+    "Series": "EQ",
+    "ISIN Code": "INE040A01034"
+  },
+  {
+    "Company Name": "HDFC Life Insurance Company Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "HDFCLIFE",
+    "Series": "EQ",
+    "ISIN Code": "INE795G01014"
+  },
+  {
+    "Company Name": "Hindalco Industries Ltd.",
+    "Industry": "Metals & Mining",
+    "Symbol": "HINDALCO",
+    "Series": "EQ",
+    "ISIN Code": "INE038A01020"
+  },
+  {
+    "Company Name": "Hindustan Aeronautics Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "HAL",
+    "Series": "EQ",
+    "ISIN Code": "INE066F01020"
+  },
+  {
+    "Company Name": "Hindustan Unilever Ltd.",
+    "Industry": "Fast Moving Consumer Goods",
+    "Symbol": "HINDUNILVR",
+    "Series": "EQ",
+    "ISIN Code": "INE030A01027"
+  },
+  {
+    "Company Name": "Hindustan Zinc Ltd.",
+    "Industry": "Metals & Mining",
+    "Symbol": "HINDZINC",
+    "Series": "EQ",
+    "ISIN Code": "INE267A01025"
+  },
+  {
+    "Company Name": "Hitachi Energy India Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "POWERINDIA",
+    "Series": "EQ",
+    "ISIN Code": "INE07Y701011"
+  },
+  {
+    "Company Name": "Hyundai Motor India Ltd.",
+    "Industry": "Automobile and Auto Components",
+    "Symbol": "HYUNDAI",
+    "Series": "EQ",
+    "ISIN Code": "INE0V6F01027"
+  },
+  {
+    "Company Name": "ICICI Bank Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "ICICIBANK",
+    "Series": "EQ",
+    "ISIN Code": "INE090A01021"
+  },
+  {
+    "Company Name": "ITC Ltd.",
+    "Industry": "Fast Moving Consumer Goods",
+    "Symbol": "ITC",
+    "Series": "EQ",
+    "ISIN Code": "INE154A01025"
+  },
+  {
+    "Company Name": "Indian Oil Corporation Ltd.",
+    "Industry": "Oil Gas & Consumable Fuels",
+    "Symbol": "IOC",
+    "Series": "EQ",
+    "ISIN Code": "INE242A01010"
+  },
+  {
+    "Company Name": "Indian Railway Finance Corporation Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "IRFC",
+    "Series": "EQ",
+    "ISIN Code": "INE053F01010"
+  },
+  {
+    "Company Name": "Infosys Ltd.",
+    "Industry": "Information Technology",
+    "Symbol": "INFY",
+    "Series": "EQ",
+    "ISIN Code": "INE009A01021"
+  },
+  {
+    "Company Name": "InterGlobe Aviation Ltd.",
+    "Industry": "Services",
+    "Symbol": "INDIGO",
+    "Series": "EQ",
+    "ISIN Code": "INE646L01027"
+  },
+  {
+    "Company Name": "JSW Steel Ltd.",
+    "Industry": "Metals & Mining",
+    "Symbol": "JSWSTEEL",
+    "Series": "EQ",
+    "ISIN Code": "INE019A01038"
+  },
+  {
+    "Company Name": "Jindal Steel Ltd.",
+    "Industry": "Metals & Mining",
+    "Symbol": "JINDALSTEL",
+    "Series": "EQ",
+    "ISIN Code": "INE749A01030"
+  },
+  {
+    "Company Name": "Jio Financial Services Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "JIOFIN",
+    "Series": "EQ",
+    "ISIN Code": "INE758E01017"
+  },
+  {
+    "Company Name": "Kotak Mahindra Bank Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "KOTAKBANK",
+    "Series": "EQ",
+    "ISIN Code": "INE237A01036"
+  },
+  {
+    "Company Name": "LTM Ltd.",
+    "Industry": "Information Technology",
+    "Symbol": "LTM",
+    "Series": "EQ",
+    "ISIN Code": "INE214T01019"
+  },
+  {
+    "Company Name": "Larsen & Toubro Ltd.",
+    "Industry": "Construction",
+    "Symbol": "LT",
+    "Series": "EQ",
+    "ISIN Code": "INE018A01030"
+  },
+  {
+    "Company Name": "Mahindra & Mahindra Ltd.",
+    "Industry": "Automobile and Auto Components",
+    "Symbol": "M&M",
+    "Series": "EQ",
+    "ISIN Code": "INE101A01026"
+  },
+  {
+    "Company Name": "Maruti Suzuki India Ltd.",
+    "Industry": "Automobile and Auto Components",
+    "Symbol": "MARUTI",
+    "Series": "EQ",
+    "ISIN Code": "INE585B01010"
+  },
+  {
+    "Company Name": "Max Healthcare Institute Ltd.",
+    "Industry": "Healthcare",
+    "Symbol": "MAXHEALTH",
+    "Series": "EQ",
+    "ISIN Code": "INE027H01010"
+  },
+  {
+    "Company Name": "Mazagoan Dock Shipbuilders Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "MAZDOCK",
+    "Series": "EQ",
+    "ISIN Code": "INE249Z01020"
+  },
+  {
+    "Company Name": "Muthoot Finance Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "MUTHOOTFIN",
+    "Series": "EQ",
+    "ISIN Code": "INE414G01012"
+  },
+  {
+    "Company Name": "NTPC Ltd.",
+    "Industry": "Power",
+    "Symbol": "NTPC",
+    "Series": "EQ",
+    "ISIN Code": "INE733E01010"
+  },
+  {
+    "Company Name": "Nestle India Ltd.",
+    "Industry": "Fast Moving Consumer Goods",
+    "Symbol": "NESTLEIND",
+    "Series": "EQ",
+    "ISIN Code": "INE239A01024"
+  },
+  {
+    "Company Name": "Oil & Natural Gas Corporation Ltd.",
+    "Industry": "Oil Gas & Consumable Fuels",
+    "Symbol": "ONGC",
+    "Series": "EQ",
+    "ISIN Code": "INE213A01029"
+  },
+  {
+    "Company Name": "Pidilite Industries Ltd.",
+    "Industry": "Chemicals",
+    "Symbol": "PIDILITIND",
+    "Series": "EQ",
+    "ISIN Code": "INE318A01026"
+  },
+  {
+    "Company Name": "Polycab India Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "POLYCAB",
+    "Series": "EQ",
+    "ISIN Code": "INE455K01017"
+  },
+  {
+    "Company Name": "Power Finance Corporation Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "PFC",
+    "Series": "EQ",
+    "ISIN Code": "INE134E01011"
+  },
+  {
+    "Company Name": "Power Grid Corporation of India Ltd.",
+    "Industry": "Power",
+    "Symbol": "POWERGRID",
+    "Series": "EQ",
+    "ISIN Code": "INE752E01010"
+  },
+  {
+    "Company Name": "Punjab National Bank",
+    "Industry": "Financial Services",
+    "Symbol": "PNB",
+    "Series": "EQ",
+    "ISIN Code": "INE160A01022"
+  },
+  {
+    "Company Name": "Reliance Industries Ltd.",
+    "Industry": "Oil Gas & Consumable Fuels",
+    "Symbol": "RELIANCE",
+    "Series": "EQ",
+    "ISIN Code": "INE002A01018"
+  },
+  {
+    "Company Name": "SBI Life Insurance Company Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "SBILIFE",
+    "Series": "EQ",
+    "ISIN Code": "INE123W01016"
+  },
+  {
+    "Company Name": "Samvardhana Motherson International Ltd.",
+    "Industry": "Automobile and Auto Components",
+    "Symbol": "MOTHERSON",
+    "Series": "EQ",
+    "ISIN Code": "INE775A01035"
+  },
+  {
+    "Company Name": "Shriram Finance Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "SHRIRAMFIN",
+    "Series": "EQ",
+    "ISIN Code": "INE721A01047"
+  },
+  {
+    "Company Name": "Siemens Energy India Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "ENRIN",
+    "Series": "EQ",
+    "ISIN Code": "INE1NPP01017"
+  },
+  {
+    "Company Name": "Siemens Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "SIEMENS",
+    "Series": "EQ",
+    "ISIN Code": "INE003A01024"
+  },
+  {
+    "Company Name": "Solar Industries India Ltd.",
+    "Industry": "Chemicals",
+    "Symbol": "SOLARINDS",
+    "Series": "EQ",
+    "ISIN Code": "INE343H01029"
+  },
+  {
+    "Company Name": "State Bank of India",
+    "Industry": "Financial Services",
+    "Symbol": "SBIN",
+    "Series": "EQ",
+    "ISIN Code": "INE062A01020"
+  },
+  {
+    "Company Name": "Sun Pharmaceutical Industries Ltd.",
+    "Industry": "Healthcare",
+    "Symbol": "SUNPHARMA",
+    "Series": "EQ",
+    "ISIN Code": "INE044A01036"
+  },
+  {
+    "Company Name": "TVS Motor Company Ltd.",
+    "Industry": "Automobile and Auto Components",
+    "Symbol": "TVSMOTOR",
+    "Series": "EQ",
+    "ISIN Code": "INE494B01023"
+  },
+  {
+    "Company Name": "Tata Capital Ltd.",
+    "Industry": "Financial Services",
+    "Symbol": "TATACAP",
+    "Series": "EQ",
+    "ISIN Code": "INE976I01016"
+  },
+  {
+    "Company Name": "Tata Consultancy Services Ltd.",
+    "Industry": "Information Technology",
+    "Symbol": "TCS",
+    "Series": "EQ",
+    "ISIN Code": "INE467B01029"
+  },
+  {
+    "Company Name": "Tata Consumer Products Ltd.",
+    "Industry": "Fast Moving Consumer Goods",
+    "Symbol": "TATACONSUM",
+    "Series": "EQ",
+    "ISIN Code": "INE192A01025"
+  },
+  {
+    "Company Name": "Tata Motors Ltd.",
+    "Industry": "Capital Goods",
+    "Symbol": "TMCV",
+    "Series": "EQ",
+    "ISIN Code": "INE1TAE01010"
+  },
+  {
+    "Company Name": "Tata Motors Passenger Vehicles Ltd.",
+    "Industry": "Automobile and Auto Components",
+    "Symbol": "TMPV",
+    "Series": "EQ",
+    "ISIN Code": "INE155A01022"
+  },
+  {
+    "Company Name": "Tata Power Co. Ltd.",
+    "Industry": "Power",
+    "Symbol": "TATAPOWER",
+    "Series": "EQ",
+    "ISIN Code": "INE245A01021"
+  },
+  {
+    "Company Name": "Tata Steel Ltd.",
+    "Industry": "Metals & Mining",
+    "Symbol": "TATASTEEL",
+    "Series": "EQ",
+    "ISIN Code": "INE081A01020"
+  },
+  {
+    "Company Name": "Tech Mahindra Ltd.",
+    "Industry": "Information Technology",
+    "Symbol": "TECHM",
+    "Series": "EQ",
+    "ISIN Code": "INE669C01036"
+  },
+  {
+    "Company Name": "Titan Company Ltd.",
+    "Industry": "Consumer Durables",
+    "Symbol": "TITAN",
+    "Series": "EQ",
+    "ISIN Code": "INE280A01028"
+  },
+  {
+    "Company Name": "Torrent Pharmaceuticals Ltd.",
+    "Industry": "Healthcare",
+    "Symbol": "TORNTPHARM",
+    "Series": "EQ",
+    "ISIN Code": "INE685A01028"
+  },
+  {
+    "Company Name": "Trent Ltd.",
+    "Industry": "Consumer Services",
+    "Symbol": "TRENT",
+    "Series": "EQ",
+    "ISIN Code": "INE849A01020"
+  },
+  {
+    "Company Name": "UltraTech Cement Ltd.",
+    "Industry": "Construction Materials",
+    "Symbol": "ULTRACEMCO",
+    "Series": "EQ",
+    "ISIN Code": "INE481G01011"
+  },
+  {
+    "Company Name": "Union Bank of India",
+    "Industry": "Financial Services",
+    "Symbol": "UNIONBANK",
+    "Series": "EQ",
+    "ISIN Code": "INE692A01016"
+  },
+  {
+    "Company Name": "Varun Beverages Ltd.",
+    "Industry": "Fast Moving Consumer Goods",
+    "Symbol": "VBL",
+    "Series": "EQ",
+    "ISIN Code": "INE200M01039"
+  },
+  {
+    "Company Name": "Vedanta Aluminium Metal Ltd.",
+    "Industry": "Metals & Mining",
+    "Symbol": "VAML",
+    "Series": "EQ",
+    "ISIN Code": "INE1CDF01017"
+  },
+  {
+    "Company Name": "Vedanta Ltd.",
+    "Industry": "Metals & Mining",
+    "Symbol": "VEDL",
+    "Series": "EQ",
+    "ISIN Code": "INE205A01025"
+  },
+  {
+    "Company Name": "Vodafone Idea Ltd.",
+    "Industry": "Telecommunication",
+    "Symbol": "IDEA",
+    "Series": "EQ",
+    "ISIN Code": "INE669E01016"
+  },
+  {
+    "Company Name": "Wipro Ltd.",
+    "Industry": "Information Technology",
+    "Symbol": "WIPRO",
+    "Series": "EQ",
+    "ISIN Code": "INE075A01022"
+  },
+  {
+    "Company Name": "Zydus Lifesciences Ltd.",
+    "Industry": "Healthcare",
+    "Symbol": "ZYDUSLIFE",
+    "Series": "EQ",
+    "ISIN Code": "INE010B01027"
+  }
+]

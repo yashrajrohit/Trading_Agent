@@ -1,0 +1,6 @@
+strategy_id,version,eligibility_status,negative_expectancy_flagged,zero_trade_inactive,positive_allocation_blocked,reasons
+breakout,1.0.0,RESEARCH_ONLY,True,False,True,NEGATIVE_NET_EXPECTANCY
+mean_reversion,1.0.0,INACTIVE,False,True,True,ZERO_TRADES_INACTIVE
+momentum,1.0.0,RESEARCH_ONLY,True,False,True,NEGATIVE_NET_EXPECTANCY
+pullback,1.0.0,RESEARCH_ONLY,True,False,True,NEGATIVE_NET_EXPECTANCY
+trend_following,1.0.0,RESEARCH_ONLY,True,False,True,NEGATIVE_NET_EXPECTANCY

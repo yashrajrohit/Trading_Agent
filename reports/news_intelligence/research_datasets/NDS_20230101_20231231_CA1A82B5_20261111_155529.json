@@ -1,0 +1,26 @@
+{
+  "manifest": {
+    "dataset_id": "NDS_20230101_20231231_CA1A82B5",
+    "universe": "NIFTY_50",
+    "start_date": "2023-01-01",
+    "end_date": "2023-12-31",
+    "as_of_timestamp_utc": "2023-12-31T23:59:59+00:00",
+    "eligibility_status": "INELIGIBLE",
+    "is_survivorship_bias_free": true,
+    "includes_media_news": false,
+    "event_count": 0,
+    "symbol_coverage_count": 0,
+    "event_type_counts": {},
+    "source_coverage_counts": {},
+    "missing_ohlcv_events": 0,
+    "limitations": [],
+    "blocking_errors": [
+      "HISTORICAL_MEDIA_UNAVAILABLE: No archived financial media RSS/news articles exist in requested historical range; cannot manufacture historical media sentiment.",
+      "ZERO_ELIGIBLE_EVENTS: No stored events satisfy available_at_utc inside 2023-01-01..2023-12-31 (as_of=2023-12-31T23:59:59+00:00)."
+    ],
+    "schema_version": "ps08_ds_v1.0",
+    "dataset_hash": "ca1a82b5f7b76d2f",
+    "created_at_utc": "2026-11-11T15:55:29.634723+00:00"
+  },
+  "rows": []
+}

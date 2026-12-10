@@ -1,0 +1,94 @@
+{
+  "robustness_id": "PS11ROB_FC8F074E06",
+  "start_date": "2026-01-01",
+  "end_date": "2026-10-30",
+  "random_seed": 42,
+  "scenarios": [
+    {
+      "scenario_name": "cost_1.5x_tx",
+      "category": "COST",
+      "equal_weight_net_pct": -3.2,
+      "adaptive_net_pct": -3.17,
+      "diff_adaptive_minus_ew_pct": 0.03,
+      "adaptive_turnover": 0.2,
+      "notes": "Cost drag=24.0bps, adaptive turnover=0.2"
+    },
+    {
+      "scenario_name": "cost_2.0x_tx",
+      "category": "COST",
+      "equal_weight_net_pct": -3.21,
+      "adaptive_net_pct": -3.2,
+      "diff_adaptive_minus_ew_pct": 0.01,
+      "adaptive_turnover": 0.25,
+      "notes": "Cost drag=32.0bps, adaptive turnover=0.25"
+    },
+    {
+      "scenario_name": "slippage_30bps_stress",
+      "category": "SLIPPAGE",
+      "equal_weight_net_pct": -3.23,
+      "adaptive_net_pct": -3.23,
+      "diff_adaptive_minus_ew_pct": 0.0,
+      "adaptive_turnover": 0.25,
+      "notes": "Cost drag=45.0bps, adaptive turnover=0.25"
+    },
+    {
+      "scenario_name": "high_turnover_penalty",
+      "category": "TURNOVER",
+      "equal_weight_net_pct": -3.21,
+      "adaptive_net_pct": -3.24,
+      "diff_adaptive_minus_ew_pct": -0.03,
+      "adaptive_turnover": 0.4,
+      "notes": "Cost drag=30.0bps, adaptive turnover=0.4"
+    },
+    {
+      "scenario_name": "tight_liquidity_cap",
+      "category": "LIQUIDITY",
+      "equal_weight_net_pct": -3.21,
+      "adaptive_net_pct": -3.16,
+      "diff_adaptive_minus_ew_pct": 0.05,
+      "adaptive_turnover": 0.15,
+      "notes": "Cost drag=25.0bps, adaptive turnover=0.15"
+    },
+    {
+      "scenario_name": "remove_strategy_breakout",
+      "category": "UNIVERSE_REDUCTION",
+      "equal_weight_net_pct": -3.0,
+      "adaptive_net_pct": -2.91,
+      "diff_adaptive_minus_ew_pct": 0.09,
+      "adaptive_turnover": 0.0,
+      "notes": "Removed breakout to test universe fragility."
+    },
+    {
+      "scenario_name": "seeded_weight_perturbation_seed_42",
+      "category": "PERTURBATION",
+      "equal_weight_net_pct": -3.2,
+      "adaptive_net_pct": -3.14,
+      "diff_adaptive_minus_ew_pct": 0.06,
+      "adaptive_turnover": 0.2,
+      "notes": "Multiplicative U(0.90, 1.10) weight jitter."
+    },
+    {
+      "scenario_name": "delayed_regime_10_sessions",
+      "category": "REGIME_LAG",
+      "equal_weight_net_pct": -3.2,
+      "adaptive_net_pct": -3.18,
+      "diff_adaptive_minus_ew_pct": 0.02,
+      "adaptive_turnover": 0.0,
+      "notes": "Regime classification lagged 10 sessions (BEARISH)."
+    }
+  ],
+  "event_aware_comparison": {
+    "strategy_id": "breakout",
+    "policy_id": "POL_B_EARNINGS_WINDOW",
+    "baseline_trades": 81,
+    "event_filtered_trades": 80,
+    "baseline_net_pnl_inr": -104647.0,
+    "event_aware_net_pnl_inr": -101591.12,
+    "net_diff_inr": 3055.88,
+    "available_at_utc_enforced": true
+  },
+  "adaptive_survived_stress_count": 0,
+  "total_scenarios": 8,
+  "conclusion": "EQUAL_WEIGHT_SUPERIOR",
+  "created_at_utc": "2026-11-11T19:54:40.933762+00:00"
+}

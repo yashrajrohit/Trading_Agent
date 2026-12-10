@@ -1,0 +1,48 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Logs
+logs/
+*.log
+
+# Data artifacts (runtime Parquet, JSON, Markdown, CSV, and SQLite)
+data/prices/
+data/benchmarks/
+data/indicators/
+data/backtests/
+data/scans/
+data/watchlists/
+data/trading/
+data/market_feed/
+data/paper_trading/
+data/portfolio_monitoring/
+data/processed/
+data/raw/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+quantbench.db
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+

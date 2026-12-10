@@ -1,0 +1,248 @@
+{
+  "rebalance_id": "PS9REB_8244B49A1E",
+  "decision_date": "2026-11-06",
+  "rebalance_mode": "THRESHOLD_BASED",
+  "should_rebalance": false,
+  "current_equity_inr": 998411.76,
+  "current_cash_inr": 56514.66,
+  "post_rebalance_cash_inr": 56514.66,
+  "estimated_turnover_pct": 0.0,
+  "estimated_total_costs_inr": 0.0,
+  "estimated_total_slippage_inr": 0.0,
+  "order_proposals": [
+    {
+      "symbol": "ADANIPORTS.NS",
+      "action": "SKIP_BELOW_THRESHOLD",
+      "current_shares": 49,
+      "target_shares": 49,
+      "delta_shares": 0,
+      "current_weight_pct": 9.5,
+      "target_weight_pct": 9.5,
+      "weight_diff_pct": -0.0,
+      "trade_value_inr": 0.0,
+      "estimated_transaction_cost_inr": 0.0,
+      "estimated_slippage_inr": 0.0,
+      "reason": "Within tolerance (|dw|=0.00%, notional=₹1937)."
+    },
+    {
+      "symbol": "BHARTIARTL.NS",
+      "action": "HOLD",
+      "current_shares": 45,
+      "target_shares": 45,
+      "delta_shares": 0,
+      "current_weight_pct": 9.5,
+      "target_weight_pct": 9.5,
+      "weight_diff_pct": 0.0,
+      "trade_value_inr": 0.0,
+      "estimated_transaction_cost_inr": 0.0,
+      "estimated_slippage_inr": 0.0,
+      "reason": "Within tolerance (|dw|=0.00%, notional=₹0)."
+    },
+    {
+      "symbol": "DRREDDY.NS",
+      "action": "HOLD",
+      "current_shares": 69,
+      "target_shares": 69,
+      "delta_shares": 0,
+      "current_weight_pct": 9.49,
+      "target_weight_pct": 9.5,
+      "weight_diff_pct": 0.01,
+      "trade_value_inr": 0.0,
+      "estimated_transaction_cost_inr": 0.0,
+      "estimated_slippage_inr": 0.0,
+      "reason": "Within tolerance (|dw|=0.01%, notional=₹0)."
+    },
+    {
+      "symbol": "HCLTECH.NS",
+      "action": "HOLD",
+      "current_shares": 65,
+      "target_shares": 65,
+      "delta_shares": 0,
+      "current_weight_pct": 9.37,
+      "target_weight_pct": 9.5,
+      "weight_diff_pct": 0.13,
+      "trade_value_inr": 0.0,
+      "estimated_transaction_cost_inr": 0.0,
+      "estimated_slippage_inr": 0.0,
+      "reason": "Within tolerance (|dw|=0.13%, notional=₹0)."
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "action": "HOLD",
+      "current_shares": 120,
+      "target_shares": 120,
+      "delta_shares": 0,
+      "current_weight_pct": 9.47,
+      "target_weight_pct": 9.5,
+      "weight_diff_pct": 0.03,
+      "trade_value_inr": 0.0,
+      "estimated_transaction_cost_inr": 0.0,
+      "estimated_slippage_inr": 0.0,
+      "reason": "Within tolerance (|dw|=0.03%, notional=₹0)."
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "action": "HOLD",
+      "current_shares": 60,
+      "target_shares": 60,
+      "delta_shares": 0,
+      "current_weight_pct": 9.44,
+      "target_weight_pct": 9.5,
+      "weight_diff_pct": 0.06,
+      "trade_value_inr": 0.0,
+      "estimated_transaction_cost_inr": 0.0,
+      "estimated_slippage_inr": 0.0,
+      "reason": "Within tolerance (|dw|=0.06%, notional=₹0)."
+    },
+    {
+      "symbol": "INFY.NS",
+      "action": "HOLD",
+      "current_shares": 80,
+      "target_shares": 80,
+      "delta_shares": 0,
+      "current_weight_pct": 9.47,
+      "target_weight_pct": 9.5,
+      "weight_diff_pct": 0.03,
+      "trade_value_inr": 0.0,
+      "estimated_transaction_cost_inr": 0.0,
+      "estimated_slippage_inr": 0.0,
+      "reason": "Within tolerance (|dw|=0.03%, notional=₹0)."
+    },
+    {
+      "symbol": "LT.NS",
+      "action": "HOLD",
+      "current_shares": 23,
+      "target_shares": 23,
+      "delta_shares": 0,
+      "current_weight_pct": 9.49,
+      "target_weight_pct": 9.5,
+      "weight_diff_pct": 0.01,
+      "trade_value_inr": 0.0,
+      "estimated_transaction_cost_inr": 0.0,
+      "estimated_slippage_inr": 0.0,
+      "reason": "Within tolerance (|dw|=0.01%, notional=₹0)."
+    },
+    {
+      "symbol": "M&M.NS",
+      "action": "HOLD",
+      "current_shares": 28,
+      "target_shares": 28,
+      "delta_shares": 0,
+      "current_weight_pct": 9.22,
+      "target_weight_pct": 9.5,
+      "weight_diff_pct": 0.28,
+      "trade_value_inr": 0.0,
+      "estimated_transaction_cost_inr": 0.0,
+      "estimated_slippage_inr": 0.0,
+      "reason": "Within tolerance (|dw|=0.28%, notional=₹0)."
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "action": "HOLD",
+      "current_shares": 71,
+      "target_shares": 71,
+      "delta_shares": 0,
+      "current_weight_pct": 9.39,
+      "target_weight_pct": 9.5,
+      "weight_diff_pct": 0.11,
+      "trade_value_inr": 0.0,
+      "estimated_transaction_cost_inr": 0.0,
+      "estimated_slippage_inr": 0.0,
+      "reason": "Within tolerance (|dw|=0.11%, notional=₹0)."
+    }
+  ],
+  "constraint_validation": {
+    "is_feasible": true,
+    "hard_violations": 0,
+    "soft_warnings": 0,
+    "conflicting_constraints": [],
+    "soft_relaxations_applied": [],
+    "checks": [
+      {
+        "constraint_name": "long_only",
+        "passed": true,
+        "severity": "HARD",
+        "limit_value": 0.0,
+        "observed_value": 9.2188,
+        "details": "All weights >= 0"
+      },
+      {
+        "constraint_name": "max_invested_capital_pct",
+        "passed": true,
+        "severity": "HARD",
+        "limit_value": 95.0,
+        "observed_value": 94.3395,
+        "details": "Invested=94.34% vs max 95.00%"
+      },
+      {
+        "constraint_name": "min_cash_reserve_pct",
+        "passed": true,
+        "severity": "HARD",
+        "limit_value": 5.0,
+        "observed_value": 5.6605,
+        "details": "Cash=5.66% vs min 5.00%"
+      },
+      {
+        "constraint_name": "max_single_stock_weight_pct",
+        "passed": true,
+        "severity": "HARD",
+        "limit_value": 10.0,
+        "observed_value": 9.5044,
+        "details": "Max stock=9.50% vs cap 10.00%"
+      },
+      {
+        "constraint_name": "max_holdings",
+        "passed": true,
+        "severity": "HARD",
+        "limit_value": 10.0,
+        "observed_value": 10.0,
+        "details": "Holdings=10 vs max 10"
+      },
+      {
+        "constraint_name": "restricted_and_invalid_data",
+        "passed": true,
+        "severity": "HARD",
+        "limit_value": 0.0,
+        "observed_value": 0.0,
+        "details": "Clean"
+      },
+      {
+        "constraint_name": "max_industry_weight_pct",
+        "passed": true,
+        "severity": "HARD",
+        "limit_value": 20.0,
+        "observed_value": 18.9162,
+        "details": "Max industry=18.92% vs cap 20.00%"
+      },
+      {
+        "constraint_name": "max_sector_weight_pct",
+        "passed": true,
+        "severity": "HARD",
+        "limit_value": 30.0,
+        "observed_value": 18.9162,
+        "details": "Max sector=18.92% (missing_sector_positions=6)"
+      },
+      {
+        "constraint_name": "max_strategy_weight_pct",
+        "passed": true,
+        "severity": "HARD",
+        "limit_value": 100.0,
+        "observed_value": 94.3395,
+        "details": "Max strategy=94.34% vs cap 100.00%"
+      },
+      {
+        "constraint_name": "max_turnover_pct",
+        "passed": true,
+        "severity": "HARD",
+        "limit_value": 30.0,
+        "observed_value": 0.0001,
+        "details": "One-way turnover=0.00% vs cap 30.00%"
+      }
+    ]
+  },
+  "explanation": "Rebalance (THRESHOLD_BASED): 0 trades proposed, turnover=0.00%, costs=₹0.00, post_cash=₹56,514.66.",
+  "paper_execution_performed": false,
+  "warnings": [],
+  "config_hash": "6432c783e3fc7e2a",
+  "created_at_utc": "2026-11-11T17:16:42.130024+00:00"
+}

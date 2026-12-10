@@ -1,0 +1,49 @@
+{
+  "experiment_id": "EXP_OUT__TREND__FB92B670_2CD8",
+  "experiment_type": "OUT_OF_SAMPLE",
+  "strategy_id": "trend_following",
+  "strategy_version_id": "SVER_TREND_FO_76BACD05A9",
+  "experiment_config_hash": "fb92b670d01d9c27",
+  "data_manifest_hash": "b4ec972c20b5417e",
+  "period": "2026-07-01..2026-08-05",
+  "random_seed": 42,
+  "eligibility_status": "ELIGIBLE_WITH_LIMITATIONS",
+  "is_survivorship_bias_free": false,
+  "universe_method": "CURRENT_UNIVERSE_FALLBACK",
+  "generated_at": "2026-11-11T20:15:27.540251+05:30",
+  "results": {
+    "promotion_id": "PROM_BEEAD53484",
+    "experiment_id": "EXP_OUT__TREND__FB92B670_2CD8",
+    "strategy_version_id": "SVER_TREND_FO_76BACD05A9",
+    "strategy_id": "trend_following",
+    "status": "INSUFFICIENT_EVIDENCE",
+    "config_hash": "eec09c6188c4b234",
+    "criteria_checks": {
+      "data_eligible": true,
+      "walk_forward_present": true,
+      "walk_forward_consistency": false,
+      "oos_present": true,
+      "oos_uncontaminated": true,
+      "oos_min_trades": false,
+      "oos_positive_expectancy": false,
+      "oos_drawdown_limit": true,
+      "robustness_present": true,
+      "robustness_not_fragile": false,
+      "statistical_present": true,
+      "statistical_non_negative": false
+    },
+    "reasons": [
+      "Walk-forward negative fold fraction 1.00 > limit 0.50.",
+      "OOS trade count 0 < minimum 15.",
+      "OOS expectancy \u20b9-1.00 <= threshold \u20b90.00.",
+      "Robustness classification rejected: INSUFFICIENT_EVIDENCE.",
+      "Statistical classification failed gate: INSUFFICIENT_SAMPLE.",
+      "Survivorship notice: historical membership is NOT fully survivorship-bias-free."
+    ],
+    "manual_review_required": true,
+    "manual_review_approved": false,
+    "reviewer": null,
+    "reviewed_at": null,
+    "created_at": "2026-11-11T20:15:27.537510+05:30"
+  }
+}

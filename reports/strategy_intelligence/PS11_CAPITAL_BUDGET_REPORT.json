@@ -1,0 +1,102 @@
+{
+  "budget_id": "PS11BUD_DF4C0A2F67",
+  "as_of_date": "2026-10-30",
+  "total_capital_inr": 1000000.0,
+  "rows": [
+    {
+      "strategy_id": "breakout",
+      "allocated_weight": 0.2375,
+      "allocated_capital_inr": 237500.0,
+      "utilization_pct": 28.3,
+      "return_on_allocated_capital_pct": -10.46,
+      "risk_contribution_pct": 25.68,
+      "cost_contribution_inr": 6263.11,
+      "turnover_contribution": 0.0,
+      "drawdown_contribution_pct": 2.68,
+      "capacity_5pct_adv_inr": 899379039.3,
+      "capacity_utilization_pct": 0.0264,
+      "diversification_contribution": -1.93,
+      "warnings": [
+        "NEGATIVE_EXPECTANCY_STRATEGY"
+      ]
+    },
+    {
+      "strategy_id": "mean_reversion",
+      "allocated_weight": 0.0,
+      "allocated_capital_inr": 0.0,
+      "utilization_pct": 0.0,
+      "return_on_allocated_capital_pct": 0.0,
+      "risk_contribution_pct": null,
+      "cost_contribution_inr": 0.0,
+      "turnover_contribution": 0.0,
+      "drawdown_contribution_pct": 0.0,
+      "capacity_5pct_adv_inr": 899379039.3,
+      "capacity_utilization_pct": 0.0,
+      "diversification_contribution": null,
+      "warnings": [
+        "INACTIVE_ZERO_UTILIZATION",
+        "INSUFFICIENT_SAMPLE_TRADES:0"
+      ]
+    },
+    {
+      "strategy_id": "momentum",
+      "allocated_weight": 0.2375,
+      "allocated_capital_inr": 237500.0,
+      "utilization_pct": 40.96,
+      "return_on_allocated_capital_pct": -6.32,
+      "risk_contribution_pct": 25.11,
+      "cost_contribution_inr": 5852.38,
+      "turnover_contribution": 0.0,
+      "drawdown_contribution_pct": 2.21,
+      "capacity_5pct_adv_inr": 899379039.3,
+      "capacity_utilization_pct": 0.0264,
+      "diversification_contribution": -1.36,
+      "warnings": [
+        "NEGATIVE_EXPECTANCY_STRATEGY"
+      ]
+    },
+    {
+      "strategy_id": "pullback",
+      "allocated_weight": 0.2375,
+      "allocated_capital_inr": 237500.0,
+      "utilization_pct": 38.72,
+      "return_on_allocated_capital_pct": -2.34,
+      "risk_contribution_pct": 27.63,
+      "cost_contribution_inr": 6971.83,
+      "turnover_contribution": 0.0,
+      "drawdown_contribution_pct": 1.29,
+      "capacity_5pct_adv_inr": 899379039.3,
+      "capacity_utilization_pct": 0.0264,
+      "diversification_contribution": -3.88,
+      "warnings": [
+        "NEGATIVE_EXPECTANCY_STRATEGY",
+        "HIGH_EXECUTION_COST_DRAG"
+      ]
+    },
+    {
+      "strategy_id": "trend_following",
+      "allocated_weight": 0.2375,
+      "allocated_capital_inr": 237500.0,
+      "utilization_pct": 24.36,
+      "return_on_allocated_capital_pct": -2.26,
+      "risk_contribution_pct": 21.58,
+      "cost_contribution_inr": 3171.94,
+      "turnover_contribution": 0.0,
+      "drawdown_contribution_pct": 1.02,
+      "capacity_5pct_adv_inr": 899379039.3,
+      "capacity_utilization_pct": 0.0264,
+      "diversification_contribution": 2.17,
+      "warnings": [
+        "NEGATIVE_EXPECTANCY_STRATEGY"
+      ]
+    }
+  ],
+  "system_warnings": [
+    "breakout: NEGATIVE_EXPECTANCY_STRATEGY",
+    "momentum: NEGATIVE_EXPECTANCY_STRATEGY",
+    "pullback: NEGATIVE_EXPECTANCY_STRATEGY, HIGH_EXECUTION_COST_DRAG",
+    "trend_following: NEGATIVE_EXPECTANCY_STRATEGY",
+    "RESEARCH_ONLY: Capital budgets are advisory simulations and never auto-modify live accounts."
+  ],
+  "created_at_utc": "2026-11-11T19:52:58.263364+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "experiment_id": "EXP_BASE_TREND__6B545739_BFD0",
+  "experiment_type": "BASELINE",
+  "strategy_id": "trend_following",
+  "strategy_version_id": "SVER_TREND_FO_76BACD05A9",
+  "experiment_config_hash": "6b5457397906b6ce",
+  "data_manifest_hash": "b4ec972c20b5417e",
+  "period": "2026-07-01..2026-08-05",
+  "random_seed": 42,
+  "eligibility_status": "ELIGIBLE_WITH_LIMITATIONS",
+  "is_survivorship_bias_free": false,
+  "universe_method": "CURRENT_UNIVERSE_FALLBACK",
+  "generated_at": "2026-11-11T20:05:20.781920+05:30",
+  "results": {
+    "strategy_id": "trend_following",
+    "strategy_version_id": "SVER_TREND_FO_76BACD05A9",
+    "experiment_id": "EXP_BASE_TREND__6B545739_BFD0",
+    "run_id": "BRUN_9E7EFA620F",
+    "metrics": {
+      "total_trades": 0,
+      "winning_trades": 0,
+      "losing_trades": 0,
+      "win_rate_pct": null,
+      "profit_factor": null,
+      "expectancy_inr": null,
+      "gross_pnl": 0.0,
+      "net_pnl": 0.0,
+      "total_return_pct": 0.0,
+      "cagr_pct": 0.0,
+      "maximum_drawdown_pct": 0.0,
+      "sharpe_ratio": null,
+      "sortino_ratio": -15.875,
+      "calmar_ratio": null,
+      "avg_holding_days": 0.0,
+      "total_transaction_costs": 0.0,
+      "total_slippage_cost": 0.0,
+      "turnover_ratio": 0.0,
+      "average_exposure_pct": 0.0,
+      "benchmark_return_pct": 2.58,
+      "backtest_id": "BT_20260701_20260805_4fd488bf",
+      "is_survivorship_bias_free": false,
+      "sample_warning": "Zero completed trades executed in this window."
+    },
+    "regime_summary": [],
+    "diagnostics": [
+      "ZERO_TRADES: Strategy generated zero completed trades in the period.",
+      "SURVIVORSHIP_WARNING: Historical index membership fell back to current constituents."
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+candidate_index,status,params_hash,composite_score,train_net_pnl,val_net_pnl
+1,EVALUATED,7b066d307d4df325,-4.205,-494.63,-21675.31
+2,EVALUATED,47a9053e424a2b28,-1.78,-6987.31,-5415.96

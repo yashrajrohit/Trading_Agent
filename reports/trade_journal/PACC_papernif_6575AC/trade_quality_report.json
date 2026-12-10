@@ -1,0 +1,19 @@
+{
+  "account_id": "PACC_papernif_6575AC",
+  "generated_at": "2026-11-11T17:28:22.002580+05:30",
+  "behavioral": {
+    "account_id": "PACC_papernif_6575AC",
+    "trades_evaluated": 0,
+    "repeated_stop_modifications_trades": 0,
+    "frequent_early_exits_count": 0,
+    "risk_exceeded_count": 0,
+    "high_cost_impact_trades_count": 0,
+    "high_slippage_trades_count": 0,
+    "incomplete_plan_trades_count": 0,
+    "missing_signal_attribution_count": 0,
+    "stale_market_entry_count": 0,
+    "cancelled_or_rejected_orders_count": 0,
+    "patterns": []
+  },
+  "per_trade": []
+}

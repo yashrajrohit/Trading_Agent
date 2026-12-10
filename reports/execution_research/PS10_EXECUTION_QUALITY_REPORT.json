@@ -1,0 +1,22 @@
+{
+  "audit_id": "PS10DQ_CB1C9751AD",
+  "source_scope": "ps03=paper_nifty50_default+ps02_sim=True",
+  "total_orders_inspected": 500,
+  "total_fills_inspected": 500,
+  "observed_paper_orders_count": 0,
+  "simulated_backtest_orders_count": 500,
+  "valid_count": 0,
+  "valid_with_limitations_count": 500,
+  "incomplete_count": 0,
+  "invalid_count": 0,
+  "duplicate_fills_detected": 0,
+  "quantity_mismatches_detected": 0,
+  "invalid_transitions_detected": 0,
+  "missing_reference_count": 0,
+  "missing_l1_l2_microstructure": true,
+  "notes": [
+    "L1 bid/ask spreads, L2 order-book depth, tick-by-tick prints & true intraday VWAP/TWAP are UNAVAILABLE.",
+    "PS-03 paper account 'paper_nifty50_default' has 0 orders (SIGNAL_ONLY mode); simulated PS-02 records analyzed separately under SIMULATED provenance."
+  ],
+  "created_at_utc": "2026-11-11T18:35:37.494683+00:00"
+}

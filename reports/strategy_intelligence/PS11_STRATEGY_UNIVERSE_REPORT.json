@@ -1,0 +1,159 @@
+{
+  "report_id": "PS11UNI_5AB5C218E0",
+  "as_of_date": "2026-10-30",
+  "total_strategies": 5,
+  "eligible_count": 0,
+  "eligible_with_limitations_count": 0,
+  "research_only_count": 4,
+  "insufficient_evidence_count": 0,
+  "inactive_or_unavailable_count": 1,
+  "is_survivorship_bias_free": false,
+  "strategies": [
+    {
+      "strategy_id": "breakout",
+      "strategy_name": "Volume-Confirmed Range Breakout",
+      "strategy_version": "1.0.0",
+      "strategy_family": "BREAKOUT_VOLATILITY",
+      "config_hash": "35bf5ef8f09233d4",
+      "research_version_id": "SVER_BREAKOUT_C92B66CB19",
+      "available_from_date": null,
+      "is_active_at_cutoff": true,
+      "research_status": "EVALUATED_PS07",
+      "validation_status": "NEGATIVE_EXPECTANCY",
+      "robustness_status": "MISSING",
+      "promotion_status": "NONE",
+      "data_eligibility": "VALID_WITH_LIMITATIONS",
+      "execution_cost_eligibility": "UNPROFITABLE_AFTER_COSTS",
+      "risk_eligibility": "PASS",
+      "allocation_eligibility": "RESEARCH_ONLY",
+      "supported_regimes": [
+        "BULLISH",
+        "SIDEWAYS"
+      ],
+      "missing_evidence": [
+        "PS07_ROBUSTNESS_MISSING",
+        "PS07_WALK_FORWARD_MISSING"
+      ],
+      "as_of_date": "2026-10-30",
+      "provenance": "OBSERVED_RESEARCH_RECORD"
+    },
+    {
+      "strategy_id": "mean_reversion",
+      "strategy_name": "Bollinger Mean Reversion",
+      "strategy_version": "1.0.0",
+      "strategy_family": "MEAN_REVERSION",
+      "config_hash": "02599da6cb392827",
+      "research_version_id": "SVER_MEAN_REV_55F50C79C4",
+      "available_from_date": null,
+      "is_active_at_cutoff": false,
+      "research_status": "EVALUATED_PS07",
+      "validation_status": "INSUFFICIENT_SAMPLE",
+      "robustness_status": "MISSING",
+      "promotion_status": "NONE",
+      "data_eligibility": "VALID_WITH_LIMITATIONS",
+      "execution_cost_eligibility": "UNKNOWN",
+      "risk_eligibility": "PASS",
+      "allocation_eligibility": "INACTIVE",
+      "supported_regimes": [
+        "SIDEWAYS"
+      ],
+      "missing_evidence": [
+        "PS07_ROBUSTNESS_MISSING",
+        "PS07_WALK_FORWARD_MISSING"
+      ],
+      "as_of_date": "2026-10-30",
+      "provenance": "OBSERVED_RESEARCH_RECORD"
+    },
+    {
+      "strategy_id": "momentum",
+      "strategy_name": "Confirmed Momentum Strategy",
+      "strategy_version": "1.0.0",
+      "strategy_family": "TREND_MOMENTUM",
+      "config_hash": "4209cbf813e452c2",
+      "research_version_id": "SVER_MOMENTUM_B45ADD7A05",
+      "available_from_date": null,
+      "is_active_at_cutoff": true,
+      "research_status": "BACKTEST_ONLY_NO_PS07",
+      "validation_status": "MISSING",
+      "robustness_status": "MISSING",
+      "promotion_status": "NONE",
+      "data_eligibility": "VALID_WITH_LIMITATIONS",
+      "execution_cost_eligibility": "UNPROFITABLE_AFTER_COSTS",
+      "risk_eligibility": "PASS",
+      "allocation_eligibility": "RESEARCH_ONLY",
+      "supported_regimes": [
+        "BULLISH",
+        "MIXED",
+        "HIGH_VOLATILITY"
+      ],
+      "missing_evidence": [
+        "PS07_STATISTICAL_VALIDATION_MISSING",
+        "PS07_ROBUSTNESS_MISSING",
+        "PS07_WALK_FORWARD_MISSING"
+      ],
+      "as_of_date": "2026-10-30",
+      "provenance": "REPLAYED_BACKTEST_SIMULATION"
+    },
+    {
+      "strategy_id": "pullback",
+      "strategy_name": "Uptrend Support Pullback",
+      "strategy_version": "1.0.0",
+      "strategy_family": "MEAN_PULLBACK_TREND",
+      "config_hash": "7fc26e1168dd5761",
+      "research_version_id": "SVER_PULLBACK_5EF2E50648",
+      "available_from_date": null,
+      "is_active_at_cutoff": true,
+      "research_status": "BACKTEST_ONLY_NO_PS07",
+      "validation_status": "MISSING",
+      "robustness_status": "MISSING",
+      "promotion_status": "NONE",
+      "data_eligibility": "VALID_WITH_LIMITATIONS",
+      "execution_cost_eligibility": "UNPROFITABLE_AFTER_COSTS",
+      "risk_eligibility": "PASS",
+      "allocation_eligibility": "RESEARCH_ONLY",
+      "supported_regimes": [
+        "BULLISH",
+        "SIDEWAYS",
+        "MIXED",
+        "HIGH_VOLATILITY"
+      ],
+      "missing_evidence": [
+        "PS07_STATISTICAL_VALIDATION_MISSING",
+        "PS07_ROBUSTNESS_MISSING",
+        "PS07_WALK_FORWARD_MISSING"
+      ],
+      "as_of_date": "2026-10-30",
+      "provenance": "REPLAYED_BACKTEST_SIMULATION"
+    },
+    {
+      "strategy_id": "trend_following",
+      "strategy_name": "Multi-Timeframe Trend Following",
+      "strategy_version": "1.0.0",
+      "strategy_family": "TREND_MOMENTUM",
+      "config_hash": "eec09c6188c4b234",
+      "research_version_id": "SVER_TREND_FO_76BACD05A9",
+      "available_from_date": null,
+      "is_active_at_cutoff": true,
+      "research_status": "EVALUATED_PS07",
+      "validation_status": "INSUFFICIENT_SAMPLE",
+      "robustness_status": "PARAMETER_FRAGILE",
+      "promotion_status": "RESEARCH_ONLY",
+      "data_eligibility": "VALID_WITH_LIMITATIONS",
+      "execution_cost_eligibility": "UNPROFITABLE_AFTER_COSTS",
+      "risk_eligibility": "PASS",
+      "allocation_eligibility": "RESEARCH_ONLY",
+      "supported_regimes": [
+        "BULLISH",
+        "HIGH_VOLATILITY"
+      ],
+      "missing_evidence": [],
+      "as_of_date": "2026-10-30",
+      "provenance": "OBSERVED_RESEARCH_RECORD"
+    }
+  ],
+  "limitations": [
+    "Current NIFTY 50 constituent universe is non-survivorship-free (includes TMPV.NS INSUFFICIENT_DATA).",
+    "None of the PS-02 strategies hold manual promotion approval; negative expectancy strategies remain RESEARCH_ONLY."
+  ],
+  "created_at_utc": "2026-11-11T19:52:57.930123+00:00"
+}

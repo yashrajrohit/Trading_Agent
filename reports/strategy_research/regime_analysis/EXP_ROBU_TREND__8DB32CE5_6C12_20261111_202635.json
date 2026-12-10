@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROBU_TREND__8DB32CE5_6C12",
+  "experiment_type": "ROBUSTNESS",
+  "strategy_id": "trend_following",
+  "strategy_version_id": "SVER_TREND_FO_76BACD05A9",
+  "experiment_config_hash": "8db32ce592ffa172",
+  "data_manifest_hash": "b4ec972c20b5417e",
+  "period": "2026-07-01..2026-08-05",
+  "random_seed": 42,
+  "eligibility_status": "ELIGIBLE_WITH_LIMITATIONS",
+  "is_survivorship_bias_free": false,
+  "universe_method": "CURRENT_UNIVERSE_FALLBACK",
+  "generated_at": "2026-11-11T20:26:35.806296+05:30",
+  "results": {
+    "experiment_id": "EXP_ROBU_TREND__8DB32CE5_6C12",
+    "run_id": "REGRUN_10FE315116",
+    "strategy_id": "trend_following",
+    "regime_model_version": "WatchlistMarketRegimeDetector_v1",
+    "breakdown": [
+      {
+        "regime": "BULLISH",
+        "total_trades": 24,
+        "winning_trades": 10,
+        "losing_trades": 14,
+        "win_rate_pct": 41.67,
+        "gross_pnl": 17572.04,
+        "transaction_cost": 4578.74,
+        "net_pnl": 12993.3,
+        "profit_factor": 1.41,
+        "expectancy": 541.39,
+        "avg_holding_days": 6.54
+      }
+    ],
+    "regime_fragile": true,
+    "dominant_regime": "BULLISH",
+    "notes": [
+      "Trades heavily concentrated in regime 'BULLISH' (100.0%)."
+    ]
+  }
+}

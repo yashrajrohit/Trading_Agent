@@ -1,0 +1,83 @@
+{
+  "portfolio_run_id": "PS11PRT_7ABCCE63D9",
+  "as_of_date": "2026-10-30",
+  "allocation_method": "ALLOC_A_EQUAL_WEIGHT",
+  "conflict_policy": "NET_COMPATIBLE_EXPOSURE",
+  "total_capital_inr": 1000000.0,
+  "allocated_capital_inr": 950000.0,
+  "cash_reserve_inr": 50000.0,
+  "strategy_allocations_inr": {
+    "breakout": 237500.0,
+    "momentum": 237500.0,
+    "pullback": 237500.0,
+    "trend_following": 237500.0
+  },
+  "aggregated_stock_weights": {
+    "ADANIENT.NS": 0.158333,
+    "APOLLOHOSP.NS": 0.079167,
+    "BPCL.NS": 0.079167,
+    "HINDALCO.NS": 0.079167,
+    "ICICIBANK.NS": 0.079167,
+    "JSWSTEEL.NS": 0.158333,
+    "KOTAKBANK.NS": 0.2375,
+    "LT.NS": 0.079167
+  },
+  "aggregated_family_weights": {
+    "BREAKOUT_VOLATILITY": 0.2375,
+    "TREND_MOMENTUM": 0.475,
+    "MEAN_PULLBACK_TREND": 0.2375
+  },
+  "sector_metadata_missing_count": 8,
+  "gross_exposure_pct": 95.0,
+  "net_directional_exposure_pct": 95.0,
+  "conflicts_detected": 3,
+  "conflict_events": [
+    {
+      "symbol": "ADANIENT.NS",
+      "conflicting_strategies": {
+        "breakout": "BUY",
+        "momentum": "BUY"
+      },
+      "resolution_policy": "NET_COMPATIBLE_EXPOSURE",
+      "resolved_action": "OVERLAP_AGGREGATED",
+      "resolved_net_capital_inr": 158333.34,
+      "notes": "Multi-strategy overlapping stock signal handled."
+    },
+    {
+      "symbol": "JSWSTEEL.NS",
+      "conflicting_strategies": {
+        "momentum": "BUY",
+        "trend_following": "BUY"
+      },
+      "resolution_policy": "NET_COMPATIBLE_EXPOSURE",
+      "resolved_action": "OVERLAP_AGGREGATED",
+      "resolved_net_capital_inr": 158333.34,
+      "notes": "Multi-strategy overlapping stock signal handled."
+    },
+    {
+      "symbol": "KOTAKBANK.NS",
+      "conflicting_strategies": {
+        "breakout": "BUY",
+        "momentum": "BUY",
+        "trend_following": "BUY"
+      },
+      "resolution_policy": "NET_COMPATIBLE_EXPOSURE",
+      "resolved_action": "OVERLAP_AGGREGATED",
+      "resolved_net_capital_inr": 237500.01,
+      "notes": "Multi-strategy overlapping stock signal handled."
+    }
+  ],
+  "rejected_or_scaled_count": 1,
+  "estimated_execution_cost_inr": 1588.82,
+  "estimated_turnover_pct": 95.0,
+  "diversification_ratio": null,
+  "portfolio_capacity_5pct_adv_inr": 775831615.26,
+  "gross_pnl_inr": -32621.35,
+  "net_pnl_inr": -50797.96,
+  "warnings": [
+    "STOCK_SECTOR_MISSING:8 symbols lack sector metadata (preserved as missing).",
+    "SIGNAL_CONFLICTS_RESOLVED:3 multi-strategy overlaps/opposites resolved via NET_COMPATIBLE_EXPOSURE."
+  ],
+  "config_hash": "4a99a7d61b6399e5",
+  "created_at_utc": "2026-11-11T19:52:58.205242+00:00"
+}

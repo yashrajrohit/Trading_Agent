@@ -1,0 +1,1 @@
+event_id,trade_id,account_id,event_type,event_timestamp,recorded_timestamp,source_system,source_record_id,symbol,quantity,price,status

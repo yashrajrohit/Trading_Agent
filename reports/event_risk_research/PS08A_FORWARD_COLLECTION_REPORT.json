@@ -1,0 +1,126 @@
+{
+  "collection_id": "FWDCOL_15DAB778F2",
+  "trigger_mode": "MANUAL",
+  "status": "COMPLETED",
+  "total_sources_polled": 11,
+  "healthy_sources": 11,
+  "stale_or_failed_sources": 0,
+  "new_articles": 209,
+  "revised_articles": 51,
+  "new_events": 200,
+  "source_statuses": [
+    {
+      "source_id": "nse_corporate_announcements",
+      "status": "PERSISTED",
+      "fetched": 20,
+      "persisted": 20,
+      "duplicates": 0,
+      "revised": 0,
+      "stale": false,
+      "error": null
+    },
+    {
+      "source_id": "nse_rss_online",
+      "status": "PERSISTED",
+      "fetched": 50,
+      "persisted": 50,
+      "duplicates": 0,
+      "revised": 0,
+      "stale": false,
+      "error": null
+    },
+    {
+      "source_id": "nse_rss_corp_action",
+      "status": "PERSISTED",
+      "fetched": 50,
+      "persisted": 1,
+      "duplicates": 0,
+      "revised": 49,
+      "stale": false,
+      "error": null
+    },
+    {
+      "source_id": "nse_rss_board_meetings",
+      "status": "PERSISTED",
+      "fetched": 50,
+      "persisted": 47,
+      "duplicates": 3,
+      "revised": 0,
+      "stale": false,
+      "error": null
+    },
+    {
+      "source_id": "nse_rss_financial_results",
+      "status": "PERSISTED",
+      "fetched": 3,
+      "persisted": 1,
+      "duplicates": 0,
+      "revised": 2,
+      "stale": false,
+      "error": null
+    },
+    {
+      "source_id": "sebi_rss",
+      "status": "PERSISTED",
+      "fetched": 30,
+      "persisted": 15,
+      "duplicates": 15,
+      "revised": 0,
+      "stale": false,
+      "error": null
+    },
+    {
+      "source_id": "rbi_rss",
+      "status": "PERSISTED",
+      "fetched": 10,
+      "persisted": 0,
+      "duplicates": 10,
+      "revised": 0,
+      "stale": false,
+      "error": null
+    },
+    {
+      "source_id": "et_markets_rss",
+      "status": "PERSISTED",
+      "fetched": 50,
+      "persisted": 35,
+      "duplicates": 15,
+      "revised": 0,
+      "stale": false,
+      "error": null
+    },
+    {
+      "source_id": "livemint_markets_rss",
+      "status": "PERSISTED",
+      "fetched": 35,
+      "persisted": 20,
+      "duplicates": 15,
+      "revised": 0,
+      "stale": false,
+      "error": null
+    },
+    {
+      "source_id": "bs_markets_rss",
+      "status": "PERSISTED",
+      "fetched": 35,
+      "persisted": 20,
+      "duplicates": 15,
+      "revised": 0,
+      "stale": false,
+      "error": null
+    },
+    {
+      "source_id": "yfinance_rolling_news",
+      "status": "PERSISTED",
+      "fetched": 10,
+      "persisted": 0,
+      "duplicates": 10,
+      "revised": 0,
+      "stale": false,
+      "error": null
+    }
+  ],
+  "warnings": [],
+  "started_at_utc": "2026-11-11T16:48:52.069241+00:00",
+  "completed_at_utc": "2026-11-11T16:48:58.708820+00:00"
+}

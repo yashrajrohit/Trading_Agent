@@ -1,0 +1,1381 @@
+{
+  "generated_at_utc": "2026-11-12T00:04:51.818832+00:00",
+  "mode": "deterministic_demo",
+  "gemini_status": {
+    "status": "NOT_CONFIGURED",
+    "configured": false,
+    "enabled": true,
+    "model": "gemini-2.5-flash",
+    "transport": "REST_HTTPX",
+    "validated_live": false,
+    "fallback_mode_active": true,
+    "message": "GEMINI_API_KEY not configured in environment; agent operates in deterministic fallback mode.",
+    "checked_at_utc": "2026-11-12T00:04:34.399021+00:00"
+  },
+  "primary_session": {
+    "session_id": "AGSESS_3B6089408252",
+    "parent_session_id": null,
+    "user_objective": "Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.",
+    "execution_mode": "DETERMINISTIC_FALLBACK",
+    "status": "COMPLETED",
+    "gemini_status": "NOT_CONFIGURED",
+    "gemini_model": "gemini-2.5-flash",
+    "paper_account_id": "paper_hackathon_demo",
+    "plan": {
+      "objective": "Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.",
+      "paper_account_id": "paper_hackathon_demo",
+      "mode": "DETERMINISTIC_FALLBACK",
+      "steps": [
+        {
+          "step_no": 1,
+          "title": "Inspect Strategy Research & Eligibility (PS-07/PS-11)",
+          "tool_name": "get_strategy_research_eligibility",
+          "purpose": "Evaluate PS-07 promotions and PS-11 rankings honestly before selecting or adapting a strategy.",
+          "status": "COMPLETED"
+        },
+        {
+          "step_no": 2,
+          "title": "Read Market Regime & Scanner Opportunities",
+          "tool_name": "get_scanner_watchlist_opportunities",
+          "purpose": "Load real NSE universe candidates, composite scores, and regime context.",
+          "status": "PENDING"
+        },
+        {
+          "step_no": 3,
+          "title": "Inspect Target Stock & Point-in-Time News (PS-08)",
+          "tool_name": "get_news_and_events",
+          "purpose": "Check point-in-time company news/disclosures strictly <= market timestamp.",
+          "status": "COMPLETED"
+        },
+        {
+          "step_no": 4,
+          "title": "Run Backtest vs Cost-Matched Buy-and-Hold",
+          "tool_name": "backtest_strategy_vs_buy_hold",
+          "purpose": "Compare strategy return, Sharpe, and drawdown against same-universe Buy-and-Hold.",
+          "status": "COMPLETED"
+        },
+        {
+          "step_no": 5,
+          "title": "Deterministic Risk Sizing, Stop-Loss & Paper Account Check",
+          "tool_name": "evaluate_trade_risk_and_sizing",
+          "purpose": "Verify daily loss limit, kill switch, position sizing, and stop-loss validity.",
+          "status": "COMPLETED"
+        }
+      ],
+      "notes": [
+        "Running in DETERMINISTIC_FALLBACK mode because Gemini LLM is not configured/available."
+      ]
+    },
+    "decision": {
+      "final_action": "PAPER_BUY",
+      "selected_strategy": "trend_following",
+      "selected_symbol": "RELIANCE.NS",
+      "strategy_adapted_from": null,
+      "eligible_strategies": [
+        {
+          "strategy_id": "breakout",
+          "eligible": false,
+          "research_status": "RESEARCH_ONLY",
+          "allocation_weight": null,
+          "rationale": "NEGATIVE_NET_EXPECTANCY"
+        },
+        {
+          "strategy_id": "mean_reversion",
+          "eligible": false,
+          "research_status": "INACTIVE",
+          "allocation_weight": null,
+          "rationale": "ZERO_TRADES_INACTIVE"
+        },
+        {
+          "strategy_id": "momentum",
+          "eligible": false,
+          "research_status": "RESEARCH_ONLY",
+          "allocation_weight": null,
+          "rationale": "NEGATIVE_NET_EXPECTANCY"
+        },
+        {
+          "strategy_id": "pullback",
+          "eligible": false,
+          "research_status": "RESEARCH_ONLY",
+          "allocation_weight": null,
+          "rationale": "NEGATIVE_NET_EXPECTANCY"
+        },
+        {
+          "strategy_id": "trend_following",
+          "eligible": false,
+          "research_status": "RESEARCH_ONLY",
+          "allocation_weight": null,
+          "rationale": "NEGATIVE_NET_EXPECTANCY"
+        }
+      ],
+      "backtest_evidence": {
+        "strategy_id": "trend_following",
+        "universe": "NIFTY_50",
+        "start_date": "2026-09-15",
+        "end_date": "2026-11-06",
+        "strategy_return_pct": 0.35,
+        "strategy_sharpe": -3.735,
+        "strategy_max_drawdown_pct": 0.0,
+        "total_trades": 5,
+        "buy_and_hold_return_pct": 3.25,
+        "buy_and_hold_cagr_pct": 25.2,
+        "excess_return_vs_buy_hold_pct": -2.9,
+        "outperformed_buy_and_hold": false,
+        "backtest_run_id": "BT_20260915_20261106_6de2f5d9"
+      },
+      "risk_evaluation": {
+        "approved": true,
+        "rejection_reason": null,
+        "position_size_shares": 78,
+        "position_value_inr": 102960.0,
+        "stop_loss_price": 1256.35,
+        "target_price": 1447.3,
+        "daily_loss_pct": 3.32,
+        "kill_switch_active": false,
+        "warnings": [
+          "Authoritative sector metadata missing for RELIANCE.NS (allowed with warning)"
+        ]
+      },
+      "execution_summary": {
+        "executed": true,
+        "order_id": "PORD_PACC_paperhac_FAB8B8_20261112_113451_0008",
+        "protective_stop_order_id": "PORD_PACC_paperhac_FAB8B8_20261112_113456_0009",
+        "symbol": "RELIANCE.NS",
+        "side": "BUY",
+        "quantity": 78,
+        "fill_price": 1320.66,
+        "order_status": "FILLED",
+        "journal_trade_id": "TRD_FCDC829BD8791B",
+        "reconciled": true
+      },
+      "news_context_checked": true,
+      "news_events_count": 2,
+      "news_context_summary": "2 point-in-time event(s): EARNINGS_CALL: analyst_call | UNKNOWN_EVENT: UNKNOWN_EVENT",
+      "plain_language_explanation": "Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_113451_0008`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_113456_0009` @ \u20b91256.35). Note: PS-07/PS-11 marks all strategies as RESEARCH_ONLY (`INSUFFICIENT_EVIDENCE`), so this trade ran strictly inside the isolated sandbox research-trial account. Backtest (2026-09-15 to 2026-11-06, 5 trades): trend_following returned 0.35% (Sharpe -3.73, Max DD 0.00%) vs cost-matched same-universe Buy-and-Hold 3.25% (excess -2.9%). Point-in-time News Check: 2 point-in-time event(s): EARNINGS_CALL: analyst_call | UNKNOWN_EVENT: UNKNOWN_EVENT Risk & Sizing: Approved 78 shares (\u20b9102,960.00), Stop-Loss \u20b91256.35, Target \u20b91447.3, Daily Loss Util 3.32%.",
+      "safety_notes": [
+        "PAPER_TRADING_ONLY",
+        "HARD_RISK_GUARDRAILS_ACTIVE",
+        "PS-07/PS-11 reported INSUFFICIENT_EVIDENCE / RESEARCH_ONLY (no live-promoted strategy).",
+        "Executed strictly under isolated SANDBOX RESEARCH TRIAL mode."
+      ]
+    },
+    "tool_calls": [
+      {
+        "call_id": "AGCALL_F1473E398F",
+        "step_index": 0,
+        "tool_name": "get_paper_account_state",
+        "permission": "READ_ONLY",
+        "status": "SUCCESS",
+        "arguments": {
+          "paper_account_id": "paper_hackathon_demo",
+          "allow_create_isolated": true
+        },
+        "result_summary": {
+          "account_id": "PACC_paperhac_FAB8B8",
+          "account_name": "paper_hackathon_demo",
+          "account_status": "ACTIVE",
+          "kill_switch_state": "ACTIVE",
+          "kill_switch_reason": null,
+          "daily_loss_utilization_pct": 3.32,
+          "exposure_utilization_pct": 0.0,
+          "open_positions_count": 0,
+          "open_orders_count": 0,
+          "unprotected_symbols": [],
+          "is_fully_protected": true,
+          "total_equity": 999336.42,
+          "available_cash": 999336.42,
+          "positions": [],
+          "open_orders": []
+        },
+        "error_message": null,
+        "duration_ms": 1,
+        "created_at_utc": "2026-11-12T00:04:34.574084+00:00"
+      },
+      {
+        "call_id": "AGCALL_744632CD16",
+        "step_index": 1,
+        "tool_name": "get_strategy_research_eligibility",
+        "permission": "READ_ONLY",
+        "status": "SUCCESS",
+        "arguments": {
+          "preferred_strategy": "trend_following"
+        },
+        "result_summary": {
+          "ps07_promotions_total": 2,
+          "ps07_approved_live_count": 0,
+          "ps11_overall_conclusion": "INSUFFICIENT_EVIDENCE",
+          "ps11_research_only_verdict": "All strategies remain RESEARCH_ONLY (INSUFFICIENT_EVIDENCE). No allocation change or strategy promotion is justified by current OOS evidence.",
+          "ps11_eligible_positive_count": 0,
+          "current_regime": "BEARISH",
+          "strategy_eligibility": [
+            {
+              "strategy_id": "breakout",
+              "eligibility_status": "RESEARCH_ONLY",
+              "negative_expectancy_flagged": true,
+              "positive_allocation_blocked": true,
+              "reasons": [
+                "NEGATIVE_NET_EXPECTANCY"
+              ]
+            },
+            {
+              "strategy_id": "mean_reversion",
+              "eligibility_status": "INACTIVE",
+              "negative_expectancy_flagged": false,
+              "positive_allocation_blocked": true,
+              "reasons": [
+                "ZERO_TRADES_INACTIVE"
+              ]
+            },
+            {
+              "strategy_id": "momentum",
+              "eligibility_status": "RESEARCH_ONLY",
+              "negative_expectancy_flagged": true,
+              "positive_allocation_blocked": true,
+              "reasons": [
+                "NEGATIVE_NET_EXPECTANCY"
+              ]
+            },
+            {
+              "strategy_id": "pullback",
+              "eligibility_status": "RESEARCH_ONLY",
+              "negative_expectancy_flagged": true,
+              "positive_allocation_blocked": true,
+              "reasons": [
+                "NEGATIVE_NET_EXPECTANCY"
+              ]
+            },
+            {
+              "strategy_id": "trend_following",
+              "eligibility_status": "RESEARCH_ONLY",
+              "negative_expectancy_flagged": true,
+              "positive_allocation_blocked": true,
+              "reasons": [
+                "NEGATIVE_NET_EXPECTANCY"
+              ]
+            }
+          ],
+          "strategy_rankings": [
+            {
+              "rank": 1,
+              "strategy_id": "pullback",
+              "total_score": 40.16,
+              "eligibility_status": "RESEARCH_ONLY",
+              "confidence": "LOW",
+              "risk_warnings": [
+                "NEGATIVE_STRATEGY_RETURN:-2.34%"
+              ]
+            },
+            {
+              "rank": 2,
+              "strategy_id": "trend_following",
+              "total_score": 34.52,
+              "eligibility_status": "RESEARCH_ONLY",
+              "confidence": "MODERATE",
+              "risk_warnings": [
+                "NEGATIVE_STRATEGY_RETURN:-2.26%"
+              ]
+            },
+            {
+              "rank": 3,
+              "strategy_id": "momentum",
+              "total_score": 32.1,
+              "eligibility_status": "RESEARCH_ONLY",
+              "confidence": "LOW",
+              "risk_warnings": [
+                "NEGATIVE_STRATEGY_RETURN:-6.32%"
+              ]
+            },
+            {
+              "rank": 4,
+              "strategy_id": "breakout",
+              "total_score": 27.33,
+              "eligibility_status": "RESEARCH_ONLY",
+              "confidence": "LOW",
+              "risk_warnings": [
+                "ELEVATED_MAX_DRAWDOWN:11.30%",
+                "NEGATIVE_STRATEGY_RETURN:-10.46%"
+              ]
+            },
+            {
+              "rank": 5,
+              "strategy_id": "mean_reversion",
+              "total_score": 0.0,
+              "eligibility_status": "INACTIVE",
+              "confidence": "INSUFFICIENT",
+              "risk_warnings": [
+                "INACTIVE_ZERO_SIGNAL_HISTORY"
+              ]
+            }
+          ],
+          "recommended_research_strategy": "trend_following",
+          "no_eligible_strategy": true
+        },
+        "error_message": null,
+        "duration_ms": 9,
+        "created_at_utc": "2026-11-12T00:04:34.575591+00:00"
+      },
+      {
+        "call_id": "AGCALL_00BBB475FC",
+        "step_index": 2,
+        "tool_name": "get_stock_snapshot",
+        "permission": "READ_ONLY",
+        "status": "SUCCESS",
+        "arguments": {
+          "symbol": "RELIANCE.NS"
+        },
+        "result_summary": {
+          "symbol": "RELIANCE.NS",
+          "company_name": "Reliance Industries Ltd.",
+          "sector": null,
+          "latest_date": "2026-11-06",
+          "latest_close": 1320.0,
+          "atr_14": 31.83,
+          "rsi_14": 68.19,
+          "sma_50": 1235.59,
+          "sma_200": 1322.41,
+          "bars_available": 1237
+        },
+        "error_message": null,
+        "duration_ms": 15,
+        "created_at_utc": "2026-11-12T00:04:34.584083+00:00"
+      },
+      {
+        "call_id": "AGCALL_2EBA31C10C",
+        "step_index": 3,
+        "tool_name": "get_news_and_events",
+        "permission": "READ_ONLY",
+        "status": "SUCCESS",
+        "arguments": {
+          "symbol": "RELIANCE.NS",
+          "cutoff_iso": "2026-11-06T23:59:59+05:30",
+          "lookback_days": 14
+        },
+        "result_summary": {
+          "symbol": "RELIANCE.NS",
+          "cutoff_iso": "2026-11-06T23:59:59+05:30",
+          "lookback_days": 14,
+          "total_db_events_for_symbol": 50,
+          "point_in_time_events_count": 2,
+          "events": [
+            {
+              "event_id": "EVT_4B2E919D4EB022",
+              "category": "EARNINGS_CALL",
+              "headline": "analyst_call",
+              "sentiment": "NEUTRAL",
+              "importance_score": 43.2,
+              "available_at_utc": "2026-11-03T07:04:25+00:00"
+            },
+            {
+              "event_id": "EVT_977E093AE0DB44",
+              "category": "UNKNOWN_EVENT",
+              "headline": "UNKNOWN_EVENT",
+              "sentiment": "UNCERTAIN",
+              "importance_score": 33.2,
+              "available_at_utc": "2026-11-02T11:13:36+00:00"
+            }
+          ],
+          "note": "Found 2 point-in-time news/disclosure event(s)."
+        },
+        "error_message": null,
+        "duration_ms": 3,
+        "created_at_utc": "2026-11-12T00:04:34.601002+00:00"
+      },
+      {
+        "call_id": "AGCALL_994B3C5F64",
+        "step_index": 4,
+        "tool_name": "backtest_strategy_vs_buy_hold",
+        "permission": "READ_ONLY",
+        "status": "SUCCESS",
+        "arguments": {
+          "strategy_id": "trend_following",
+          "universe": "NIFTY_50",
+          "start_date": "2026-09-15",
+          "end_date": "2026-11-06",
+          "initial_capital": 1000000.0,
+          "risk_profile": "BALANCED"
+        },
+        "result_summary": {
+          "strategy_id": "trend_following",
+          "universe": "NIFTY_50",
+          "start_date": "2026-09-15",
+          "end_date": "2026-11-06",
+          "strategy_total_return_pct": 0.35,
+          "strategy_cagr_pct": 2.5,
+          "strategy_sharpe": -3.735,
+          "strategy_max_drawdown_pct": 0.0,
+          "total_trades": 5,
+          "buy_and_hold": {
+            "universe": "NIFTY_50",
+            "return_pct": 3.25,
+            "cagr_pct": 25.2,
+            "max_drawdown_pct": 5.71,
+            "excess_return_pct": -2.9,
+            "outperformed_buy_and_hold": false,
+            "transaction_costs_inr": 3059.01,
+            "note": "Cost-matched same-universe buy-and-hold (whole-share allocation, zero look-ahead)."
+          },
+          "backtest_run_id": "BT_20260915_20261106_6de2f5d9"
+        },
+        "error_message": null,
+        "duration_ms": 17121,
+        "created_at_utc": "2026-11-12T00:04:34.608876+00:00"
+      },
+      {
+        "call_id": "AGCALL_4B484AC1A1",
+        "step_index": 5,
+        "tool_name": "evaluate_trade_risk_and_sizing",
+        "permission": "READ_ONLY",
+        "status": "SUCCESS",
+        "arguments": {
+          "paper_account_id": "paper_hackathon_demo",
+          "symbol": "RELIANCE.NS",
+          "strategy_id": "trend_following"
+        },
+        "result_summary": {
+          "paper_account_id": "PACC_paperhac_FAB8B8",
+          "paper_account_name": "paper_hackathon_demo",
+          "symbol": "RELIANCE.NS",
+          "strategy_id": "trend_following",
+          "trade_plan_id": "TPLAN_AG_06353C29",
+          "risk_approval_id": "RISK_TAG_06353C29",
+          "approved": true,
+          "approved_quantity": 78,
+          "entry_price": 1320.0,
+          "stop_loss": 1256.35,
+          "target_price": 1447.3,
+          "position_value_inr": 102960.0,
+          "max_loss_inr": 4964.7,
+          "daily_loss_utilization_pct": 3.32,
+          "kill_switch_state": "ACTIVE",
+          "rejection_reasons": [],
+          "warnings": [
+            "Authoritative sector metadata missing for RELIANCE.NS (allowed with warning)"
+          ]
+        },
+        "error_message": null,
+        "duration_ms": 17,
+        "created_at_utc": "2026-11-12T00:04:51.733404+00:00"
+      },
+      {
+        "call_id": "AGCALL_AA5E7996D1",
+        "step_index": 6,
+        "tool_name": "submit_paper_buy_with_stop",
+        "permission": "PAPER_WRITE",
+        "status": "SUCCESS",
+        "arguments": {
+          "paper_account_id": "paper_hackathon_demo",
+          "symbol": "RELIANCE.NS",
+          "strategy_id": "trend_following",
+          "quantity": 78,
+          "entry_price": 1320.0,
+          "stop_loss": 1256.35,
+          "target_price": 1447.3,
+          "risk_approval_id": "RISK_TAG_06353C29",
+          "trade_plan_id": "TPLAN_AG_06353C29",
+          "user_objective": "Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.",
+          "benchmark_context": "trend_following return 0.35% vs Buy-and-Hold 3.25%",
+          "agent_session_id": "AGSESS_3B6089408252"
+        },
+        "result_summary": {
+          "executed": true,
+          "paper_account_id": "PACC_paperhac_FAB8B8",
+          "order_id": "PORD_PACC_paperhac_FAB8B8_20261112_113451_0008",
+          "order_status": "FILLED",
+          "symbol": "RELIANCE.NS",
+          "side": "BUY",
+          "quantity": 78,
+          "fill_price": 1320.66,
+          "stop_loss": 1256.35,
+          "protective_stop_order_id": "PORD_PACC_paperhac_FAB8B8_20261112_113456_0009",
+          "journal_trade_id": "TRD_FCDC829BD8791B",
+          "reconciled": true,
+          "reconciliation_status": "CLEAN"
+        },
+        "error_message": null,
+        "duration_ms": 33,
+        "created_at_utc": "2026-11-12T00:04:51.752585+00:00"
+      }
+    ],
+    "timeline": [
+      {
+        "event_id": "AGEVT_D8BBF41B23",
+        "seq_no": 1,
+        "event_type": "PLAN",
+        "title": "Initialized research & execution plan (DETERMINISTIC_FALLBACK)",
+        "detail": {
+          "steps": [
+            "Inspect Strategy Research & Eligibility (PS-07/PS-11)",
+            "Read Market Regime & Scanner Opportunities",
+            "Inspect Target Stock & Point-in-Time News (PS-08)",
+            "Run Backtest vs Cost-Matched Buy-and-Hold",
+            "Deterministic Risk Sizing, Stop-Loss & Paper Account Check"
+          ],
+          "paper_account_id": "paper_hackathon_demo"
+        },
+        "created_at_utc": "2026-11-12T00:04:34.567307+00:00"
+      },
+      {
+        "event_id": "AGEVT_B0E8F2FE7C",
+        "seq_no": 2,
+        "event_type": "TOOL_CALL",
+        "title": "Tool `get_paper_account_state` completed (1 ms)",
+        "detail": {
+          "tool_name": "get_paper_account_state",
+          "status": "SUCCESS",
+          "summary": {
+            "account_id": "PACC_paperhac_FAB8B8",
+            "account_name": "paper_hackathon_demo",
+            "account_status": "ACTIVE",
+            "kill_switch_state": "ACTIVE",
+            "kill_switch_reason": null,
+            "daily_loss_utilization_pct": 3.32,
+            "exposure_utilization_pct": 0.0,
+            "open_positions_count": 0,
+            "open_orders_count": 0,
+            "unprotected_symbols": [],
+            "is_fully_protected": true,
+            "total_equity": 999336.42,
+            "available_cash": 999336.42,
+            "positions": [],
+            "open_orders": []
+          }
+        },
+        "created_at_utc": "2026-11-12T00:04:34.575591+00:00"
+      },
+      {
+        "event_id": "AGEVT_B893DCF761",
+        "seq_no": 3,
+        "event_type": "TOOL_CALL",
+        "title": "Tool `get_strategy_research_eligibility` completed (9 ms)",
+        "detail": {
+          "tool_name": "get_strategy_research_eligibility",
+          "status": "SUCCESS",
+          "summary": {
+            "ps07_promotions_total": 2,
+            "ps07_approved_live_count": 0,
+            "ps11_overall_conclusion": "INSUFFICIENT_EVIDENCE",
+            "ps11_research_only_verdict": "All strategies remain RESEARCH_ONLY (INSUFFICIENT_EVIDENCE). No allocation change or strategy promotion is justified by current OOS evidence.",
+            "ps11_eligible_positive_count": 0,
+            "current_regime": "BEARISH",
+            "strategy_eligibility": [
+              {
+                "strategy_id": "breakout",
+                "eligibility_status": "RESEARCH_ONLY",
+                "negative_expectancy_flagged": true,
+                "positive_allocation_blocked": true,
+                "reasons": [
+                  "NEGATIVE_NET_EXPECTANCY"
+                ]
+              },
+              {
+                "strategy_id": "mean_reversion",
+                "eligibility_status": "INACTIVE",
+                "negative_expectancy_flagged": false,
+                "positive_allocation_blocked": true,
+                "reasons": [
+                  "ZERO_TRADES_INACTIVE"
+                ]
+              },
+              {
+                "strategy_id": "momentum",
+                "eligibility_status": "RESEARCH_ONLY",
+                "negative_expectancy_flagged": true,
+                "positive_allocation_blocked": true,
+                "reasons": [
+                  "NEGATIVE_NET_EXPECTANCY"
+                ]
+              },
+              {
+                "strategy_id": "pullback",
+                "eligibility_status": "RESEARCH_ONLY",
+                "negative_expectancy_flagged": true,
+                "positive_allocation_blocked": true,
+                "reasons": [
+                  "NEGATIVE_NET_EXPECTANCY"
+                ]
+              },
+              {
+                "strategy_id": "trend_following",
+                "eligibility_status": "RESEARCH_ONLY",
+                "negative_expectancy_flagged": true,
+                "positive_allocation_blocked": true,
+                "reasons": [
+                  "NEGATIVE_NET_EXPECTANCY"
+                ]
+              }
+            ],
+            "strategy_rankings": [
+              {
+                "rank": 1,
+                "strategy_id": "pullback",
+                "total_score": 40.16,
+                "eligibility_status": "RESEARCH_ONLY",
+                "confidence": "LOW",
+                "risk_warnings": [
+                  "NEGATIVE_STRATEGY_RETURN:-2.34%"
+                ]
+              },
+              {
+                "rank": 2,
+                "strategy_id": "trend_following",
+                "total_score": 34.52,
+                "eligibility_status": "RESEARCH_ONLY",
+                "confidence": "MODERATE",
+                "risk_warnings": [
+                  "NEGATIVE_STRATEGY_RETURN:-2.26%"
+                ]
+              },
+              {
+                "rank": 3,
+                "strategy_id": "momentum",
+                "total_score": 32.1,
+                "eligibility_status": "RESEARCH_ONLY",
+                "confidence": "LOW",
+                "risk_warnings": [
+                  "NEGATIVE_STRATEGY_RETURN:-6.32%"
+                ]
+              },
+              {
+                "rank": 4,
+                "strategy_id": "breakout",
+                "total_score": 27.33,
+                "eligibility_status": "RESEARCH_ONLY",
+                "confidence": "LOW",
+                "risk_warnings": [
+                  "ELEVATED_MAX_DRAWDOWN:11.30%",
+                  "NEGATIVE_STRATEGY_RETURN:-10.46%"
+                ]
+              },
+              {
+                "rank": 5,
+                "strategy_id": "mean_reversion",
+                "total_score": 0.0,
+                "eligibility_status": "INACTIVE",
+                "confidence": "INSUFFICIENT",
+                "risk_warnings": [
+                  "INACTIVE_ZERO_SIGNAL_HISTORY"
+                ]
+              }
+            ],
+            "recommended_research_strategy": "trend_following",
+            "no_eligible_strategy": true
+          }
+        },
+        "created_at_utc": "2026-11-12T00:04:34.584083+00:00"
+      },
+      {
+        "event_id": "AGEVT_1CAB6E3F0D",
+        "seq_no": 4,
+        "event_type": "TOOL_CALL",
+        "title": "Tool `get_stock_snapshot` completed (15 ms)",
+        "detail": {
+          "tool_name": "get_stock_snapshot",
+          "status": "SUCCESS",
+          "summary": {
+            "symbol": "RELIANCE.NS",
+            "company_name": "Reliance Industries Ltd.",
+            "sector": null,
+            "latest_date": "2026-11-06",
+            "latest_close": 1320.0,
+            "atr_14": 31.83,
+            "rsi_14": 68.19,
+            "sma_50": 1235.59,
+            "sma_200": 1322.41,
+            "bars_available": 1237
+          }
+        },
+        "created_at_utc": "2026-11-12T00:04:34.601002+00:00"
+      },
+      {
+        "event_id": "AGEVT_72713A3101",
+        "seq_no": 5,
+        "event_type": "TOOL_CALL",
+        "title": "Tool `get_news_and_events` completed (3 ms)",
+        "detail": {
+          "tool_name": "get_news_and_events",
+          "status": "SUCCESS",
+          "summary": {
+            "symbol": "RELIANCE.NS",
+            "cutoff_iso": "2026-11-06T23:59:59+05:30",
+            "lookback_days": 14,
+            "total_db_events_for_symbol": 50,
+            "point_in_time_events_count": 2,
+            "events": [
+              {
+                "event_id": "EVT_4B2E919D4EB022",
+                "category": "EARNINGS_CALL",
+                "headline": "analyst_call",
+                "sentiment": "NEUTRAL",
+                "importance_score": 43.2,
+                "available_at_utc": "2026-11-03T07:04:25+00:00"
+              },
+              {
+                "event_id": "EVT_977E093AE0DB44",
+                "category": "UNKNOWN_EVENT",
+                "headline": "UNKNOWN_EVENT",
+                "sentiment": "UNCERTAIN",
+                "importance_score": 33.2,
+                "available_at_utc": "2026-11-02T11:13:36+00:00"
+              }
+            ],
+            "note": "Found 2 point-in-time news/disclosure event(s)."
+          }
+        },
+        "created_at_utc": "2026-11-12T00:04:34.608876+00:00"
+      },
+      {
+        "event_id": "AGEVT_386F047D3A",
+        "seq_no": 6,
+        "event_type": "TOOL_CALL",
+        "title": "Tool `backtest_strategy_vs_buy_hold` completed (17121 ms)",
+        "detail": {
+          "tool_name": "backtest_strategy_vs_buy_hold",
+          "status": "SUCCESS",
+          "summary": {
+            "strategy_id": "trend_following",
+            "universe": "NIFTY_50",
+            "start_date": "2026-09-15",
+            "end_date": "2026-11-06",
+            "strategy_total_return_pct": 0.35,
+            "strategy_cagr_pct": 2.5,
+            "strategy_sharpe": -3.735,
+            "strategy_max_drawdown_pct": 0.0,
+            "total_trades": 5,
+            "buy_and_hold": {
+              "universe": "NIFTY_50",
+              "return_pct": 3.25,
+              "cagr_pct": 25.2,
+              "max_drawdown_pct": 5.71,
+              "excess_return_pct": -2.9,
+              "outperformed_buy_and_hold": false,
+              "transaction_costs_inr": 3059.01,
+              "note": "Cost-matched same-universe buy-and-hold (whole-share allocation, zero look-ahead)."
+            },
+            "backtest_run_id": "BT_20260915_20261106_6de2f5d9"
+          }
+        },
+        "created_at_utc": "2026-11-12T00:04:51.733404+00:00"
+      },
+      {
+        "event_id": "AGEVT_6BA2163069",
+        "seq_no": 7,
+        "event_type": "TOOL_CALL",
+        "title": "Tool `evaluate_trade_risk_and_sizing` completed (17 ms)",
+        "detail": {
+          "tool_name": "evaluate_trade_risk_and_sizing",
+          "status": "SUCCESS",
+          "summary": {
+            "paper_account_id": "PACC_paperhac_FAB8B8",
+            "paper_account_name": "paper_hackathon_demo",
+            "symbol": "RELIANCE.NS",
+            "strategy_id": "trend_following",
+            "trade_plan_id": "TPLAN_AG_06353C29",
+            "risk_approval_id": "RISK_TAG_06353C29",
+            "approved": true,
+            "approved_quantity": 78,
+            "entry_price": 1320.0,
+            "stop_loss": 1256.35,
+            "target_price": 1447.3,
+            "position_value_inr": 102960.0,
+            "max_loss_inr": 4964.7,
+            "daily_loss_utilization_pct": 3.32,
+            "kill_switch_state": "ACTIVE",
+            "rejection_reasons": [],
+            "warnings": [
+              "Authoritative sector metadata missing for RELIANCE.NS (allowed with warning)"
+            ]
+          }
+        },
+        "created_at_utc": "2026-11-12T00:04:51.752585+00:00"
+      },
+      {
+        "event_id": "AGEVT_17F5CC899F",
+        "seq_no": 8,
+        "event_type": "TOOL_CALL",
+        "title": "Tool `submit_paper_buy_with_stop` completed (33 ms)",
+        "detail": {
+          "tool_name": "submit_paper_buy_with_stop",
+          "status": "SUCCESS",
+          "summary": {
+            "executed": true,
+            "paper_account_id": "PACC_paperhac_FAB8B8",
+            "order_id": "PORD_PACC_paperhac_FAB8B8_20261112_113451_0008",
+            "order_status": "FILLED",
+            "symbol": "RELIANCE.NS",
+            "side": "BUY",
+            "quantity": 78,
+            "fill_price": 1320.66,
+            "stop_loss": 1256.35,
+            "protective_stop_order_id": "PORD_PACC_paperhac_FAB8B8_20261112_113456_0009",
+            "journal_trade_id": "TRD_FCDC829BD8791B",
+            "reconciled": true,
+            "reconciliation_status": "CLEAN"
+          }
+        },
+        "created_at_utc": "2026-11-12T00:04:51.784686+00:00"
+      },
+      {
+        "event_id": "AGEVT_63BEEA8878",
+        "seq_no": 9,
+        "event_type": "DECISION",
+        "title": "Planner finalized evidence gathering",
+        "detail": {
+          "thought": "Sufficient verified evidence collected across market, news, PS-07/PS-11, backtest, and risk."
+        },
+        "created_at_utc": "2026-11-12T00:04:51.784686+00:00"
+      },
+      {
+        "event_id": "AGEVT_51D04EF0A4",
+        "seq_no": 10,
+        "event_type": "MEMORY",
+        "title": "Saved agent decision `PAPER_BUY` to persistent research memory",
+        "detail": {
+          "selected_strategy": "trend_following",
+          "selected_symbol": "RELIANCE.NS"
+        },
+        "created_at_utc": "2026-11-12T00:04:51.784686+00:00"
+      }
+    ],
+    "safety_flags": {
+      "research_only": true,
+      "paper_trading_only": true,
+      "allow_real_money": false,
+      "allow_external_broker": false,
+      "hard_risk_guardrails": true
+    },
+    "created_at_utc": "2026-11-12T00:04:34.567307+00:00",
+    "completed_at_utc": "2026-11-12T00:04:51.790479+00:00"
+  },
+  "kill_switch_drill": {
+    "halted_state": "HALTED",
+    "buy_blocked_while_halted": true,
+    "block_message": "Kill switch is HALTED on account 'paper_hackathon_demo': DEMO_KILL_SWITCH_VERIFICATION",
+    "recovered_state": "ACTIVE"
+  },
+  "memory_followup_session": {
+    "session_id": "AGSESS_FD416727B07B",
+    "parent_session_id": "AGSESS_3B6089408252",
+    "user_objective": "Why did you execute or reject RELIANCE.NS in the previous analysis?",
+    "execution_mode": "DETERMINISTIC_FALLBACK",
+    "status": "COMPLETED",
+    "gemini_status": "NOT_CONFIGURED",
+    "gemini_model": "gemini-2.5-flash",
+    "paper_account_id": "paper_hackathon_demo",
+    "plan": {
+      "objective": "Why did you execute or reject RELIANCE.NS in the previous analysis?",
+      "paper_account_id": "paper_hackathon_demo",
+      "mode": "DETERMINISTIC_FALLBACK",
+      "steps": [
+        {
+          "step_no": 1,
+          "title": "Recall Prior Session Memory",
+          "tool_name": "get_prior_agent_memory",
+          "purpose": "Inspect earlier recorded agent decisions, rejected candidates, and risk logs.",
+          "status": "COMPLETED"
+        },
+        {
+          "step_no": 2,
+          "title": "Inspect Strategy Research & Eligibility (PS-07/PS-11)",
+          "tool_name": "get_strategy_research_eligibility",
+          "purpose": "Evaluate PS-07 promotions and PS-11 rankings honestly before selecting or adapting a strategy.",
+          "status": "PENDING"
+        },
+        {
+          "step_no": 3,
+          "title": "Read Market Regime & Scanner Opportunities",
+          "tool_name": "get_scanner_watchlist_opportunities",
+          "purpose": "Load real NSE universe candidates, composite scores, and regime context.",
+          "status": "PENDING"
+        },
+        {
+          "step_no": 4,
+          "title": "Inspect Target Stock & Point-in-Time News (PS-08)",
+          "tool_name": "get_news_and_events",
+          "purpose": "Check point-in-time company news/disclosures strictly <= market timestamp.",
+          "status": "PENDING"
+        },
+        {
+          "step_no": 5,
+          "title": "Run Backtest vs Cost-Matched Buy-and-Hold",
+          "tool_name": "backtest_strategy_vs_buy_hold",
+          "purpose": "Compare strategy return, Sharpe, and drawdown against same-universe Buy-and-Hold.",
+          "status": "PENDING"
+        },
+        {
+          "step_no": 6,
+          "title": "Deterministic Risk Sizing, Stop-Loss & Paper Account Check",
+          "tool_name": "evaluate_trade_risk_and_sizing",
+          "purpose": "Verify daily loss limit, kill switch, position sizing, and stop-loss validity.",
+          "status": "PENDING"
+        }
+      ],
+      "notes": [
+        "Running in DETERMINISTIC_FALLBACK mode because Gemini LLM is not configured/available."
+      ]
+    },
+    "decision": {
+      "final_action": "NO_TRADE",
+      "selected_strategy": "trend_following",
+      "selected_symbol": "RELIANCE.NS",
+      "strategy_adapted_from": null,
+      "eligible_strategies": [],
+      "backtest_evidence": null,
+      "risk_evaluation": {
+        "approved": false,
+        "rejection_reason": null,
+        "position_size_shares": 0,
+        "position_value_inr": 0.0,
+        "stop_loss_price": null,
+        "target_price": null,
+        "daily_loss_pct": 0.0,
+        "kill_switch_active": false,
+        "warnings": []
+      },
+      "execution_summary": null,
+      "news_context_checked": false,
+      "news_events_count": 0,
+      "news_context_summary": "News check was not required or skipped.",
+      "plain_language_explanation": "Decision: NO_TRADE for RELIANCE.NS (`trend_following`). Reason: PS-07/PS-11 concluded `RESEARCH_ONLY` with zero promoted live strategies, so capital preservation takes priority. Point-in-time News Check: News check was not required or skipped. Prior Memory Reference: Previous session `AGSESS_3B6089408252` recorded `PAPER_BUY` on `RELIANCE.NS`. Prior rationale: Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_113451_0008`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_113456_0009` @ \u20b91256.35). Note: PS-07/PS-11 marks all stra",
+      "safety_notes": [
+        "PAPER_TRADING_ONLY",
+        "HARD_RISK_GUARDRAILS_ACTIVE",
+        "PS-07/PS-11 reported INSUFFICIENT_EVIDENCE / RESEARCH_ONLY (no live-promoted strategy)."
+      ]
+    },
+    "tool_calls": [
+      {
+        "call_id": "AGCALL_0352117591",
+        "step_index": 0,
+        "tool_name": "get_prior_agent_memory",
+        "permission": "READ_ONLY",
+        "status": "SUCCESS",
+        "arguments": {
+          "symbol": "RELIANCE.NS",
+          "limit": 5,
+          "exclude_session_id": "AGSESS_FD416727B07B"
+        },
+        "result_summary": {
+          "matches_count": 5,
+          "sessions": [
+            {
+              "session_id": "AGSESS_3B6089408252",
+              "created_at_utc": "2026-11-12T00:04:34.567307+00:00",
+              "user_objective": "Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.",
+              "selected_strategy": "trend_following",
+              "final_action": "PAPER_BUY",
+              "selected_symbol": "RELIANCE.NS",
+              "symbols_evaluated": [
+                "RELIANCE.NS"
+              ],
+              "risk_evaluation": {
+                "approved": true,
+                "rejection_reason": null,
+                "position_size_shares": 78,
+                "position_value_inr": 102960.0,
+                "stop_loss_price": 1256.35,
+                "target_price": 1447.3,
+                "daily_loss_pct": 3.32,
+                "kill_switch_active": false,
+                "warnings": [
+                  "Authoritative sector metadata missing for RELIANCE.NS (allowed with warning)"
+                ]
+              },
+              "explanation_text": "Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_113451_0008`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_113456_0009` @ \u20b91256.35). Note: PS-07/PS-11 marks all strategies as RESEARCH_ONLY (`INSUFFICIENT_EVIDENCE`), so this trade ran strictly inside the isolated sandbox research-trial account. Backtest (2026-09-15 to 2026-11-06, 5 trades): trend_following returned 0.35% (Sharpe -3.73, Max DD 0.00%) vs cost-matched same-universe Buy-and-Hold 3.25% (excess -2.9%). Point-in-time News Check: 2 point-in-time event(s): EARNINGS_CALL: analyst_call | UNKNOWN_EVENT: UNKNOWN_EVENT Risk & Sizing: Approved 78 shares (\u20b9102,960.00), Stop-Loss \u20b91256.35, Target \u20b91447.3, Daily Loss Util 3.32%."
+            },
+            {
+              "session_id": "AGSESS_4D67C99581A9",
+              "created_at_utc": "2026-11-12T00:03:55.681513+00:00",
+              "user_objective": "Why did you execute or reject RELIANCE.NS in the previous analysis?",
+              "selected_strategy": "trend_following",
+              "final_action": "NO_TRADE",
+              "selected_symbol": "RELIANCE.NS",
+              "symbols_evaluated": [],
+              "risk_evaluation": {
+                "approved": false,
+                "rejection_reason": null,
+                "position_size_shares": 0,
+                "position_value_inr": 0.0,
+                "stop_loss_price": null,
+                "target_price": null,
+                "daily_loss_pct": 0.0,
+                "kill_switch_active": false,
+                "warnings": []
+              },
+              "explanation_text": "Decision: NO_TRADE for RELIANCE.NS (`trend_following`). Reason: PS-07/PS-11 concluded `RESEARCH_ONLY` with zero promoted live strategies, so capital preservation takes priority. Point-in-time News Check: News check was not required or skipped. Prior Memory Reference: Previous session `AGSESS_A4F973500B00` recorded `PAPER_BUY` on `RELIANCE.NS`. Prior rationale: Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_113355_0005`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_113400_0006` @ \u20b91256.35). Note: PS-07/PS-11 marks all stra"
+            },
+            {
+              "session_id": "AGSESS_A4F973500B00",
+              "created_at_utc": "2026-11-12T00:03:38.158818+00:00",
+              "user_objective": "Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.",
+              "selected_strategy": "trend_following",
+              "final_action": "PAPER_BUY",
+              "selected_symbol": "RELIANCE.NS",
+              "symbols_evaluated": [
+                "RELIANCE.NS"
+              ],
+              "risk_evaluation": {
+                "approved": true,
+                "rejection_reason": null,
+                "position_size_shares": 78,
+                "position_value_inr": 102960.0,
+                "stop_loss_price": 1256.35,
+                "target_price": 1447.3,
+                "daily_loss_pct": 1.66,
+                "kill_switch_active": false,
+                "warnings": [
+                  "Authoritative sector metadata missing for RELIANCE.NS (allowed with warning)"
+                ]
+              },
+              "explanation_text": "Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_113355_0005`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_113400_0006` @ \u20b91256.35). Note: PS-07/PS-11 marks all strategies as RESEARCH_ONLY (`INSUFFICIENT_EVIDENCE`), so this trade ran strictly inside the isolated sandbox research-trial account. Backtest (2026-09-15 to 2026-11-06, 5 trades): trend_following returned 0.35% (Sharpe -3.73, Max DD 0.00%) vs cost-matched same-universe Buy-and-Hold 3.25% (excess -2.9%). Point-in-time News Check: 2 point-in-time event(s): EARNINGS_CALL: analyst_call | UNKNOWN_EVENT: UNKNOWN_EVENT Risk & Sizing: Approved 78 shares (\u20b9102,960.00), Stop-Loss \u20b91256.35, Target \u20b91447.3, Daily Loss Util 1.66%."
+            },
+            {
+              "session_id": "AGSESS_75EF9F238352",
+              "created_at_utc": "2026-11-12T00:03:07.324717+00:00",
+              "user_objective": "Why did you execute or reject RELIANCE.NS in the previous analysis?",
+              "selected_strategy": "trend_following",
+              "final_action": "NO_TRADE",
+              "selected_symbol": "RELIANCE.NS",
+              "symbols_evaluated": [],
+              "risk_evaluation": {
+                "approved": false,
+                "rejection_reason": null,
+                "position_size_shares": 0,
+                "position_value_inr": 0.0,
+                "stop_loss_price": null,
+                "target_price": null,
+                "daily_loss_pct": 0.0,
+                "kill_switch_active": false,
+                "warnings": []
+              },
+              "explanation_text": "Decision: NO_TRADE for RELIANCE.NS (`trend_following`). Reason: PS-07/PS-11 concluded `RESEARCH_ONLY` with zero promoted live strategies, so capital preservation takes priority. Point-in-time News Check: News check was not required or skipped. Prior Memory Reference: Previous session `AGSESS_E35132C7DA64` recorded `PAPER_BUY` on `RELIANCE.NS`. Prior rationale: Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_101500_0002`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_101505_0003` @ \u20b91256.35). Note: PS-07/PS-11 marks all stra"
+            },
+            {
+              "session_id": "AGSESS_E35132C7DA64",
+              "created_at_utc": "2026-11-12T00:02:49.831913+00:00",
+              "user_objective": "Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.",
+              "selected_strategy": "trend_following",
+              "final_action": "PAPER_BUY",
+              "selected_symbol": "RELIANCE.NS",
+              "symbols_evaluated": [
+                "RELIANCE.NS"
+              ],
+              "risk_evaluation": {
+                "approved": true,
+                "rejection_reason": null,
+                "position_size_shares": 78,
+                "position_value_inr": 102960.0,
+                "stop_loss_price": 1256.35,
+                "target_price": 1447.3,
+                "daily_loss_pct": 0.0,
+                "kill_switch_active": false,
+                "warnings": [
+                  "Authoritative sector metadata missing for RELIANCE.NS (allowed with warning)"
+                ]
+              },
+              "explanation_text": "Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_101500_0002`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_101505_0003` @ \u20b91256.35). Note: PS-07/PS-11 marks all strategies as RESEARCH_ONLY (`INSUFFICIENT_EVIDENCE`), so this trade ran strictly inside the isolated sandbox research-trial account. Backtest (2026-09-15 to 2026-11-06, 5 trades): trend_following returned 0.35% (Sharpe -3.73, Max DD 0.00%) vs cost-matched same-universe Buy-and-Hold 3.25% (excess -2.9%). Point-in-time News Check: 2 point-in-time event(s): EARNINGS_CALL: analyst_call | UNKNOWN_EVENT: UNKNOWN_EVENT Risk & Sizing: Approved 78 shares (\u20b9102,960.00), Stop-Loss \u20b91256.35, Target \u20b91447.3, Daily Loss Util 0.00%."
+            }
+          ]
+        },
+        "error_message": null,
+        "duration_ms": 1,
+        "created_at_utc": "2026-11-12T00:04:51.798493+00:00"
+      }
+    ],
+    "timeline": [
+      {
+        "event_id": "AGEVT_E6F2AF5AF2",
+        "seq_no": 1,
+        "event_type": "PLAN",
+        "title": "Initialized research & execution plan (DETERMINISTIC_FALLBACK)",
+        "detail": {
+          "steps": [
+            "Recall Prior Session Memory",
+            "Inspect Strategy Research & Eligibility (PS-07/PS-11)",
+            "Read Market Regime & Scanner Opportunities",
+            "Inspect Target Stock & Point-in-Time News (PS-08)",
+            "Run Backtest vs Cost-Matched Buy-and-Hold",
+            "Deterministic Risk Sizing, Stop-Loss & Paper Account Check"
+          ],
+          "paper_account_id": "paper_hackathon_demo"
+        },
+        "created_at_utc": "2026-11-12T00:04:51.797891+00:00"
+      },
+      {
+        "event_id": "AGEVT_7662C935A0",
+        "seq_no": 2,
+        "event_type": "TOOL_CALL",
+        "title": "Tool `get_prior_agent_memory` completed (1 ms)",
+        "detail": {
+          "tool_name": "get_prior_agent_memory",
+          "status": "SUCCESS",
+          "summary": {
+            "matches_count": 5,
+            "sessions": [
+              {
+                "session_id": "AGSESS_3B6089408252",
+                "created_at_utc": "2026-11-12T00:04:34.567307+00:00",
+                "user_objective": "Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.",
+                "selected_strategy": "trend_following",
+                "final_action": "PAPER_BUY",
+                "selected_symbol": "RELIANCE.NS",
+                "symbols_evaluated": [
+                  "RELIANCE.NS"
+                ],
+                "risk_evaluation": {
+                  "approved": true,
+                  "rejection_reason": null,
+                  "position_size_shares": 78,
+                  "position_value_inr": 102960.0,
+                  "stop_loss_price": 1256.35,
+                  "target_price": 1447.3,
+                  "daily_loss_pct": 3.32,
+                  "kill_switch_active": false,
+                  "warnings": [
+                    "Authoritative sector metadata missing for RELIANCE.NS (allowed with warning)"
+                  ]
+                },
+                "explanation_text": "Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_113451_0008`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_113456_0009` @ \u20b91256.35). Note: PS-07/PS-11 marks all strategies as RESEARCH_ONLY (`INSUFFICIENT_EVIDENCE`), so this trade ran strictly inside the isolated sandbox research-trial account. Backtest (2026-09-15 to 2026-11-06, 5 trades): trend_following returned 0.35% (Sharpe -3.73, Max DD 0.00%) vs cost-matched same-universe Buy-and-Hold 3.25% (excess -2.9%). Point-in-time News Check: 2 point-in-time event(s): EARNINGS_CALL: analyst_call | UNKNOWN_EVENT: UNKNOWN_EVENT Risk & Sizing: Approved 78 shares (\u20b9102,960.00), Stop-Loss \u20b91256.35, Target \u20b91447.3, Daily Loss Util 3.32%."
+              },
+              {
+                "session_id": "AGSESS_4D67C99581A9",
+                "created_at_utc": "2026-11-12T00:03:55.681513+00:00",
+                "user_objective": "Why did you execute or reject RELIANCE.NS in the previous analysis?",
+                "selected_strategy": "trend_following",
+                "final_action": "NO_TRADE",
+                "selected_symbol": "RELIANCE.NS",
+                "symbols_evaluated": [],
+                "risk_evaluation": {
+                  "approved": false,
+                  "rejection_reason": null,
+                  "position_size_shares": 0,
+                  "position_value_inr": 0.0,
+                  "stop_loss_price": null,
+                  "target_price": null,
+                  "daily_loss_pct": 0.0,
+                  "kill_switch_active": false,
+                  "warnings": []
+                },
+                "explanation_text": "Decision: NO_TRADE for RELIANCE.NS (`trend_following`). Reason: PS-07/PS-11 concluded `RESEARCH_ONLY` with zero promoted live strategies, so capital preservation takes priority. Point-in-time News Check: News check was not required or skipped. Prior Memory Reference: Previous session `AGSESS_A4F973500B00` recorded `PAPER_BUY` on `RELIANCE.NS`. Prior rationale: Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_113355_0005`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_113400_0006` @ \u20b91256.35). Note: PS-07/PS-11 marks all stra"
+              },
+              {
+                "session_id": "AGSESS_A4F973500B00",
+                "created_at_utc": "2026-11-12T00:03:38.158818+00:00",
+                "user_objective": "Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.",
+                "selected_strategy": "trend_following",
+                "final_action": "PAPER_BUY",
+                "selected_symbol": "RELIANCE.NS",
+                "symbols_evaluated": [
+                  "RELIANCE.NS"
+                ],
+                "risk_evaluation": {
+                  "approved": true,
+                  "rejection_reason": null,
+                  "position_size_shares": 78,
+                  "position_value_inr": 102960.0,
+                  "stop_loss_price": 1256.35,
+                  "target_price": 1447.3,
+                  "daily_loss_pct": 1.66,
+                  "kill_switch_active": false,
+                  "warnings": [
+                    "Authoritative sector metadata missing for RELIANCE.NS (allowed with warning)"
+                  ]
+                },
+                "explanation_text": "Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_113355_0005`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_113400_0006` @ \u20b91256.35). Note: PS-07/PS-11 marks all strategies as RESEARCH_ONLY (`INSUFFICIENT_EVIDENCE`), so this trade ran strictly inside the isolated sandbox research-trial account. Backtest (2026-09-15 to 2026-11-06, 5 trades): trend_following returned 0.35% (Sharpe -3.73, Max DD 0.00%) vs cost-matched same-universe Buy-and-Hold 3.25% (excess -2.9%). Point-in-time News Check: 2 point-in-time event(s): EARNINGS_CALL: analyst_call | UNKNOWN_EVENT: UNKNOWN_EVENT Risk & Sizing: Approved 78 shares (\u20b9102,960.00), Stop-Loss \u20b91256.35, Target \u20b91447.3, Daily Loss Util 1.66%."
+              },
+              {
+                "session_id": "AGSESS_75EF9F238352",
+                "created_at_utc": "2026-11-12T00:03:07.324717+00:00",
+                "user_objective": "Why did you execute or reject RELIANCE.NS in the previous analysis?",
+                "selected_strategy": "trend_following",
+                "final_action": "NO_TRADE",
+                "selected_symbol": "RELIANCE.NS",
+                "symbols_evaluated": [],
+                "risk_evaluation": {
+                  "approved": false,
+                  "rejection_reason": null,
+                  "position_size_shares": 0,
+                  "position_value_inr": 0.0,
+                  "stop_loss_price": null,
+                  "target_price": null,
+                  "daily_loss_pct": 0.0,
+                  "kill_switch_active": false,
+                  "warnings": []
+                },
+                "explanation_text": "Decision: NO_TRADE for RELIANCE.NS (`trend_following`). Reason: PS-07/PS-11 concluded `RESEARCH_ONLY` with zero promoted live strategies, so capital preservation takes priority. Point-in-time News Check: News check was not required or skipped. Prior Memory Reference: Previous session `AGSESS_E35132C7DA64` recorded `PAPER_BUY` on `RELIANCE.NS`. Prior rationale: Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_101500_0002`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_101505_0003` @ \u20b91256.35). Note: PS-07/PS-11 marks all stra"
+              },
+              {
+                "session_id": "AGSESS_E35132C7DA64",
+                "created_at_utc": "2026-11-12T00:02:49.831913+00:00",
+                "user_objective": "Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.",
+                "selected_strategy": "trend_following",
+                "final_action": "PAPER_BUY",
+                "selected_symbol": "RELIANCE.NS",
+                "symbols_evaluated": [
+                  "RELIANCE.NS"
+                ],
+                "risk_evaluation": {
+                  "approved": true,
+                  "rejection_reason": null,
+                  "position_size_shares": 78,
+                  "position_value_inr": 102960.0,
+                  "stop_loss_price": 1256.35,
+                  "target_price": 1447.3,
+                  "daily_loss_pct": 0.0,
+                  "kill_switch_active": false,
+                  "warnings": [
+                    "Authoritative sector metadata missing for RELIANCE.NS (allowed with warning)"
+                  ]
+                },
+                "explanation_text": "Decision: PAPER_BUY 78 shares of RELIANCE.NS at \u20b91320.66 under `trend_following` (Order `PORD_PACC_paperhac_FAB8B8_20261112_101500_0002`, Protective SELL STOP_MARKET `PORD_PACC_paperhac_FAB8B8_20261112_101505_0003` @ \u20b91256.35). Note: PS-07/PS-11 marks all strategies as RESEARCH_ONLY (`INSUFFICIENT_EVIDENCE`), so this trade ran strictly inside the isolated sandbox research-trial account. Backtest (2026-09-15 to 2026-11-06, 5 trades): trend_following returned 0.35% (Sharpe -3.73, Max DD 0.00%) vs cost-matched same-universe Buy-and-Hold 3.25% (excess -2.9%). Point-in-time News Check: 2 point-in-time event(s): EARNINGS_CALL: analyst_call | UNKNOWN_EVENT: UNKNOWN_EVENT Risk & Sizing: Approved 78 shares (\u20b9102,960.00), Stop-Loss \u20b91256.35, Target \u20b91447.3, Daily Loss Util 0.00%."
+              }
+            ]
+          }
+        },
+        "created_at_utc": "2026-11-12T00:04:51.801476+00:00"
+      },
+      {
+        "event_id": "AGEVT_7A1493419B",
+        "seq_no": 3,
+        "event_type": "DECISION",
+        "title": "Planner finalized evidence gathering",
+        "detail": {
+          "thought": "Retrieved prior evaluation & rejection history from persistent memory."
+        },
+        "created_at_utc": "2026-11-12T00:04:51.802114+00:00"
+      },
+      {
+        "event_id": "AGEVT_7F23D45B79",
+        "seq_no": 4,
+        "event_type": "MEMORY",
+        "title": "Saved agent decision `NO_TRADE` to persistent research memory",
+        "detail": {
+          "selected_strategy": "trend_following",
+          "selected_symbol": "RELIANCE.NS"
+        },
+        "created_at_utc": "2026-11-12T00:04:51.802744+00:00"
+      }
+    ],
+    "safety_flags": {
+      "research_only": true,
+      "paper_trading_only": true,
+      "allow_real_money": false,
+      "allow_external_broker": false,
+      "hard_risk_guardrails": true
+    },
+    "created_at_utc": "2026-11-12T00:04:51.796681+00:00",
+    "completed_at_utc": "2026-11-12T00:04:51.805181+00:00"
+  },
+  "isolated_paper_account": {
+    "account_id": "PACC_paperhac_FAB8B8",
+    "account_name": "paper_hackathon_demo",
+    "account_status": "ACTIVE",
+    "kill_switch_state": "ACTIVE",
+    "kill_switch_reason": null,
+    "daily_loss_utilization_pct": 4.19,
+    "exposure_utilization_pct": 10.31,
+    "open_positions_count": 1,
+    "open_orders_count": 1,
+    "unprotected_symbols": [],
+    "is_fully_protected": true,
+    "total_equity": 999162.75,
+    "available_cash": 896202.75,
+    "positions": [
+      {
+        "symbol": "RELIANCE.NS",
+        "quantity": 78,
+        "average_entry_price": 1320.66,
+        "unrealized_pnl": -51.48
+      }
+    ],
+    "open_orders": [
+      {
+        "order_id": "PORD_PACC_paperhac_FAB8B8_20261112_113456_0009",
+        "symbol": "RELIANCE.NS",
+        "side": "SELL",
+        "order_type": "STOP_MARKET",
+        "quantity": 78,
+        "trigger_price": 1256.35,
+        "status": "ACCEPTED"
+      }
+    ]
+  },
+  "trade_journal": {
+    "paper_account_id": "PACC_paperhac_FAB8B8",
+    "entries_count": 6,
+    "reconciliation_status": "CLEAN",
+    "entries": [
+      {
+        "trade_id": "TRD_FCDC829BD8791B",
+        "symbol": "RELIANCE.NS",
+        "strategy_id": "trend_following",
+        "status": "OPEN",
+        "entry_price": null,
+        "quantity": 78,
+        "stop_loss": null,
+        "protective_stop_order_id": "PORD_PACC_paperhac_FAB8B8_20261112_113456_0009",
+        "news_context_summary": "Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\").",
+        "retail_plain_explanation": "[Agent Session AGSESS_3B6089408252] Objective: \"Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.\". The platform evaluated RELIANCE.NS under strategy 'trend_following' (regime: UNKNOWN). Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\"). Position size was set to 78 share(s) by the deterministic Risk Engine (maximum trade risk capped at \u20b94,964.70 within exposure limits). Stop-loss placed at \u20b91,256.35. An active protective SELL STOP_MARKET order (PORD_PACC_paperhac_FAB8B8_20261112_113456_0009) was placed in MockBroker to limit downside. Filled 78 share(s) at average price \u20b91,320.66. Position remains OPEN (78 shares held; current unrealized P&L: \u20b9-51.48). Realized Net P&L: \u20b9+0.00 | Fees: \u20b9122.19. trend_following return 0.35% vs Buy-and-Hold 3.25%"
+      },
+      {
+        "trade_id": "TRD_0708A26CFCB35B",
+        "symbol": "RELIANCE.NS",
+        "strategy_id": "trend_following",
+        "status": "CANCELLED",
+        "entry_price": null,
+        "quantity": 0,
+        "stop_loss": null,
+        "protective_stop_order_id": "PORD_PACC_paperhac_FAB8B8_20261112_113400_0006",
+        "news_context_summary": "Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\").",
+        "retail_plain_explanation": "[Agent Session AGSESS_3B6089408252] Objective: \"Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.\". The platform evaluated RELIANCE.NS under strategy 'trend_following' (regime: UNKNOWN). Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\"). Position size was set to 78 share(s) by the deterministic Risk Engine (maximum trade risk capped at \u20b94,964.70 within exposure limits). Stop-loss placed at \u20b91,256.35. An active protective SELL STOP_MARKET order (PORD_PACC_paperhac_FAB8B8_20261112_113400_0006) was placed in MockBroker to limit downside. Status: CANCELLED. Order lifecycle ended with status CANCELLED (0 open shares). Realized Net P&L: \u20b9+0.00 | Fees: \u20b90.00. trend_following return 0.35% vs Buy-and-Hold 3.25%"
+      },
+      {
+        "trade_id": "TRD_25DABEE30757E8",
+        "symbol": "RELIANCE.NS",
+        "strategy_id": "trend_following",
+        "status": "CLOSED",
+        "entry_price": null,
+        "quantity": 78,
+        "stop_loss": null,
+        "protective_stop_order_id": null,
+        "news_context_summary": "Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\").",
+        "retail_plain_explanation": "[Agent Session AGSESS_3B6089408252] Objective: \"Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.\". The platform evaluated RELIANCE.NS under strategy 'trend_following' (regime: UNKNOWN). Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\"). Position size was set to 78 share(s) by the deterministic Risk Engine (maximum trade risk capped at \u20b94,964.70 within exposure limits). Stop-loss placed at \u20b91,256.35. Stop-loss level was defined on the plan (protective broker stop not currently open). Filled 78 share(s) at average price \u20b91,320.66. Closed 78 share(s) via MARKET (MARKET); realized Net P&L = \u20b9-331.79 after \u20b9228.83 NSE fees. Realized Net P&L: \u20b9-331.79 | Fees: \u20b9228.83. trend_following return 0.35% vs Buy-and-Hold 3.25%"
+      },
+      {
+        "trade_id": "TRD_451AD988C705ED",
+        "symbol": "RELIANCE.NS",
+        "strategy_id": "trend_following",
+        "status": "CANCELLED",
+        "entry_price": null,
+        "quantity": 0,
+        "stop_loss": null,
+        "protective_stop_order_id": "PORD_PACC_paperhac_FAB8B8_20261112_101505_0003",
+        "news_context_summary": "Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\").",
+        "retail_plain_explanation": "[Agent Session AGSESS_3B6089408252] Objective: \"Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.\". The platform evaluated RELIANCE.NS under strategy 'trend_following' (regime: UNKNOWN). Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\"). Position size was set to 78 share(s) by the deterministic Risk Engine (maximum trade risk capped at \u20b94,964.70 within exposure limits). Stop-loss placed at \u20b91,256.35. An active protective SELL STOP_MARKET order (PORD_PACC_paperhac_FAB8B8_20261112_101505_0003) was placed in MockBroker to limit downside. Status: CANCELLED. Order lifecycle ended with status CANCELLED (0 open shares). Realized Net P&L: \u20b9+0.00 | Fees: \u20b90.00. trend_following return 0.35% vs Buy-and-Hold 3.25%"
+      },
+      {
+        "trade_id": "TRD_1B463024AC08E0",
+        "symbol": "RELIANCE.NS",
+        "strategy_id": "trend_following",
+        "status": "CLOSED",
+        "entry_price": null,
+        "quantity": 78,
+        "stop_loss": null,
+        "protective_stop_order_id": null,
+        "news_context_summary": "Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\").",
+        "retail_plain_explanation": "[Agent Session AGSESS_3B6089408252] Objective: \"Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.\". The platform evaluated RELIANCE.NS under strategy 'trend_following' (regime: UNKNOWN). Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\"). Position size was set to 78 share(s) by the deterministic Risk Engine (maximum trade risk capped at \u20b94,964.70 within exposure limits). Stop-loss placed at \u20b91,256.35. Stop-loss level was defined on the plan (protective broker stop not currently open). Filled 78 share(s) at average price \u20b91,320.66. Closed 78 share(s) via MARKET (MARKET); realized Net P&L = \u20b9-331.79 after \u20b9228.83 NSE fees. Realized Net P&L: \u20b9-331.79 | Fees: \u20b9228.83. trend_following return 0.35% vs Buy-and-Hold 3.25%"
+      },
+      {
+        "trade_id": "TRD_AF6F1CA50D8153",
+        "symbol": "RELIANCE.NS",
+        "strategy_id": "trend_following",
+        "status": "REJECTED",
+        "entry_price": null,
+        "quantity": 0,
+        "stop_loss": null,
+        "protective_stop_order_id": null,
+        "news_context_summary": "Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\").",
+        "retail_plain_explanation": "[Agent Session AGSESS_3B6089408252] Objective: \"Analyze trend_following on RELIANCE.NS, check point-in-time news and PS-07/PS-11, compare backtest vs cost-matched Buy-and-Hold, and execute one isolated paper trade with protective stop-loss.\". The platform evaluated RELIANCE.NS under strategy 'trend_following' (regime: UNKNOWN). Point-in-time news check reviewed 2 disclosure(s)/event(s) available up to decision time (latest: BROKERAGE_REPORT [UNCERTAIN] \u2014 \"brokerage_note\"). Position size was set to 78 share(s) by the deterministic Risk Engine (maximum trade risk capped at configured risk limits within exposure limits). Stop-loss placed at \u20b91,256.34. Stop-loss level was defined on the plan (protective broker stop not currently open). Status: REJECTED. Order lifecycle ended with status REJECTED (0 open shares). Realized Net P&L: \u20b9+0.00 | Fees: \u20b90.00. trend_following return 0.35% vs Buy-and-Hold 3.25%"
+      }
+    ]
+  }
+}

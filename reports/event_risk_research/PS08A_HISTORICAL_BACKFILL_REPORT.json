@@ -1,0 +1,34 @@
+{
+  "job_id": "BFJOB_20260701_20260831_96802525",
+  "source_id": "nse_corporate_announcements",
+  "universe_mode": "CURRENT_NIFTY50_BACKFILL",
+  "start_date": "2026-07-01",
+  "end_date": "2026-08-31",
+  "status": "COMPLETED",
+  "total_symbols": 1,
+  "completed_symbols": 1,
+  "total_windows": 1,
+  "successful_windows": 1,
+  "failed_windows": 0,
+  "fetched_records": 26,
+  "persisted_records": 0,
+  "duplicate_records": 26,
+  "revised_records": 0,
+  "events_processed": 0,
+  "config_hash": "c8c9d232048193d3",
+  "started_at_utc": "2026-11-11T16:45:35.231055+00:00",
+  "completed_at_utc": "2026-11-11T16:45:36.456051+00:00",
+  "symbol_coverage": {
+    "RELIANCE": 26
+  },
+  "monthly_coverage": {
+    "2026-07": 13,
+    "2026-08": 13
+  },
+  "yearly_coverage": {
+    "2026": 26
+  },
+  "limitations": [
+    "Universe mode 'CURRENT_NIFTY50_BACKFILL' is NOT free from historical survivorship bias for 2026-07-01..2026-08-31 (PIT provider mode=POINT_IN_TIME)."
+  ]
+}

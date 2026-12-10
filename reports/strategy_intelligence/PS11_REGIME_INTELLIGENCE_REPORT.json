@@ -1,0 +1,123 @@
+{
+  "report_id": "PS11REG_372FB2D0BA",
+  "as_of_date": "2026-10-30",
+  "current_regime": "BEARISH",
+  "regime_evidence_strength": 0.71,
+  "regime_explanation": "Bearish trend regime (71% bearish evidence). Index close (23053.1) < SMA50 (23254.7)",
+  "performance_by_regime": [
+    {
+      "strategy_id": "breakout",
+      "regime": "BULLISH",
+      "trades": 33,
+      "win_rate_pct": 18.18,
+      "net_pnl_inr": -52607.72,
+      "expectancy_inr": -1594.17,
+      "profit_factor": null
+    },
+    {
+      "strategy_id": "breakout",
+      "regime": "SIDEWAYS",
+      "trades": 48,
+      "win_rate_pct": 29.17,
+      "net_pnl_inr": -52039.33,
+      "expectancy_inr": -1084.15,
+      "profit_factor": null
+    },
+    {
+      "strategy_id": "momentum",
+      "regime": "BULLISH",
+      "trades": 36,
+      "win_rate_pct": 30.56,
+      "net_pnl_inr": -42951.65,
+      "expectancy_inr": -1193.1,
+      "profit_factor": null
+    },
+    {
+      "strategy_id": "momentum",
+      "regime": "MIXED",
+      "trades": 52,
+      "win_rate_pct": 32.69,
+      "net_pnl_inr": -20276.73,
+      "expectancy_inr": -389.94,
+      "profit_factor": null
+    },
+    {
+      "strategy_id": "pullback",
+      "regime": "BULLISH",
+      "trades": 16,
+      "win_rate_pct": 6.25,
+      "net_pnl_inr": -60852.97,
+      "expectancy_inr": -3803.31,
+      "profit_factor": null
+    },
+    {
+      "strategy_id": "pullback",
+      "regime": "HIGH_VOLATILITY",
+      "trades": 4,
+      "win_rate_pct": 100.0,
+      "net_pnl_inr": 32167.91,
+      "expectancy_inr": 8041.98,
+      "profit_factor": null
+    },
+    {
+      "strategy_id": "pullback",
+      "regime": "MIXED",
+      "trades": 31,
+      "win_rate_pct": 25.81,
+      "net_pnl_inr": -9475.14,
+      "expectancy_inr": -305.65,
+      "profit_factor": null
+    },
+    {
+      "strategy_id": "pullback",
+      "regime": "SIDEWAYS",
+      "trades": 45,
+      "win_rate_pct": 31.11,
+      "net_pnl_inr": 14750.82,
+      "expectancy_inr": 327.8,
+      "profit_factor": null
+    },
+    {
+      "strategy_id": "trend_following",
+      "regime": "BULLISH",
+      "trades": 52,
+      "win_rate_pct": 25.0,
+      "net_pnl_inr": -50675.13,
+      "expectancy_inr": -974.52,
+      "profit_factor": null
+    },
+    {
+      "strategy_id": "trend_following",
+      "regime": "HIGH_VOLATILITY",
+      "trades": 4,
+      "win_rate_pct": 100.0,
+      "net_pnl_inr": 28073.73,
+      "expectancy_inr": 7018.43,
+      "profit_factor": null
+    }
+  ],
+  "regime_conditioned_eligibility": {
+    "BULLISH": [
+      "breakout",
+      "momentum",
+      "pullback",
+      "trend_following"
+    ],
+    "HIGH_VOLATILITY": [
+      "pullback",
+      "trend_following"
+    ],
+    "MIXED": [
+      "momentum",
+      "pullback"
+    ],
+    "SIDEWAYS": [
+      "pullback"
+    ]
+  },
+  "transition_uncertainty_notes": [
+    "Regime transitions suffer delayed classification lag under moving-average/volatility indicators; avoid abrupt 0%->100% strategy rotations.",
+    "StrategyConfig restricts mean_reversion outside SIDEWAYS regimes, causing 0-trade inactivity in persistent BULLISH/MIXED windows."
+  ],
+  "created_at_utc": "2026-11-11T19:52:57.979422+00:00"
+}

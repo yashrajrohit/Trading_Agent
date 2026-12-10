@@ -1,0 +1,210 @@
+{
+  "experiment_id": "PS11CMP_5FC4EF9CCA",
+  "decision_date": "2026-10-29",
+  "start_date": "2026-01-01",
+  "end_date": "2026-10-30",
+  "baseline_method": "ALLOC_A_EQUAL_WEIGHT",
+  "method_rows": [
+    {
+      "method": "ALLOC_A_EQUAL_WEIGHT",
+      "weights": {
+        "breakout": 0.2375,
+        "momentum": 0.2375,
+        "pullback": 0.2375,
+        "trend_following": 0.2375
+      },
+      "gross_return_pct": -5.07,
+      "net_return_pct": -5.07,
+      "sharpe_ratio": -1.179,
+      "max_drawdown_pct": 5.85,
+      "annualized_volatility_pct": 5.35,
+      "turnover": 0.0,
+      "estimated_execution_cost_inr": 0.0,
+      "diversification_ratio": 1.2555,
+      "effective_num_strategies": 4.0,
+      "net_diff_vs_equal_weight_pct": 0.0,
+      "fallback_used": false,
+      "notes": []
+    },
+    {
+      "method": "ALLOC_B_EQUAL_RISK_CONTRIBUTION",
+      "weights": {
+        "breakout": 0.232626,
+        "momentum": 0.187549,
+        "pullback": 0.200883,
+        "trend_following": 0.328943
+      },
+      "gross_return_pct": -4.82,
+      "net_return_pct": -4.82,
+      "sharpe_ratio": -1.182,
+      "max_drawdown_pct": 5.28,
+      "annualized_volatility_pct": 5.08,
+      "turnover": 0.0,
+      "estimated_execution_cost_inr": 0.0,
+      "diversification_ratio": 1.2684,
+      "effective_num_strategies": 3.794,
+      "net_diff_vs_equal_weight_pct": 0.25,
+      "fallback_used": false,
+      "notes": []
+    },
+    {
+      "method": "ALLOC_C_INVERSE_VOLATILITY",
+      "weights": {
+        "breakout": 0.23315,
+        "momentum": 0.190735,
+        "pullback": 0.209956,
+        "trend_following": 0.316159
+      },
+      "gross_return_pct": -4.84,
+      "net_return_pct": -4.84,
+      "sharpe_ratio": -1.178,
+      "max_drawdown_pct": 5.34,
+      "annualized_volatility_pct": 5.12,
+      "turnover": 0.0,
+      "estimated_execution_cost_inr": 0.0,
+      "diversification_ratio": 1.2671,
+      "effective_num_strategies": 3.844,
+      "net_diff_vs_equal_weight_pct": 0.23,
+      "fallback_used": false,
+      "notes": []
+    },
+    {
+      "method": "ALLOC_D_RISK_BUDGETING",
+      "weights": {
+        "breakout": 0.198581,
+        "momentum": 0.193256,
+        "pullback": 0.17014,
+        "trend_following": 0.388024
+      },
+      "gross_return_pct": -4.56,
+      "net_return_pct": -4.56,
+      "sharpe_ratio": -1.139,
+      "max_drawdown_pct": 4.91,
+      "annualized_volatility_pct": 4.98,
+      "turnover": 0.0,
+      "estimated_execution_cost_inr": 0.0,
+      "diversification_ratio": 1.2699,
+      "effective_num_strategies": 3.521,
+      "net_diff_vs_equal_weight_pct": 0.51,
+      "fallback_used": false,
+      "notes": []
+    },
+    {
+      "method": "ALLOC_E_ROBUST_MEAN_VARIANCE",
+      "weights": {
+        "breakout": 0.0,
+        "momentum": 0.095,
+        "pullback": 0.4275,
+        "trend_following": 0.4275
+      },
+      "gross_return_pct": -2.52,
+      "net_return_pct": -2.52,
+      "sharpe_ratio": -0.571,
+      "max_drawdown_pct": 4.31,
+      "annualized_volatility_pct": 5.29,
+      "turnover": 0.0,
+      "estimated_execution_cost_inr": 0.0,
+      "diversification_ratio": 1.1898,
+      "effective_num_strategies": 2.41,
+      "net_diff_vs_equal_weight_pct": 2.55,
+      "fallback_used": false,
+      "notes": [
+        "ROBUST_MV_SHRUNK_EXPECTED_RETURNS_0.25X",
+        "CAPPED_MAX_WEIGHT:pullback",
+        "CAPPED_MAX_WEIGHT:trend_following"
+      ]
+    },
+    {
+      "method": "ALLOC_F_PERFORMANCE_AWARE",
+      "weights": {
+        "breakout": 0.2375,
+        "momentum": 0.2375,
+        "pullback": 0.2375,
+        "trend_following": 0.2375
+      },
+      "gross_return_pct": -5.07,
+      "net_return_pct": -5.07,
+      "sharpe_ratio": -1.179,
+      "max_drawdown_pct": 5.85,
+      "annualized_volatility_pct": 5.35,
+      "turnover": 0.0,
+      "estimated_execution_cost_inr": 0.0,
+      "diversification_ratio": 1.2555,
+      "effective_num_strategies": 4.0,
+      "net_diff_vs_equal_weight_pct": 0.0,
+      "fallback_used": false,
+      "notes": [
+        "PERFORMANCE_AWARE_WITH_50PCT_BASELINE_SHRINKAGE"
+      ]
+    },
+    {
+      "method": "ALLOC_G_DIVERSIFICATION_AWARE",
+      "weights": {
+        "breakout": 0.237157,
+        "momentum": 0.178539,
+        "pullback": 0.152051,
+        "trend_following": 0.382253
+      },
+      "gross_return_pct": -4.82,
+      "net_return_pct": -4.82,
+      "sharpe_ratio": -1.214,
+      "max_drawdown_pct": 5.17,
+      "annualized_volatility_pct": 4.96,
+      "turnover": 0.0,
+      "estimated_execution_cost_inr": 0.0,
+      "diversification_ratio": 1.2713,
+      "effective_num_strategies": 3.507,
+      "net_diff_vs_equal_weight_pct": 0.25,
+      "fallback_used": false,
+      "notes": []
+    },
+    {
+      "method": "ALLOC_H_REGIME_AWARE",
+      "weights": {
+        "breakout": 0.2375,
+        "momentum": 0.2375,
+        "pullback": 0.2375,
+        "trend_following": 0.2375
+      },
+      "gross_return_pct": -5.07,
+      "net_return_pct": -5.07,
+      "sharpe_ratio": -1.179,
+      "max_drawdown_pct": 5.85,
+      "annualized_volatility_pct": 5.35,
+      "turnover": 0.0,
+      "estimated_execution_cost_inr": 0.0,
+      "diversification_ratio": 1.2555,
+      "effective_num_strategies": 4.0,
+      "net_diff_vs_equal_weight_pct": 0.0,
+      "fallback_used": false,
+      "notes": [
+        "REGIME_AWARE:BEARISH_SHRINKAGE=0.5"
+      ]
+    },
+    {
+      "method": "ALLOC_I_COMBINED_ADAPTIVE",
+      "weights": {
+        "breakout": 0.220078,
+        "momentum": 0.218192,
+        "pullback": 0.22818,
+        "trend_following": 0.28355
+      },
+      "gross_return_pct": -4.84,
+      "net_return_pct": -4.84,
+      "sharpe_ratio": -1.152,
+      "max_drawdown_pct": 5.49,
+      "annualized_volatility_pct": 5.23,
+      "turnover": 0.0,
+      "estimated_execution_cost_inr": 0.0,
+      "diversification_ratio": 1.262,
+      "effective_num_strategies": 3.95,
+      "net_diff_vs_equal_weight_pct": 0.23,
+      "fallback_used": false,
+      "notes": []
+    }
+  ],
+  "conclusion": "EQUAL_WEIGHT_SUPERIOR",
+  "conclusion_rationale": "Both Combined Adaptive (-4.84%) and Equal Weight (-5.07%) lost money net of costs; complex adaptive allocation adds no positive justification.",
+  "config_hash": "4a99a7d61b6399e5",
+  "created_at_utc": "2026-11-11T19:52:58.079485+00:00"
+}

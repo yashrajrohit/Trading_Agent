@@ -1,0 +1,109 @@
+{
+  "estimation_date": "2026-11-06",
+  "portfolio_volatility_annual_pct": 12.7151,
+  "diversification_ratio": 1.9946,
+  "effective_n_positions": 10.0,
+  "top_risk_contributor_symbol": "BHARTIARTL.NS",
+  "sector_weights_pct": {
+    "MISSING_SECTOR": 56.47,
+    "Financial Services": 18.89,
+    "Technology": 9.45,
+    "Energy": 9.37
+  },
+  "industry_weights_pct": {
+    "Services": 9.49,
+    "Telecommunication": 9.48,
+    "Healthcare": 9.47,
+    "Information Technology": 18.81,
+    "Financial Services": 18.89,
+    "Construction": 9.47,
+    "Automobile and Auto Components": 9.2,
+    "Oil, Gas & Consumable Fuels": 9.37
+  },
+  "strategy_weights_pct": {
+    "ps09_pit_universe_screen": 94.18
+  },
+  "position_risks": [
+    {
+      "symbol": "BHARTIARTL.NS",
+      "weight": 0.094824,
+      "volatility_annual_pct": 26.3285,
+      "marginal_risk_contribution": 15.9028,
+      "component_risk_contribution": 1.508,
+      "pct_of_total_risk": 11.86
+    },
+    {
+      "symbol": "M&M.NS",
+      "weight": 0.092042,
+      "volatility_annual_pct": 25.4804,
+      "marginal_risk_contribution": 16.0072,
+      "component_risk_contribution": 1.4733,
+      "pct_of_total_risk": 11.59
+    },
+    {
+      "symbol": "INFY.NS",
+      "weight": 0.094512,
+      "volatility_annual_pct": 31.32,
+      "marginal_risk_contribution": 15.1346,
+      "component_risk_contribution": 1.4304,
+      "pct_of_total_risk": 11.25
+    },
+    {
+      "symbol": "HCLTECH.NS",
+      "weight": 0.0936,
+      "volatility_annual_pct": 30.1897,
+      "marginal_risk_contribution": 15.1249,
+      "component_risk_contribution": 1.4157,
+      "pct_of_total_risk": 11.13
+    },
+    {
+      "symbol": "ADANIPORTS.NS",
+      "weight": 0.094893,
+      "volatility_annual_pct": 32.3398,
+      "marginal_risk_contribution": 14.3357,
+      "component_risk_contribution": 1.3604,
+      "pct_of_total_risk": 10.7
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "weight": 0.09459,
+      "volatility_annual_pct": 23.9895,
+      "marginal_risk_contribution": 14.3057,
+      "component_risk_contribution": 1.3532,
+      "pct_of_total_risk": 10.64
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "weight": 0.09372,
+      "volatility_annual_pct": 30.269,
+      "marginal_risk_contribution": 13.7524,
+      "component_risk_contribution": 1.2889,
+      "pct_of_total_risk": 10.14
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "weight": 0.094272,
+      "volatility_annual_pct": 23.9092,
+      "marginal_risk_contribution": 10.8333,
+      "component_risk_contribution": 1.0213,
+      "pct_of_total_risk": 8.03
+    },
+    {
+      "symbol": "LT.NS",
+      "weight": 0.094707,
+      "volatility_annual_pct": 21.6694,
+      "marginal_risk_contribution": 10.1061,
+      "component_risk_contribution": 0.9571,
+      "pct_of_total_risk": 7.53
+    },
+    {
+      "symbol": "DRREDDY.NS",
+      "weight": 0.094737,
+      "volatility_annual_pct": 23.7834,
+      "marginal_risk_contribution": 9.5732,
+      "component_risk_contribution": 0.9069,
+      "pct_of_total_risk": 7.13
+    }
+  ],
+  "warnings": []
+}

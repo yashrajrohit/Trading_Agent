@@ -1,0 +1,77 @@
+{
+  "audit_timestamp_ist": "2026-11-12T04:32:00+05:30",
+  "project_root": "C:/TRADING AGENT",
+  "operating_mode_verified": "RESEARCH_ONLY",
+  "final_decision": "READY_WITH_LIMITATIONS",
+  "repository_metrics": {
+    "total_python_files": 524,
+    "total_backend_packages": 23,
+    "total_backend_subdirectories_including_non_packages": 27,
+    "compile_errors": 0,
+    "bare_excepts": 0,
+    "silent_pass_excepts": 18,
+    "todo_fixme_markers": 0,
+    "cli_total_choices": 188,
+    "cli_unique_tasks": 187,
+    "cli_duplicate_tasks": {
+      "portfolio-report": 2
+    },
+    "scripts_count": 23,
+    "docs_ps_files_count": 117,
+    "test_files_count": 62
+  },
+  "database_health": {
+    "path": "data/market_data.db",
+    "integrity_check": "ok",
+    "journal_mode": "wal",
+    "db_size_bytes": 25763840,
+    "wal_size_bytes": 4317792,
+    "total_tables": 118,
+    "orm_tables": 118,
+    "schema_drift_missing_or_extra": 0,
+    "total_indexes": 484,
+    "foreign_key_violations": 0,
+    "empty_tables_count": 18,
+    "stocks_count": 56,
+    "null_or_empty_sector_count": 56,
+    "nifty50_current_membership": 50,
+    "price_parquet_count": 49,
+    "indicator_parquet_count": 49,
+    "missing_nifty50_parquets": [
+      "TATAMOTORS.NS"
+    ]
+  },
+  "test_suite_results": {
+    "backend_offline_cmd": "python -m pytest tests/ -q -m \"not integration\"",
+    "backend_offline_passed": 170,
+    "backend_offline_failed": 0,
+    "backend_offline_skipped": 0,
+    "backend_offline_deselected": 6,
+    "backend_offline_duration_sec": 117.92,
+    "dashboard_http_integration_passed": 2,
+    "dashboard_http_integration_failed": 0,
+    "frontend_vitest_passed": 3,
+    "frontend_vitest_failed": 0,
+    "frontend_build_status": "PASSED",
+    "live_yfinance_network_integration_tests": "NOT_RUN_SANDBOX_OFFLINE"
+  },
+  "safety_status": {
+    "status": "VERIFIED_SAFE_RESEARCH_ONLY",
+    "ps03_default_mode": "SIGNAL_ONLY",
+    "ps09_allow_real_money": false,
+    "ps10_allow_real_money": false,
+    "ps11_allow_real_money": false,
+    "ps12_allow_real_money": false,
+    "ps12_allow_broker_execution": false,
+    "ps12_allow_paper_execution": false,
+    "ps12_enable_production_suppression": false,
+    "paper_orders_created": 0
+  },
+  "issue_counts": {
+    "critical": 0,
+    "high": 3,
+    "medium": 7,
+    "low": 4
+  }
+}
+

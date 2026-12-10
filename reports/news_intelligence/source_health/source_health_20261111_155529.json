@@ -1,0 +1,204 @@
+{
+  "sources": [
+    {
+      "provider_id": "nse_corporate_announcements",
+      "provider_name": "NSE India Official Corporate Announcements API",
+      "source_type": "OFFICIAL_EXCHANGE",
+      "official_tier": "OFFICIAL",
+      "supported_symbols": "NIFTY_50 / All NSE Equities",
+      "supported_historical_range": "Verified 2021-11-08 to present via from_date/to_date",
+      "timestamp_reliability": "HIGH",
+      "rate_limit_note": "Polite <= 15 req/min with exponential retry & circuit breaker.",
+      "data_licensing_constraints": "Official exchange disclosure metadata & attachment links only; do not redistribute raw commercial feeds.",
+      "health_status": "HEALTHY",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": "2026-11-11T15:55:25.374835+00:00",
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Subject to NSE rate limits under sustained bulk queries.",
+        "Attachment PDFs remain linked by URL unless parsed separately."
+      ]
+    },
+    {
+      "provider_id": "nse_rss_online",
+      "provider_name": "NSE Official Online Announcements RSS",
+      "source_type": "OFFICIAL_EXCHANGE",
+      "official_tier": "OFFICIAL",
+      "supported_symbols": "Market-wide / Entity-resolved to NIFTY_50",
+      "supported_historical_range": "Rolling live buffer ONLY (hours to ~5 days); NOT historical archive",
+      "timestamp_reliability": "HIGH",
+      "rate_limit_note": "Rate-limited to <= 12 req/min.",
+      "data_licensing_constraints": "Official NSE XML announcement feed & PDF link metadata.",
+      "health_status": "UNKNOWN",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": null,
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Rolling buffer only; unsuitable for standalone multi-year historical backtests without prior forward capture."
+      ]
+    },
+    {
+      "provider_id": "nse_rss_corp_action",
+      "provider_name": "NSE Official Corporate Actions RSS",
+      "source_type": "OFFICIAL_EXCHANGE",
+      "official_tier": "OFFICIAL",
+      "supported_symbols": "Market-wide / Entity-resolved to NIFTY_50",
+      "supported_historical_range": "Rolling live buffer ONLY (hours to ~5 days); NOT historical archive",
+      "timestamp_reliability": "HIGH",
+      "rate_limit_note": "Rate-limited to <= 12 req/min.",
+      "data_licensing_constraints": "Official NSE corporate actions XML feed.",
+      "health_status": "UNKNOWN",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": null,
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Rolling buffer only; unsuitable for standalone multi-year historical backtests without prior forward capture."
+      ]
+    },
+    {
+      "provider_id": "nse_rss_board_meetings",
+      "provider_name": "NSE Official Board Meetings RSS",
+      "source_type": "OFFICIAL_EXCHANGE",
+      "official_tier": "OFFICIAL",
+      "supported_symbols": "Market-wide / Entity-resolved to NIFTY_50",
+      "supported_historical_range": "Rolling live buffer ONLY (hours to ~5 days); NOT historical archive",
+      "timestamp_reliability": "HIGH",
+      "rate_limit_note": "Rate-limited to <= 12 req/min.",
+      "data_licensing_constraints": "Official NSE board meetings XML feed.",
+      "health_status": "UNKNOWN",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": null,
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Rolling buffer only; unsuitable for standalone multi-year historical backtests without prior forward capture."
+      ]
+    },
+    {
+      "provider_id": "nse_rss_financial_results",
+      "provider_name": "NSE Official Financial Results RSS",
+      "source_type": "OFFICIAL_EXCHANGE",
+      "official_tier": "OFFICIAL",
+      "supported_symbols": "Market-wide / Entity-resolved to NIFTY_50",
+      "supported_historical_range": "Rolling live buffer ONLY (hours to ~5 days); NOT historical archive",
+      "timestamp_reliability": "HIGH",
+      "rate_limit_note": "Rate-limited to <= 12 req/min.",
+      "data_licensing_constraints": "Official NSE financial results XML feed.",
+      "health_status": "UNKNOWN",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": null,
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Rolling buffer only; unsuitable for standalone multi-year historical backtests without prior forward capture."
+      ]
+    },
+    {
+      "provider_id": "sebi_rss",
+      "provider_name": "SEBI Official Enforcement & Circulars RSS",
+      "source_type": "REGULATOR_RSS",
+      "official_tier": "OFFICIAL",
+      "supported_symbols": "Market-wide / Entity-resolved to NIFTY_50",
+      "supported_historical_range": "Rolling live buffer ONLY (hours to ~5 days); NOT historical archive",
+      "timestamp_reliability": "HIGH",
+      "rate_limit_note": "Rate-limited to <= 10 req/min.",
+      "data_licensing_constraints": "Official SEBI regulatory feed.",
+      "health_status": "HEALTHY",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": "2026-11-11T15:55:25.949114+00:00",
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Rolling buffer only; unsuitable for standalone multi-year historical backtests without prior forward capture."
+      ]
+    },
+    {
+      "provider_id": "rbi_rss",
+      "provider_name": "RBI Official Press Releases RSS",
+      "source_type": "MACRO_FEED",
+      "official_tier": "OFFICIAL",
+      "supported_symbols": "Market-wide / Entity-resolved to NIFTY_50",
+      "supported_historical_range": "Rolling live buffer ONLY (hours to ~5 days); NOT historical archive",
+      "timestamp_reliability": "HIGH",
+      "rate_limit_note": "Rate-limited to <= 10 req/min.",
+      "data_licensing_constraints": "Official Reserve Bank of India press release feed.",
+      "health_status": "HEALTHY",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": "2026-11-11T15:55:26.377771+00:00",
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Rolling buffer only; unsuitable for standalone multi-year historical backtests without prior forward capture."
+      ]
+    },
+    {
+      "provider_id": "et_markets_rss",
+      "provider_name": "Economic Times Markets Stocks RSS",
+      "source_type": "MEDIA_RSS",
+      "official_tier": "SECONDARY",
+      "supported_symbols": "Market-wide / Entity-resolved to NIFTY_50",
+      "supported_historical_range": "Rolling live buffer ONLY (hours to ~5 days); NOT historical archive",
+      "timestamp_reliability": "MEDIUM",
+      "rate_limit_note": "Rate-limited to <= 10 req/min.",
+      "data_licensing_constraints": "Headline + RSS summary excerpt + URL only (no HTML scraping).",
+      "health_status": "HEALTHY",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": "2026-11-11T15:55:26.860798+00:00",
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Rolling buffer only; unsuitable for standalone multi-year historical backtests without prior forward capture."
+      ]
+    },
+    {
+      "provider_id": "livemint_markets_rss",
+      "provider_name": "Livemint Markets RSS",
+      "source_type": "MEDIA_RSS",
+      "official_tier": "SECONDARY",
+      "supported_symbols": "Market-wide / Entity-resolved to NIFTY_50",
+      "supported_historical_range": "Rolling live buffer ONLY (hours to ~5 days); NOT historical archive",
+      "timestamp_reliability": "MEDIUM",
+      "rate_limit_note": "Rate-limited to <= 10 req/min.",
+      "data_licensing_constraints": "Headline + RSS summary excerpt + URL only (no HTML scraping).",
+      "health_status": "HEALTHY",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": "2026-11-11T15:55:27.266014+00:00",
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Rolling buffer only; unsuitable for standalone multi-year historical backtests without prior forward capture."
+      ]
+    },
+    {
+      "provider_id": "bs_markets_rss",
+      "provider_name": "Business Standard Markets RSS",
+      "source_type": "MEDIA_RSS",
+      "official_tier": "SECONDARY",
+      "supported_symbols": "Market-wide / Entity-resolved to NIFTY_50",
+      "supported_historical_range": "Rolling live buffer ONLY (hours to ~5 days); NOT historical archive",
+      "timestamp_reliability": "MEDIUM",
+      "rate_limit_note": "Rate-limited to <= 10 req/min.",
+      "data_licensing_constraints": "Headline + RSS summary excerpt + URL only (no HTML scraping).",
+      "health_status": "HEALTHY",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": "2026-11-11T15:55:27.632488+00:00",
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Rolling buffer only; unsuitable for standalone multi-year historical backtests without prior forward capture."
+      ]
+    },
+    {
+      "provider_id": "yfinance_rolling_news",
+      "provider_name": "Yahoo Finance Ticker.news Supplemental Rolling Feed",
+      "source_type": "SUPPLEMENTAL_ROLLING_FEED",
+      "official_tier": "SECONDARY",
+      "supported_symbols": "NIFTY_50 Yahoo tickers (.NS)",
+      "supported_historical_range": "Rolling ~2-7 weeks max (10 items/ticker cap); NOT historical archive",
+      "timestamp_reliability": "MEDIUM",
+      "rate_limit_note": "Polite per-symbol spacing; batch usage should stay moderate.",
+      "data_licensing_constraints": "Headline + provider metadata + URL only for non-commercial personal research.",
+      "health_status": "HEALTHY",
+      "circuit_state": "CLOSED",
+      "last_successful_ingestion": "2026-11-11T15:55:28.251949+00:00",
+      "last_failed_ingestion": null,
+      "known_limitations": [
+        "Strict ~10 article cap per ticker per request.",
+        "Not an official NSE disclosure source; unsuitable for historical multi-year backtesting."
+      ]
+    }
+  ]
+}

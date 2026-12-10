@@ -1,0 +1,400 @@
+{
+  "report_id": "PS11ELIG_57BE8281E4",
+  "as_of_date": "2026-10-30",
+  "evaluations": [
+    {
+      "evaluation_id": "PS11EL_BREAKOUT_F5EB79",
+      "strategy_id": "breakout",
+      "strategy_version": "1.0.0",
+      "as_of_date": "2026-10-30",
+      "eligibility_status": "RESEARCH_ONLY",
+      "negative_expectancy_flagged": true,
+      "zero_trade_inactive": false,
+      "positive_allocation_blocked": true,
+      "gates": [
+        {
+          "gate_name": "version_consistency",
+          "passed": true,
+          "observed_value": "SVER_BREAKOUT_C92B66CB19",
+          "threshold_value": "PS-07 StrategyResearchVersionRecord",
+          "detail": "PS-07 immutable strategy version present."
+        },
+        {
+          "gate_name": "min_oos_observations",
+          "passed": true,
+          "observed_value": "203",
+          "threshold_value": ">= 20",
+          "detail": "Observed trading sessions before cutoff."
+        },
+        {
+          "gate_name": "min_research_trades",
+          "passed": true,
+          "observed_value": "81",
+          "threshold_value": ">= 10",
+          "detail": "Completed sample trades."
+        },
+        {
+          "gate_name": "statistical_validation",
+          "passed": true,
+          "observed_value": "NEGATIVE_EXPECTANCY",
+          "threshold_value": "PS-07 StatisticalValidation",
+          "detail": "Latest PS-07 statistical tag: NEGATIVE_EXPECTANCY"
+        },
+        {
+          "gate_name": "robustness",
+          "passed": null,
+          "observed_value": "MISSING",
+          "threshold_value": "ROBUST",
+          "detail": "Missing PS-07 robustness test."
+        },
+        {
+          "gate_name": "positive_net_expectancy",
+          "passed": false,
+          "observed_value": "-1291.94",
+          "threshold_value": "> 0.0",
+          "detail": "Negative net expectancy; positive performance allocation blocked."
+        },
+        {
+          "gate_name": "drawdown_constraint",
+          "passed": true,
+          "observed_value": "0.00%",
+          "threshold_value": "<= 25.0%",
+          "detail": "Max drawdown threshold."
+        },
+        {
+          "gate_name": "transaction_cost_viability",
+          "passed": false,
+          "observed_value": "Net=₹-104,647.00",
+          "threshold_value": "Net P&L > ₹0",
+          "detail": "Cost-adjusted net P&L check."
+        }
+      ],
+      "missing_evidence": [
+        "PS07_ROBUSTNESS_MISSING",
+        "PS07_WALK_FORWARD_MISSING"
+      ],
+      "reasons": [
+        "NEGATIVE_NET_EXPECTANCY"
+      ],
+      "config_hash": "4a99a7d61b6399e5",
+      "created_at_utc": "2026-11-11T19:52:57.930123+00:00"
+    },
+    {
+      "evaluation_id": "PS11EL_MEAN_REV_AFB043",
+      "strategy_id": "mean_reversion",
+      "strategy_version": "1.0.0",
+      "as_of_date": "2026-10-30",
+      "eligibility_status": "INACTIVE",
+      "negative_expectancy_flagged": false,
+      "zero_trade_inactive": true,
+      "positive_allocation_blocked": true,
+      "gates": [
+        {
+          "gate_name": "version_consistency",
+          "passed": true,
+          "observed_value": "SVER_MEAN_REV_55F50C79C4",
+          "threshold_value": "PS-07 StrategyResearchVersionRecord",
+          "detail": "PS-07 immutable strategy version present."
+        },
+        {
+          "gate_name": "min_oos_observations",
+          "passed": true,
+          "observed_value": "203",
+          "threshold_value": ">= 20",
+          "detail": "Observed trading sessions before cutoff."
+        },
+        {
+          "gate_name": "min_research_trades",
+          "passed": false,
+          "observed_value": "0",
+          "threshold_value": ">= 10",
+          "detail": "Zero completed trades (inactive / suppressed)."
+        },
+        {
+          "gate_name": "statistical_validation",
+          "passed": true,
+          "observed_value": "INSUFFICIENT_SAMPLE",
+          "threshold_value": "PS-07 StatisticalValidation",
+          "detail": "Latest PS-07 statistical tag: INSUFFICIENT_SAMPLE"
+        },
+        {
+          "gate_name": "robustness",
+          "passed": null,
+          "observed_value": "MISSING",
+          "threshold_value": "ROBUST",
+          "detail": "Missing PS-07 robustness test."
+        },
+        {
+          "gate_name": "positive_net_expectancy",
+          "passed": null,
+          "observed_value": "NONE",
+          "threshold_value": "> 0.0",
+          "detail": "Expectancy status."
+        },
+        {
+          "gate_name": "drawdown_constraint",
+          "passed": true,
+          "observed_value": "0.00%",
+          "threshold_value": "<= 25.0%",
+          "detail": "Max drawdown threshold."
+        },
+        {
+          "gate_name": "transaction_cost_viability",
+          "passed": null,
+          "observed_value": "Net=₹0.00",
+          "threshold_value": "Net P&L > ₹0",
+          "detail": "Cost-adjusted net P&L check."
+        }
+      ],
+      "missing_evidence": [
+        "PS07_ROBUSTNESS_MISSING",
+        "PS07_WALK_FORWARD_MISSING"
+      ],
+      "reasons": [
+        "ZERO_TRADES_INACTIVE"
+      ],
+      "config_hash": "4a99a7d61b6399e5",
+      "created_at_utc": "2026-11-11T19:52:57.930123+00:00"
+    },
+    {
+      "evaluation_id": "PS11EL_MOMENTUM_BD7380",
+      "strategy_id": "momentum",
+      "strategy_version": "1.0.0",
+      "as_of_date": "2026-10-30",
+      "eligibility_status": "RESEARCH_ONLY",
+      "negative_expectancy_flagged": true,
+      "zero_trade_inactive": false,
+      "positive_allocation_blocked": true,
+      "gates": [
+        {
+          "gate_name": "version_consistency",
+          "passed": true,
+          "observed_value": "SVER_MOMENTUM_B45ADD7A05",
+          "threshold_value": "PS-07 StrategyResearchVersionRecord",
+          "detail": "PS-07 immutable strategy version present."
+        },
+        {
+          "gate_name": "min_oos_observations",
+          "passed": true,
+          "observed_value": "203",
+          "threshold_value": ">= 20",
+          "detail": "Observed trading sessions before cutoff."
+        },
+        {
+          "gate_name": "min_research_trades",
+          "passed": true,
+          "observed_value": "88",
+          "threshold_value": ">= 10",
+          "detail": "Completed sample trades."
+        },
+        {
+          "gate_name": "statistical_validation",
+          "passed": null,
+          "observed_value": "MISSING",
+          "threshold_value": "PS-07 StatisticalValidation",
+          "detail": "Missing PS-07 statistical validation."
+        },
+        {
+          "gate_name": "robustness",
+          "passed": null,
+          "observed_value": "MISSING",
+          "threshold_value": "ROBUST",
+          "detail": "Missing PS-07 robustness test."
+        },
+        {
+          "gate_name": "positive_net_expectancy",
+          "passed": false,
+          "observed_value": "-718.50",
+          "threshold_value": "> 0.0",
+          "detail": "Negative net expectancy; positive performance allocation blocked."
+        },
+        {
+          "gate_name": "drawdown_constraint",
+          "passed": true,
+          "observed_value": "0.00%",
+          "threshold_value": "<= 25.0%",
+          "detail": "Max drawdown threshold."
+        },
+        {
+          "gate_name": "transaction_cost_viability",
+          "passed": false,
+          "observed_value": "Net=₹-63,228.46",
+          "threshold_value": "Net P&L > ₹0",
+          "detail": "Cost-adjusted net P&L check."
+        }
+      ],
+      "missing_evidence": [
+        "PS07_STATISTICAL_VALIDATION_MISSING",
+        "PS07_ROBUSTNESS_MISSING",
+        "PS07_WALK_FORWARD_MISSING"
+      ],
+      "reasons": [
+        "NEGATIVE_NET_EXPECTANCY"
+      ],
+      "config_hash": "4a99a7d61b6399e5",
+      "created_at_utc": "2026-11-11T19:52:57.930123+00:00"
+    },
+    {
+      "evaluation_id": "PS11EL_PULLBACK_49A578",
+      "strategy_id": "pullback",
+      "strategy_version": "1.0.0",
+      "as_of_date": "2026-10-30",
+      "eligibility_status": "RESEARCH_ONLY",
+      "negative_expectancy_flagged": true,
+      "zero_trade_inactive": false,
+      "positive_allocation_blocked": true,
+      "gates": [
+        {
+          "gate_name": "version_consistency",
+          "passed": true,
+          "observed_value": "SVER_PULLBACK_5EF2E50648",
+          "threshold_value": "PS-07 StrategyResearchVersionRecord",
+          "detail": "PS-07 immutable strategy version present."
+        },
+        {
+          "gate_name": "min_oos_observations",
+          "passed": true,
+          "observed_value": "203",
+          "threshold_value": ">= 20",
+          "detail": "Observed trading sessions before cutoff."
+        },
+        {
+          "gate_name": "min_research_trades",
+          "passed": true,
+          "observed_value": "96",
+          "threshold_value": ">= 10",
+          "detail": "Completed sample trades."
+        },
+        {
+          "gate_name": "statistical_validation",
+          "passed": null,
+          "observed_value": "MISSING",
+          "threshold_value": "PS-07 StatisticalValidation",
+          "detail": "Missing PS-07 statistical validation."
+        },
+        {
+          "gate_name": "robustness",
+          "passed": null,
+          "observed_value": "MISSING",
+          "threshold_value": "ROBUST",
+          "detail": "Missing PS-07 robustness test."
+        },
+        {
+          "gate_name": "positive_net_expectancy",
+          "passed": false,
+          "observed_value": "-243.85",
+          "threshold_value": "> 0.0",
+          "detail": "Negative net expectancy; positive performance allocation blocked."
+        },
+        {
+          "gate_name": "drawdown_constraint",
+          "passed": true,
+          "observed_value": "0.00%",
+          "threshold_value": "<= 25.0%",
+          "detail": "Max drawdown threshold."
+        },
+        {
+          "gate_name": "transaction_cost_viability",
+          "passed": false,
+          "observed_value": "Net=₹-23,409.32",
+          "threshold_value": "Net P&L > ₹0",
+          "detail": "Cost-adjusted net P&L check."
+        }
+      ],
+      "missing_evidence": [
+        "PS07_STATISTICAL_VALIDATION_MISSING",
+        "PS07_ROBUSTNESS_MISSING",
+        "PS07_WALK_FORWARD_MISSING"
+      ],
+      "reasons": [
+        "NEGATIVE_NET_EXPECTANCY"
+      ],
+      "config_hash": "4a99a7d61b6399e5",
+      "created_at_utc": "2026-11-11T19:52:57.930123+00:00"
+    },
+    {
+      "evaluation_id": "PS11EL_TREND_FO_EA5FDD",
+      "strategy_id": "trend_following",
+      "strategy_version": "1.0.0",
+      "as_of_date": "2026-10-30",
+      "eligibility_status": "RESEARCH_ONLY",
+      "negative_expectancy_flagged": true,
+      "zero_trade_inactive": false,
+      "positive_allocation_blocked": true,
+      "gates": [
+        {
+          "gate_name": "version_consistency",
+          "passed": true,
+          "observed_value": "SVER_TREND_FO_76BACD05A9",
+          "threshold_value": "PS-07 StrategyResearchVersionRecord",
+          "detail": "PS-07 immutable strategy version present."
+        },
+        {
+          "gate_name": "min_oos_observations",
+          "passed": true,
+          "observed_value": "203",
+          "threshold_value": ">= 20",
+          "detail": "Observed trading sessions before cutoff."
+        },
+        {
+          "gate_name": "min_research_trades",
+          "passed": true,
+          "observed_value": "56",
+          "threshold_value": ">= 10",
+          "detail": "Completed sample trades."
+        },
+        {
+          "gate_name": "statistical_validation",
+          "passed": true,
+          "observed_value": "INSUFFICIENT_SAMPLE",
+          "threshold_value": "PS-07 StatisticalValidation",
+          "detail": "Latest PS-07 statistical tag: INSUFFICIENT_SAMPLE"
+        },
+        {
+          "gate_name": "robustness",
+          "passed": false,
+          "observed_value": "PARAMETER_FRAGILE",
+          "threshold_value": "ROBUST",
+          "detail": "Latest PS-07 robustness tag: PARAMETER_FRAGILE"
+        },
+        {
+          "gate_name": "positive_net_expectancy",
+          "passed": false,
+          "observed_value": "-403.60",
+          "threshold_value": "> 0.0",
+          "detail": "Negative net expectancy; positive performance allocation blocked."
+        },
+        {
+          "gate_name": "drawdown_constraint",
+          "passed": true,
+          "observed_value": "0.00%",
+          "threshold_value": "<= 25.0%",
+          "detail": "Max drawdown threshold."
+        },
+        {
+          "gate_name": "transaction_cost_viability",
+          "passed": false,
+          "observed_value": "Net=₹-22,601.38",
+          "threshold_value": "Net P&L > ₹0",
+          "detail": "Cost-adjusted net P&L check."
+        }
+      ],
+      "missing_evidence": [],
+      "reasons": [
+        "NEGATIVE_NET_EXPECTANCY"
+      ],
+      "config_hash": "4a99a7d61b6399e5",
+      "created_at_utc": "2026-11-11T19:52:57.930123+00:00"
+    }
+  ],
+  "eligible_strategy_ids": [
+    "breakout",
+    "momentum",
+    "pullback",
+    "trend_following"
+  ],
+  "excluded_strategy_ids": [
+    "mean_reversion"
+  ],
+  "created_at_utc": "2026-11-11T19:52:57.930123+00:00"
+}

@@ -1,0 +1,610 @@
+{
+  "experiment_id": "PS11WF_CF493310C4",
+  "start_date": "2026-01-01",
+  "end_date": "2026-10-30",
+  "holdout_start": "2026-09-30",
+  "holdout_end": "2026-10-30",
+  "holdout_preserved_untouched": true,
+  "folds": [
+    {
+      "fold_index": 1,
+      "train_start": "2026-01-01",
+      "train_end": "2026-03-31",
+      "test_start": "2026-05-01",
+      "test_end": "2026-05-30",
+      "is_holdout": false,
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights_by_method": {
+        "ALLOC_A_EQUAL_WEIGHT": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": {
+          "breakout": 0.214053,
+          "momentum": 0.125584,
+          "pullback": 0.182864,
+          "trend_following": 0.4275
+        },
+        "ALLOC_C_INVERSE_VOLATILITY": {
+          "breakout": 0.210039,
+          "momentum": 0.133869,
+          "pullback": 0.178592,
+          "trend_following": 0.4275
+        },
+        "ALLOC_F_PERFORMANCE_AWARE": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_H_REGIME_AWARE": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_I_COMBINED_ADAPTIVE": {
+          "breakout": 0.217073,
+          "momentum": 0.193927,
+          "pullback": 0.203481,
+          "trend_following": 0.335519
+        }
+      },
+      "method_net_returns_pct": {
+        "ALLOC_A_EQUAL_WEIGHT": -0.68,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -0.63,
+        "ALLOC_C_INVERSE_VOLATILITY": -0.61,
+        "ALLOC_F_PERFORMANCE_AWARE": -0.68,
+        "ALLOC_H_REGIME_AWARE": -0.68,
+        "ALLOC_I_COMBINED_ADAPTIVE": -0.62
+      },
+      "method_sharpes": {
+        "ALLOC_A_EQUAL_WEIGHT": -1.438,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -1.416,
+        "ALLOC_C_INVERSE_VOLATILITY": -1.387,
+        "ALLOC_F_PERFORMANCE_AWARE": -1.438,
+        "ALLOC_H_REGIME_AWARE": -1.438,
+        "ALLOC_I_COMBINED_ADAPTIVE": -1.37
+      },
+      "method_drawdowns_pct": {
+        "ALLOC_A_EQUAL_WEIGHT": 1.58,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 1.38,
+        "ALLOC_C_INVERSE_VOLATILITY": 1.38,
+        "ALLOC_F_PERFORMANCE_AWARE": 1.58,
+        "ALLOC_H_REGIME_AWARE": 1.58,
+        "ALLOC_I_COMBINED_ADAPTIVE": 1.48
+      },
+      "method_costs_inr": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.0,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.0,
+        "ALLOC_C_INVERSE_VOLATILITY": 0.0,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+        "ALLOC_H_REGIME_AWARE": 0.0,
+        "ALLOC_I_COMBINED_ADAPTIVE": 0.0
+      },
+      "method_turnovers": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.0,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.0,
+        "ALLOC_C_INVERSE_VOLATILITY": 0.0,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+        "ALLOC_H_REGIME_AWARE": 0.0,
+        "ALLOC_I_COMBINED_ADAPTIVE": 0.0
+      },
+      "adaptive_minus_equal_weight_pct": 0.06
+    },
+    {
+      "fold_index": 2,
+      "train_start": "2026-01-31",
+      "train_end": "2026-04-30",
+      "test_start": "2026-05-31",
+      "test_end": "2026-06-29",
+      "is_holdout": false,
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights_by_method": {
+        "ALLOC_A_EQUAL_WEIGHT": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": {
+          "breakout": 0.236467,
+          "momentum": 0.13598,
+          "pullback": 0.150054,
+          "trend_following": 0.4275
+        },
+        "ALLOC_C_INVERSE_VOLATILITY": {
+          "breakout": 0.216433,
+          "momentum": 0.142002,
+          "pullback": 0.164066,
+          "trend_following": 0.4275
+        },
+        "ALLOC_F_PERFORMANCE_AWARE": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_H_REGIME_AWARE": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_I_COMBINED_ADAPTIVE": {
+          "breakout": 0.214895,
+          "momentum": 0.191701,
+          "pullback": 0.202594,
+          "trend_following": 0.34081
+        }
+      },
+      "method_net_returns_pct": {
+        "ALLOC_A_EQUAL_WEIGHT": -1.05,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -0.89,
+        "ALLOC_C_INVERSE_VOLATILITY": -0.9,
+        "ALLOC_F_PERFORMANCE_AWARE": -1.05,
+        "ALLOC_H_REGIME_AWARE": -1.05,
+        "ALLOC_I_COMBINED_ADAPTIVE": -0.97
+      },
+      "method_sharpes": {
+        "ALLOC_A_EQUAL_WEIGHT": -4.362,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -4.784,
+        "ALLOC_C_INVERSE_VOLATILITY": -4.858,
+        "ALLOC_F_PERFORMANCE_AWARE": -4.362,
+        "ALLOC_H_REGIME_AWARE": -4.362,
+        "ALLOC_I_COMBINED_ADAPTIVE": -4.671
+      },
+      "method_drawdowns_pct": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.78,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.64,
+        "ALLOC_C_INVERSE_VOLATILITY": 0.64,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.78,
+        "ALLOC_H_REGIME_AWARE": 0.78,
+        "ALLOC_I_COMBINED_ADAPTIVE": 0.71
+      },
+      "method_costs_inr": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.0,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 44.58,
+        "ALLOC_C_INVERSE_VOLATILITY": 19.71,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+        "ALLOC_H_REGIME_AWARE": 0.0,
+        "ALLOC_I_COMBINED_ADAPTIVE": 7.2
+      },
+      "method_turnovers": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.0,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.0328,
+        "ALLOC_C_INVERSE_VOLATILITY": 0.0145,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+        "ALLOC_H_REGIME_AWARE": 0.0,
+        "ALLOC_I_COMBINED_ADAPTIVE": 0.0053
+      },
+      "adaptive_minus_equal_weight_pct": 0.08
+    },
+    {
+      "fold_index": 3,
+      "train_start": "2026-03-02",
+      "train_end": "2026-05-30",
+      "test_start": "2026-06-30",
+      "test_end": "2026-07-29",
+      "is_holdout": false,
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights_by_method": {
+        "ALLOC_A_EQUAL_WEIGHT": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": {
+          "breakout": 0.220096,
+          "momentum": 0.167507,
+          "pullback": 0.181509,
+          "trend_following": 0.380889
+        },
+        "ALLOC_C_INVERSE_VOLATILITY": {
+          "breakout": 0.217381,
+          "momentum": 0.175456,
+          "pullback": 0.199473,
+          "trend_following": 0.357691
+        },
+        "ALLOC_F_PERFORMANCE_AWARE": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_H_REGIME_AWARE": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_I_COMBINED_ADAPTIVE": {
+          "breakout": 0.215247,
+          "momentum": 0.193373,
+          "pullback": 0.209569,
+          "trend_following": 0.33181
+        }
+      },
+      "method_net_returns_pct": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.25,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.1,
+        "ALLOC_C_INVERSE_VOLATILITY": 0.13,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.25,
+        "ALLOC_H_REGIME_AWARE": 0.25,
+        "ALLOC_I_COMBINED_ADAPTIVE": 0.19
+      },
+      "method_sharpes": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.36,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.187,
+        "ALLOC_C_INVERSE_VOLATILITY": 0.227,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.36,
+        "ALLOC_H_REGIME_AWARE": 0.36,
+        "ALLOC_I_COMBINED_ADAPTIVE": 0.285
+      },
+      "method_drawdowns_pct": {
+        "ALLOC_A_EQUAL_WEIGHT": 2.46,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 2.35,
+        "ALLOC_C_INVERSE_VOLATILITY": 2.38,
+        "ALLOC_F_PERFORMANCE_AWARE": 2.46,
+        "ALLOC_H_REGIME_AWARE": 2.46,
+        "ALLOC_I_COMBINED_ADAPTIVE": 2.38
+      },
+      "method_costs_inr": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.0,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 85.62,
+        "ALLOC_C_INVERSE_VOLATILITY": 94.86,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+        "ALLOC_H_REGIME_AWARE": 0.0,
+        "ALLOC_I_COMBINED_ADAPTIVE": 12.23
+      },
+      "method_turnovers": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.0,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.063,
+        "ALLOC_C_INVERSE_VOLATILITY": 0.0698,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+        "ALLOC_H_REGIME_AWARE": 0.0,
+        "ALLOC_I_COMBINED_ADAPTIVE": 0.009
+      },
+      "adaptive_minus_equal_weight_pct": -0.06
+    },
+    {
+      "fold_index": 4,
+      "train_start": "2026-04-01",
+      "train_end": "2026-06-29",
+      "test_start": "2026-07-30",
+      "test_end": "2026-08-28",
+      "is_holdout": false,
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights_by_method": {
+        "ALLOC_A_EQUAL_WEIGHT": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": {
+          "breakout": 0.205859,
+          "momentum": 0.223404,
+          "pullback": 0.200729,
+          "trend_following": 0.320008
+        },
+        "ALLOC_C_INVERSE_VOLATILITY": {
+          "breakout": 0.20174,
+          "momentum": 0.212982,
+          "pullback": 0.214598,
+          "trend_following": 0.32068
+        },
+        "ALLOC_F_PERFORMANCE_AWARE": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_H_REGIME_AWARE": {
+          "breakout": 0.207812,
+          "momentum": 0.267187,
+          "pullback": 0.207812,
+          "trend_following": 0.267187
+        },
+        "ALLOC_I_COMBINED_ADAPTIVE": {
+          "breakout": 0.212487,
+          "momentum": 0.203958,
+          "pullback": 0.215733,
+          "trend_following": 0.317822
+        }
+      },
+      "method_net_returns_pct": {
+        "ALLOC_A_EQUAL_WEIGHT": -0.37,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -0.47,
+        "ALLOC_C_INVERSE_VOLATILITY": -0.45,
+        "ALLOC_F_PERFORMANCE_AWARE": -0.37,
+        "ALLOC_H_REGIME_AWARE": -0.46,
+        "ALLOC_I_COMBINED_ADAPTIVE": -0.42
+      },
+      "method_sharpes": {
+        "ALLOC_A_EQUAL_WEIGHT": -0.825,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -1.009,
+        "ALLOC_C_INVERSE_VOLATILITY": -0.961,
+        "ALLOC_F_PERFORMANCE_AWARE": -0.825,
+        "ALLOC_H_REGIME_AWARE": -1.022,
+        "ALLOC_I_COMBINED_ADAPTIVE": -0.926
+      },
+      "method_drawdowns_pct": {
+        "ALLOC_A_EQUAL_WEIGHT": 1.93,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 2.01,
+        "ALLOC_C_INVERSE_VOLATILITY": 2.0,
+        "ALLOC_F_PERFORMANCE_AWARE": 1.93,
+        "ALLOC_H_REGIME_AWARE": 1.98,
+        "ALLOC_I_COMBINED_ADAPTIVE": 2.0
+      },
+      "method_costs_inr": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.0,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 102.06,
+        "ALLOC_C_INVERSE_VOLATILITY": 71.62,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+        "ALLOC_H_REGIME_AWARE": 80.72,
+        "ALLOC_I_COMBINED_ADAPTIVE": 22.7
+      },
+      "method_turnovers": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.0,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.0751,
+        "ALLOC_C_INVERSE_VOLATILITY": 0.0527,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+        "ALLOC_H_REGIME_AWARE": 0.0594,
+        "ALLOC_I_COMBINED_ADAPTIVE": 0.0167
+      },
+      "adaptive_minus_equal_weight_pct": -0.05
+    },
+    {
+      "fold_index": 5,
+      "train_start": "2026-05-01",
+      "train_end": "2026-07-29",
+      "test_start": "2026-08-29",
+      "test_end": "2026-09-27",
+      "is_holdout": false,
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights_by_method": {
+        "ALLOC_A_EQUAL_WEIGHT": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": {
+          "breakout": 0.219761,
+          "momentum": 0.228304,
+          "pullback": 0.212254,
+          "trend_following": 0.289681
+        },
+        "ALLOC_C_INVERSE_VOLATILITY": {
+          "breakout": 0.216518,
+          "momentum": 0.224119,
+          "pullback": 0.214872,
+          "trend_following": 0.29449
+        },
+        "ALLOC_F_PERFORMANCE_AWARE": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_H_REGIME_AWARE": {
+          "breakout": 0.2375,
+          "momentum": 0.2375,
+          "pullback": 0.2375,
+          "trend_following": 0.2375
+        },
+        "ALLOC_I_COMBINED_ADAPTIVE": {
+          "breakout": 0.21251,
+          "momentum": 0.213344,
+          "pullback": 0.220134,
+          "trend_following": 0.304012
+        }
+      },
+      "method_net_returns_pct": {
+        "ALLOC_A_EQUAL_WEIGHT": -2.4,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -2.36,
+        "ALLOC_C_INVERSE_VOLATILITY": -2.36,
+        "ALLOC_F_PERFORMANCE_AWARE": -2.4,
+        "ALLOC_H_REGIME_AWARE": -2.41,
+        "ALLOC_I_COMBINED_ADAPTIVE": -2.35
+      },
+      "method_sharpes": {
+        "ALLOC_A_EQUAL_WEIGHT": -11.098,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -10.86,
+        "ALLOC_C_INVERSE_VOLATILITY": -10.881,
+        "ALLOC_F_PERFORMANCE_AWARE": -11.098,
+        "ALLOC_H_REGIME_AWARE": -11.098,
+        "ALLOC_I_COMBINED_ADAPTIVE": -10.923
+      },
+      "method_drawdowns_pct": {
+        "ALLOC_A_EQUAL_WEIGHT": 2.01,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 1.99,
+        "ALLOC_C_INVERSE_VOLATILITY": 1.99,
+        "ALLOC_F_PERFORMANCE_AWARE": 2.01,
+        "ALLOC_H_REGIME_AWARE": 2.01,
+        "ALLOC_I_COMBINED_ADAPTIVE": 1.99
+      },
+      "method_costs_inr": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.0,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 41.18,
+        "ALLOC_C_INVERSE_VOLATILITY": 35.61,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+        "ALLOC_H_REGIME_AWARE": 80.72,
+        "ALLOC_I_COMBINED_ADAPTIVE": 18.75
+      },
+      "method_turnovers": {
+        "ALLOC_A_EQUAL_WEIGHT": 0.0,
+        "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.0303,
+        "ALLOC_C_INVERSE_VOLATILITY": 0.0262,
+        "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+        "ALLOC_H_REGIME_AWARE": 0.0594,
+        "ALLOC_I_COMBINED_ADAPTIVE": 0.0138
+      },
+      "adaptive_minus_equal_weight_pct": 0.05
+    }
+  ],
+  "holdout_result": {
+    "fold_index": 6,
+    "train_start": "2026-01-01",
+    "train_end": "2026-09-29",
+    "test_start": "2026-09-30",
+    "test_end": "2026-10-30",
+    "is_holdout": true,
+    "eligible_strategies": [
+      "breakout",
+      "momentum",
+      "pullback",
+      "trend_following"
+    ],
+    "frozen_weights_by_method": {
+      "ALLOC_A_EQUAL_WEIGHT": {
+        "breakout": 0.2375,
+        "momentum": 0.2375,
+        "pullback": 0.2375,
+        "trend_following": 0.2375
+      },
+      "ALLOC_B_EQUAL_RISK_CONTRIBUTION": {
+        "breakout": 0.232756,
+        "momentum": 0.187547,
+        "pullback": 0.200815,
+        "trend_following": 0.328881
+      },
+      "ALLOC_C_INVERSE_VOLATILITY": {
+        "breakout": 0.233235,
+        "momentum": 0.190853,
+        "pullback": 0.210055,
+        "trend_following": 0.315857
+      },
+      "ALLOC_F_PERFORMANCE_AWARE": {
+        "breakout": 0.2375,
+        "momentum": 0.2375,
+        "pullback": 0.2375,
+        "trend_following": 0.2375
+      },
+      "ALLOC_H_REGIME_AWARE": {
+        "breakout": 0.2375,
+        "momentum": 0.2375,
+        "pullback": 0.2375,
+        "trend_following": 0.2375
+      },
+      "ALLOC_I_COMBINED_ADAPTIVE": {
+        "breakout": 0.214792,
+        "momentum": 0.214817,
+        "pullback": 0.222564,
+        "trend_following": 0.297827
+      }
+    },
+    "method_net_returns_pct": {
+      "ALLOC_A_EQUAL_WEIGHT": 0.0,
+      "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -0.01,
+      "ALLOC_C_INVERSE_VOLATILITY": -0.01,
+      "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+      "ALLOC_H_REGIME_AWARE": 0.0,
+      "ALLOC_I_COMBINED_ADAPTIVE": -0.0
+    },
+    "method_sharpes": {
+      "ALLOC_A_EQUAL_WEIGHT": null,
+      "ALLOC_B_EQUAL_RISK_CONTRIBUTION": null,
+      "ALLOC_C_INVERSE_VOLATILITY": null,
+      "ALLOC_F_PERFORMANCE_AWARE": null,
+      "ALLOC_H_REGIME_AWARE": null,
+      "ALLOC_I_COMBINED_ADAPTIVE": null
+    },
+    "method_drawdowns_pct": {
+      "ALLOC_A_EQUAL_WEIGHT": 0.0,
+      "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.0,
+      "ALLOC_C_INVERSE_VOLATILITY": 0.0,
+      "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+      "ALLOC_H_REGIME_AWARE": 0.0,
+      "ALLOC_I_COMBINED_ADAPTIVE": 0.0
+    },
+    "method_costs_inr": {
+      "ALLOC_A_EQUAL_WEIGHT": 0.0,
+      "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 70.94,
+      "ALLOC_C_INVERSE_VOLATILITY": 51.78,
+      "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+      "ALLOC_H_REGIME_AWARE": 0.0,
+      "ALLOC_I_COMBINED_ADAPTIVE": 8.43
+    },
+    "method_turnovers": {
+      "ALLOC_A_EQUAL_WEIGHT": 0.0,
+      "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 0.0522,
+      "ALLOC_C_INVERSE_VOLATILITY": 0.0381,
+      "ALLOC_F_PERFORMANCE_AWARE": 0.0,
+      "ALLOC_H_REGIME_AWARE": 0.0,
+      "ALLOC_I_COMBINED_ADAPTIVE": 0.0062
+    },
+    "adaptive_minus_equal_weight_pct": -0.0
+  },
+  "aggregate_oos_net_returns_pct": {
+    "ALLOC_A_EQUAL_WEIGHT": -4.2,
+    "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -4.19,
+    "ALLOC_C_INVERSE_VOLATILITY": -4.13,
+    "ALLOC_F_PERFORMANCE_AWARE": -4.2,
+    "ALLOC_H_REGIME_AWARE": -4.3,
+    "ALLOC_I_COMBINED_ADAPTIVE": -4.14
+  },
+  "aggregate_oos_sharpes": {
+    "ALLOC_A_EQUAL_WEIGHT": -1.83,
+    "ALLOC_B_EQUAL_RISK_CONTRIBUTION": -1.883,
+    "ALLOC_C_INVERSE_VOLATILITY": -1.851,
+    "ALLOC_F_PERFORMANCE_AWARE": -1.83,
+    "ALLOC_H_REGIME_AWARE": -1.875,
+    "ALLOC_I_COMBINED_ADAPTIVE": -1.831
+  },
+  "profitable_folds_pct": {
+    "ALLOC_A_EQUAL_WEIGHT": 20.0,
+    "ALLOC_B_EQUAL_RISK_CONTRIBUTION": 20.0,
+    "ALLOC_C_INVERSE_VOLATILITY": 20.0,
+    "ALLOC_F_PERFORMANCE_AWARE": 20.0,
+    "ALLOC_H_REGIME_AWARE": 20.0,
+    "ALLOC_I_COMBINED_ADAPTIVE": 20.0
+  },
+  "bootstrap_stats": {
+    "bootstrap_seed": 42,
+    "bootstrap_samples": 500,
+    "mean_diff_adaptive_vs_equal_weight_pct": 0.016,
+    "ci_low_pct": -0.034,
+    "ci_high_pct": 0.066,
+    "p_value_two_sided": 0.68,
+    "methods_compared_count": 6,
+    "multiple_testing_warning": "Multiple allocation methods evaluated simultaneously; nominal differences do not imply statistical significance."
+  },
+  "conclusion": "INSUFFICIENT_EVIDENCE",
+  "conclusion_rationale": "Both Adaptive (-4.14%) and Equal Weight (-4.20%) lost money out-of-sample across 5 folds (95% CI [-0.034, 0.066]%); zero positive edge established.",
+  "failure_conditions_detected": [
+    "NEGATIVE_OOS_EXPECTANCY",
+    "STATISTICALLY_INSIGNIFICANT_DIFFERENCE_CI_INCLUDES_ZERO"
+  ],
+  "config_hash": "4a99a7d61b6399e5",
+  "created_at_utc": "2026-11-11T19:52:58.629443+00:00"
+}

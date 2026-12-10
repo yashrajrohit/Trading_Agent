@@ -1,0 +1,25 @@
+{
+  "analysis_id": "PS10FQ_3A36EA3A35",
+  "total_orders": 500,
+  "filled_orders": 500,
+  "partially_filled_orders": 0,
+  "unfilled_orders": 0,
+  "cancelled_orders": 0,
+  "rejected_orders": 0,
+  "expired_orders": 0,
+  "mean_fill_ratio": 1.0,
+  "partial_fill_frequency_pct": 0.0,
+  "cancellation_rate_pct": 0.0,
+  "rejection_rate_pct": 0.0,
+  "expiration_rate_pct": 0.0,
+  "mean_fills_per_order": 1.0,
+  "completion_rate_pct": 100.0,
+  "mean_simulated_latency_ms": null,
+  "real_exchange_latency_status": "UNAVAILABLE",
+  "ps06_reused_metrics": {},
+  "provenance": "SIMULATED",
+  "notes": [
+    "Real exchange matching-engine latency is UNAVAILABLE; simulated_latency_ms measures MockBroker deterministic latency only."
+  ],
+  "created_at_utc": "2026-11-11T18:35:37.494683+00:00"
+}

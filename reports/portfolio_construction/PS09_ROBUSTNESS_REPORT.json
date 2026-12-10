@@ -1,0 +1,171 @@
+{
+  "experiment_id": "PS9ROB_54B91FCC42",
+  "start_date": "2026-04-01",
+  "end_date": "2026-11-06",
+  "scenarios": [
+    {
+      "scenario_name": "base_ledoit_wolf_60d_5bps",
+      "optimizer_name": "equal_weight",
+      "total_return_pct": -1.7895,
+      "maximum_drawdown_pct": 13.9969,
+      "sharpe_ratio": -0.8197,
+      "mean_turnover_pct": 44.84,
+      "fallback_count": 0,
+      "notes": "costs=₹1064, slip=₹448"
+    },
+    {
+      "scenario_name": "base_ledoit_wolf_60d_5bps",
+      "optimizer_name": "volatility_adjusted",
+      "total_return_pct": -1.6773,
+      "maximum_drawdown_pct": 13.955,
+      "sharpe_ratio": -0.7968,
+      "mean_turnover_pct": 44.81,
+      "fallback_count": 0,
+      "notes": "costs=₹1063, slip=₹448"
+    },
+    {
+      "scenario_name": "base_ledoit_wolf_60d_5bps",
+      "optimizer_name": "risk_parity",
+      "total_return_pct": -1.5877,
+      "maximum_drawdown_pct": 13.962,
+      "sharpe_ratio": -0.7763,
+      "mean_turnover_pct": 44.81,
+      "fallback_count": 0,
+      "notes": "costs=₹1063, slip=₹448"
+    },
+    {
+      "scenario_name": "base_ledoit_wolf_60d_5bps",
+      "optimizer_name": "mean_variance",
+      "total_return_pct": -4.2469,
+      "maximum_drawdown_pct": 12.1103,
+      "sharpe_ratio": -1.4807,
+      "mean_turnover_pct": 21.96,
+      "fallback_count": 0,
+      "notes": "costs=₹1942, slip=₹862"
+    },
+    {
+      "scenario_name": "sample_cov_30d",
+      "optimizer_name": "equal_weight",
+      "total_return_pct": -1.7895,
+      "maximum_drawdown_pct": 13.9969,
+      "sharpe_ratio": -0.8197,
+      "mean_turnover_pct": 44.84,
+      "fallback_count": 0,
+      "notes": "costs=₹1064, slip=₹448"
+    },
+    {
+      "scenario_name": "sample_cov_30d",
+      "optimizer_name": "volatility_adjusted",
+      "total_return_pct": -1.7735,
+      "maximum_drawdown_pct": 14.0133,
+      "sharpe_ratio": -0.8163,
+      "mean_turnover_pct": 44.78,
+      "fallback_count": 0,
+      "notes": "costs=₹1062, slip=₹448"
+    },
+    {
+      "scenario_name": "sample_cov_30d",
+      "optimizer_name": "risk_parity",
+      "total_return_pct": -0.9306,
+      "maximum_drawdown_pct": 13.266,
+      "sharpe_ratio": -0.6552,
+      "mean_turnover_pct": 44.82,
+      "fallback_count": 0,
+      "notes": "costs=₹1063, slip=₹448"
+    },
+    {
+      "scenario_name": "sample_cov_30d",
+      "optimizer_name": "mean_variance",
+      "total_return_pct": -4.7105,
+      "maximum_drawdown_pct": 13.2149,
+      "sharpe_ratio": -1.5006,
+      "mean_turnover_pct": 25.25,
+      "fallback_count": 0,
+      "notes": "costs=₹1678, slip=₹740"
+    },
+    {
+      "scenario_name": "high_slippage_25bps",
+      "optimizer_name": "equal_weight",
+      "total_return_pct": -1.9689,
+      "maximum_drawdown_pct": 14.0206,
+      "sharpe_ratio": -0.8494,
+      "mean_turnover_pct": 44.84,
+      "fallback_count": 0,
+      "notes": "costs=₹1064, slip=₹2242"
+    },
+    {
+      "scenario_name": "high_slippage_25bps",
+      "optimizer_name": "volatility_adjusted",
+      "total_return_pct": -1.8565,
+      "maximum_drawdown_pct": 13.9786,
+      "sharpe_ratio": -0.8263,
+      "mean_turnover_pct": 44.81,
+      "fallback_count": 0,
+      "notes": "costs=₹1063, slip=₹2241"
+    },
+    {
+      "scenario_name": "high_slippage_25bps",
+      "optimizer_name": "risk_parity",
+      "total_return_pct": -1.7669,
+      "maximum_drawdown_pct": 13.9857,
+      "sharpe_ratio": -0.8056,
+      "mean_turnover_pct": 44.81,
+      "fallback_count": 0,
+      "notes": "costs=₹1063, slip=₹2241"
+    },
+    {
+      "scenario_name": "high_slippage_25bps",
+      "optimizer_name": "mean_variance",
+      "total_return_pct": -4.5851,
+      "maximum_drawdown_pct": 12.2439,
+      "sharpe_ratio": -1.5495,
+      "mean_turnover_pct": 21.95,
+      "fallback_count": 0,
+      "notes": "costs=₹1940, slip=₹4305"
+    },
+    {
+      "scenario_name": "tight_caps_cash20_ind15",
+      "optimizer_name": "equal_weight",
+      "total_return_pct": 1.2707,
+      "maximum_drawdown_pct": 6.2544,
+      "sharpe_ratio": -0.5872,
+      "mean_turnover_pct": 18.11,
+      "fallback_count": 0,
+      "notes": "costs=₹2467, slip=₹1101"
+    },
+    {
+      "scenario_name": "tight_caps_cash20_ind15",
+      "optimizer_name": "volatility_adjusted",
+      "total_return_pct": 1.0164,
+      "maximum_drawdown_pct": 6.4638,
+      "sharpe_ratio": -0.6467,
+      "mean_turnover_pct": 18.39,
+      "fallback_count": 0,
+      "notes": "costs=₹2503, slip=₹1117"
+    },
+    {
+      "scenario_name": "tight_caps_cash20_ind15",
+      "optimizer_name": "risk_parity",
+      "total_return_pct": -2.0563,
+      "maximum_drawdown_pct": 9.4653,
+      "sharpe_ratio": -1.121,
+      "mean_turnover_pct": 21.6,
+      "fallback_count": 0,
+      "notes": "costs=₹1922, slip=₹854"
+    },
+    {
+      "scenario_name": "tight_caps_cash20_ind15",
+      "optimizer_name": "mean_variance",
+      "total_return_pct": -0.8365,
+      "maximum_drawdown_pct": 8.2103,
+      "sharpe_ratio": -1.2034,
+      "mean_turnover_pct": 16.96,
+      "fallback_count": 0,
+      "notes": "costs=₹3046, slip=₹1362"
+    }
+  ],
+  "conclusions": [
+    "Sensitivity evaluated across covariance estimator/window, 5x slippage stress, and tighter concentration/cash limits."
+  ],
+  "created_at_utc": "2026-11-11T17:16:36.072948+00:00"
+}

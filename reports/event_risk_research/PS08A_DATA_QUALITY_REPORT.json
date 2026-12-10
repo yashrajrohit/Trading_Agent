@@ -1,0 +1,29 @@
+{
+  "audit_id": "DQA_97EE2E6A87",
+  "universe_mode": "CURRENT_NIFTY50_BACKFILL",
+  "start_date": "2026-04-01",
+  "end_date": "2026-08-31",
+  "eligibility_status": "ELIGIBLE_WITH_LIMITATIONS",
+  "is_survivorship_bias_free": false,
+  "total_events_audited": 435,
+  "eligible_events_count": 435,
+  "unresolved_entities_count": 0,
+  "ambiguous_entities_count": 0,
+  "high_ts_quality_count": 435,
+  "unverified_ts_count": 0,
+  "missing_ohlcv_count": 0,
+  "missing_benchmark_count": 0,
+  "session_alignment_counts": {
+    "POST_MARKET": 231,
+    "DURING_MARKET": 142,
+    "NON_TRADING_DAY": 55,
+    "PRE_MARKET": 7
+  },
+  "blocking_reasons": [],
+  "limitations": [
+    "CURRENT_UNIVERSE_SURVIVORSHIP_BIAS: Historical index membership falls back to current constituents.",
+    "DAILY_BAR_INTRADAY_UNCERTAINTY: Some announcements occurred during 09:15-15:30 IST; daily OHLCV cannot resolve intraday timing."
+  ],
+  "remediations": [],
+  "created_at_utc": "2026-11-11T16:45:52.834844+00:00"
+}

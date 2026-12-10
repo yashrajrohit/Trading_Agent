@@ -1,0 +1,4 @@
+# PS-11 Correlation & Diversification Analysis
+
+Implemented in [`StrategyCorrelationEngine`](file:///C:/TRADING AGENT/backend/strategy_intelligence/intelligence/ranking_correlation.py). Synchronizes strategy return streams strictly on common NSE dates `<= as_of_date`, excludes zero-trade / zero-variance streams cleanly (`excluded_inactive_strategies`), reuses PS-09 [`PortfolioRiskEstimator._ensure_psd`](file:///C:/TRADING AGENT/backend/portfolio_construction/risk/covariance.py#L89-L95) and [`compute_risk_contributions`](file:///C:/TRADING AGENT/backend/portfolio_construction/risk/risk_contribution.py#L21-L74), computes Pearson & Spearman matrices, 20-session rolling correlation stability, bottom-quartile stress correlations, correlation clusters (`>= 0.70`), Effective N, and Diversification Ratio.
+

@@ -1,0 +1,143 @@
+{
+  "correlation_id": "PS11COR_11BA0F7B62",
+  "as_of_date": "2026-10-30",
+  "lookback_sessions": 120,
+  "strategy_ids": [
+    "breakout",
+    "momentum",
+    "pullback",
+    "trend_following"
+  ],
+  "excluded_inactive_strategies": [
+    "mean_reversion"
+  ],
+  "pearson_matrix": [
+    [
+      1.0,
+      0.5207,
+      0.5724,
+      0.5091
+    ],
+    [
+      0.5207,
+      1.0,
+      0.4687,
+      0.6149
+    ],
+    [
+      0.5724,
+      0.4687,
+      1.0,
+      0.5808
+    ],
+    [
+      0.5091,
+      0.6149,
+      0.5808,
+      1.0
+    ]
+  ],
+  "spearman_matrix": [
+    [
+      1.0,
+      0.4586,
+      0.4388,
+      0.4953
+    ],
+    [
+      0.4586,
+      1.0,
+      0.4567,
+      0.5401
+    ],
+    [
+      0.4388,
+      0.4567,
+      1.0,
+      0.4414
+    ],
+    [
+      0.4953,
+      0.5401,
+      0.4414,
+      1.0
+    ]
+  ],
+  "pair_details": [
+    {
+      "strategy_a": "breakout",
+      "strategy_b": "momentum",
+      "pearson_corr": 0.5207,
+      "spearman_corr": 0.4586,
+      "rolling_corr_std": 0.2501,
+      "stress_corr": 0.3657,
+      "overlap_sessions": 120,
+      "warning": null
+    },
+    {
+      "strategy_a": "breakout",
+      "strategy_b": "pullback",
+      "pearson_corr": 0.5724,
+      "spearman_corr": 0.4388,
+      "rolling_corr_std": 0.3305,
+      "stress_corr": 0.2299,
+      "overlap_sessions": 120,
+      "warning": null
+    },
+    {
+      "strategy_a": "breakout",
+      "strategy_b": "trend_following",
+      "pearson_corr": 0.5091,
+      "spearman_corr": 0.4953,
+      "rolling_corr_std": 0.2347,
+      "stress_corr": 0.3012,
+      "overlap_sessions": 120,
+      "warning": null
+    },
+    {
+      "strategy_a": "momentum",
+      "strategy_b": "pullback",
+      "pearson_corr": 0.4687,
+      "spearman_corr": 0.4567,
+      "rolling_corr_std": 0.1774,
+      "stress_corr": 0.2899,
+      "overlap_sessions": 120,
+      "warning": null
+    },
+    {
+      "strategy_a": "momentum",
+      "strategy_b": "trend_following",
+      "pearson_corr": 0.6149,
+      "spearman_corr": 0.5401,
+      "rolling_corr_std": 0.24,
+      "stress_corr": 0.5569,
+      "overlap_sessions": 120,
+      "warning": null
+    },
+    {
+      "strategy_a": "pullback",
+      "strategy_b": "trend_following",
+      "pearson_corr": 0.5808,
+      "spearman_corr": 0.4414,
+      "rolling_corr_std": 0.2526,
+      "stress_corr": 0.3647,
+      "overlap_sessions": 120,
+      "warning": null
+    }
+  ],
+  "highly_correlated_clusters": [],
+  "effective_num_strategies": 4.0,
+  "diversification_ratio": 1.2332,
+  "portfolio_volatility_pct": 5.4835,
+  "marginal_risk_contributions": {
+    "pullback": 27.63,
+    "breakout": 25.68,
+    "momentum": 25.11,
+    "trend_following": 21.58
+  },
+  "diversification_breakdown_detected": false,
+  "warnings": [
+    "ZERO_VARIANCE_OR_INACTIVE_EXCLUDED:mean_reversion"
+  ],
+  "created_at_utc": "2026-11-11T19:52:57.946773+00:00"
+}

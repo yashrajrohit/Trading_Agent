@@ -1,0 +1,9 @@
+# PS-05 — Known Limitations & Scope Boundaries
+
+1. **Mark-to-Market vs Guaranteed Liquidation Value**: Paper portfolio market value and unrealized P&L reflect latest valid PS-04 marks and do not simulate full order-book depth, market impact, or guaranteed exit slippage upon hypothetical simultaneous liquidation.
+2. **Missing Sector Metadata (`Stock.sector`)**: Many NIFTY 50 rows in the existing SQLite `stocks` table currently store `Stock.industry` while `Stock.sector` is `NULL`. Per project policy, PS-05 does not blindly alias `industry` as `sector` unless explicitly supplied on `PaperPosition.sector` or `Stock.sector`; unmapped stocks are grouped cleanly under `"UNKNOWN"`.
+3. **Closed-Market Marks (`MARKET_CLOSED` / `MARKET_CLOSED_MARK`)**: Outside regular NSE session hours (09:15–15:30 IST), same-day/recent session closing quotes are marked provisional (`is_provisional=True`, `valuation_status="MARKET_CLOSED"`). Overnight gap risk until the next market open is not observable until the next session begins.
+4. **Short-History Statistical Ratios**: Sharpe ratio and annualized volatility inside `PortfolioAnalytics` require at least 11 valid historical snapshots (`>= 10` return intervals) and report `"INSUFFICIENT_HISTORY"` rather than extrapolating statistics from sparse points.
+5. **No Live Trading / Web API**: PS-05 is strictly paper-monitoring only (`CLI` + Python service/repository layer). REST API endpoints and web UI dashboards are deferred until a web framework is introduced.
+6. **PS-03 Order-Submission Freshness vs PS-04 Recording**: During offline/holiday conditions with zero live ticks, `paper_nifty50_default` holds cash-only (`0` positions) with `EMPTY_PORTFOLIO` valuation; full multi-position MTM monitoring activates automatically as simulated paper orders fill and PS-04 observations stream in.
+

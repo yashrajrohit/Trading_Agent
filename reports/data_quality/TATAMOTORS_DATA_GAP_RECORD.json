@@ -1,0 +1,13 @@
+{
+  "record_id": "DQ_GAP_TATAMOTORS_20261112",
+  "recorded_at_utc": "2026-11-12T04:38:00+05:30",
+  "symbol": "TATAMOTORS.NS",
+  "isin": "INE155A01022",
+  "universe": "NIFTY 50",
+  "status": "MISSING_PRICE_AND_INDICATOR_PARQUET",
+  "provider_checked": "yfinance",
+  "log_evidence": "logs/market_data_engine.log (2026-11-08 01:26:04): TATAMOTORS.NS: No price data returned for TATAMOTORS.NS.",
+  "root_cause": "Bundled NIFTY 50 snapshot retains TATAMOTORS.NS while Tata Motors underwent corporate demerger / symbol transition (TMPV.NS also present in stocks table without local Parquet); Yahoo Finance returned zero rows during collection.",
+  "remediation_policy": "Preserve missingness explicitly; do NOT fabricate OHLCV bars or substitute stale/proxy prices. Surfaced cleanly in PS-12 Market Overview (`49/50 local EOD`)."
+}
+

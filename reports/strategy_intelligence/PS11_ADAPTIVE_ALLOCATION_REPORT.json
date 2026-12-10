@@ -1,0 +1,220 @@
+{
+  "experiment_id": "PS11ADP_3B38F134D5",
+  "start_date": "2026-01-01",
+  "end_date": "2026-10-30",
+  "rebalance_steps": [
+    {
+      "step_date": "2026-03-02",
+      "information_cutoff_date": "2026-02-27",
+      "regime": "BEARISH",
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights": {
+        "breakout": 0.231936,
+        "momentum": 0.194183,
+        "pullback": 0.223385,
+        "trend_following": 0.300496
+      },
+      "step_turnover": 0.0,
+      "drawdown_throttled": false,
+      "reverted_to_baseline": false,
+      "step_net_return_pct": -2.24,
+      "baseline_net_return_pct": -2.52
+    },
+    {
+      "step_date": "2026-04-06",
+      "information_cutoff_date": "2026-04-02",
+      "regime": "BEARISH",
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights": {
+        "breakout": 0.227461,
+        "momentum": 0.194106,
+        "pullback": 0.217636,
+        "trend_following": 0.310797
+      },
+      "step_turnover": 0.0103,
+      "drawdown_throttled": false,
+      "reverted_to_baseline": false,
+      "step_net_return_pct": 1.43,
+      "baseline_net_return_pct": 1.34
+    },
+    {
+      "step_date": "2026-05-06",
+      "information_cutoff_date": "2026-05-05",
+      "regime": "BEARISH",
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights": {
+        "breakout": 0.224276,
+        "momentum": 0.194068,
+        "pullback": 0.217359,
+        "trend_following": 0.314297
+      },
+      "step_turnover": 0.0035,
+      "drawdown_throttled": false,
+      "reverted_to_baseline": false,
+      "step_net_return_pct": -0.85,
+      "baseline_net_return_pct": -0.92
+    },
+    {
+      "step_date": "2026-06-04",
+      "information_cutoff_date": "2026-06-03",
+      "regime": "BEARISH",
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights": {
+        "breakout": 0.220381,
+        "momentum": 0.196182,
+        "pullback": 0.218851,
+        "trend_following": 0.314587
+      },
+      "step_turnover": 0.0039,
+      "drawdown_throttled": false,
+      "reverted_to_baseline": false,
+      "step_net_return_pct": 0.08,
+      "baseline_net_return_pct": 0.08
+    },
+    {
+      "step_date": "2026-07-03",
+      "information_cutoff_date": "2026-07-02",
+      "regime": "MIXED",
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights": {
+        "breakout": 0.217254,
+        "momentum": 0.19809,
+        "pullback": 0.218196,
+        "trend_following": 0.316461
+      },
+      "step_turnover": 0.0038,
+      "drawdown_throttled": false,
+      "reverted_to_baseline": false,
+      "step_net_return_pct": -0.34,
+      "baseline_net_return_pct": -0.37
+    },
+    {
+      "step_date": "2026-07-31",
+      "information_cutoff_date": "2026-07-30",
+      "regime": "MIXED",
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights": {
+        "breakout": 0.217354,
+        "momentum": 0.202592,
+        "pullback": 0.220663,
+        "trend_following": 0.309391
+      },
+      "step_turnover": 0.0071,
+      "drawdown_throttled": false,
+      "reverted_to_baseline": false,
+      "step_net_return_pct": -0.82,
+      "baseline_net_return_pct": -0.71
+    },
+    {
+      "step_date": "2026-08-28",
+      "information_cutoff_date": "2026-08-27",
+      "regime": "MIXED",
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights": {
+        "breakout": 0.218069,
+        "momentum": 0.207049,
+        "pullback": 0.222597,
+        "trend_following": 0.302284
+      },
+      "step_turnover": 0.0071,
+      "drawdown_throttled": false,
+      "reverted_to_baseline": false,
+      "step_net_return_pct": -2.07,
+      "baseline_net_return_pct": -2.17
+    },
+    {
+      "step_date": "2026-09-28",
+      "information_cutoff_date": "2026-09-25",
+      "regime": "BEARISH",
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights": {
+        "breakout": 0.21869,
+        "momentum": 0.210414,
+        "pullback": 0.224273,
+        "trend_following": 0.296624
+      },
+      "step_turnover": 0.0057,
+      "drawdown_throttled": false,
+      "reverted_to_baseline": false,
+      "step_net_return_pct": -0.0,
+      "baseline_net_return_pct": 0.0
+    },
+    {
+      "step_date": "2026-10-28",
+      "information_cutoff_date": "2026-10-27",
+      "regime": "BEARISH",
+      "eligible_strategies": [
+        "breakout",
+        "momentum",
+        "pullback",
+        "trend_following"
+      ],
+      "frozen_weights": {
+        "breakout": 0.219097,
+        "momentum": 0.212769,
+        "pullback": 0.225453,
+        "trend_following": 0.292681
+      },
+      "step_turnover": 0.0039,
+      "drawdown_throttled": false,
+      "reverted_to_baseline": false,
+      "step_net_return_pct": -0.0,
+      "baseline_net_return_pct": 0.0
+    }
+  ],
+  "mean_turnover_per_rebalance": 0.005,
+  "weight_stability_score": 0.995,
+  "adaptive_net_return_pct": -4.76,
+  "adaptive_sharpe": -1.492,
+  "adaptive_max_drawdown_pct": 4.67,
+  "equal_weight_net_return_pct": -5.19,
+  "equal_weight_sharpe": -1.592,
+  "equal_weight_max_drawdown_pct": 4.79,
+  "estimated_rebalance_cost_inr": 61.56,
+  "conclusion": "EQUAL_WEIGHT_SUPERIOR",
+  "notes": [
+    "All weights strictly computed using dates < step_date and evaluated on subsequent unseen sessions.",
+    "Conservative adaptation applies baseline shrinkage, EMA smoothing, weight-step cap & drawdown throttling."
+  ],
+  "created_at_utc": "2026-11-11T19:52:58.163572+00:00"
+}

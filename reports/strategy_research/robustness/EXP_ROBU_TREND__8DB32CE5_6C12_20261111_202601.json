@@ -1,0 +1,151 @@
+{
+  "experiment_id": "EXP_ROBU_TREND__8DB32CE5_6C12",
+  "experiment_type": "ROBUSTNESS",
+  "strategy_id": "trend_following",
+  "strategy_version_id": "SVER_TREND_FO_76BACD05A9",
+  "experiment_config_hash": "8db32ce592ffa172",
+  "data_manifest_hash": "b4ec972c20b5417e",
+  "period": "2026-07-01..2026-08-05",
+  "random_seed": 42,
+  "eligibility_status": "ELIGIBLE_WITH_LIMITATIONS",
+  "is_survivorship_bias_free": false,
+  "universe_method": "CURRENT_UNIVERSE_FALLBACK",
+  "generated_at": "2026-11-11T20:26:01.384513+05:30",
+  "results": {
+    "robustness_id": "ROB_C353649248",
+    "experiment_id": "EXP_ROBU_TREND__8DB32CE5_6C12",
+    "run_id": "ROBRUN_451116CF2E",
+    "strategy_id": "trend_following",
+    "classification": "PARAMETER_FRAGILE",
+    "parameter_neighbors": [
+      {
+        "scenario_name": "CENTER_BASE",
+        "scenario_type": "PARAMETER_NEIGHBOR",
+        "params_or_assumptions": {
+          "trend_rsi_min": 50.0,
+          "trend_stop_atr_mult": 2.0
+        },
+        "net_pnl": -2891.63,
+        "total_return_pct": -0.29,
+        "total_trades": 17,
+        "maximum_drawdown_pct": 2.51,
+        "expectancy_inr": -170.1,
+        "profit_factor": 0.91,
+        "total_costs": 4933.59
+      },
+      {
+        "scenario_name": "NEIGHBOR_trend_min_conditions_met=3",
+        "scenario_type": "PARAMETER_NEIGHBOR",
+        "params_or_assumptions": {
+          "trend_rsi_min": 50.0,
+          "trend_stop_atr_mult": 2.0,
+          "trend_min_conditions_met": 3
+        },
+        "net_pnl": -2891.63,
+        "total_return_pct": -0.29,
+        "total_trades": 17,
+        "maximum_drawdown_pct": 2.51,
+        "expectancy_inr": -170.1,
+        "profit_factor": 0.91,
+        "total_costs": 4933.59
+      },
+      {
+        "scenario_name": "NEIGHBOR_trend_min_conditions_met=5",
+        "scenario_type": "PARAMETER_NEIGHBOR",
+        "params_or_assumptions": {
+          "trend_rsi_min": 50.0,
+          "trend_stop_atr_mult": 2.0,
+          "trend_min_conditions_met": 5
+        },
+        "net_pnl": -2891.63,
+        "total_return_pct": -0.29,
+        "total_trades": 17,
+        "maximum_drawdown_pct": 2.51,
+        "expectancy_inr": -170.1,
+        "profit_factor": 0.91,
+        "total_costs": 4933.59
+      },
+      {
+        "scenario_name": "NEIGHBOR_trend_rsi_min=45.0",
+        "scenario_type": "PARAMETER_NEIGHBOR",
+        "params_or_assumptions": {
+          "trend_rsi_min": 45.0,
+          "trend_stop_atr_mult": 2.0
+        },
+        "net_pnl": -2891.63,
+        "total_return_pct": -0.29,
+        "total_trades": 17,
+        "maximum_drawdown_pct": 2.51,
+        "expectancy_inr": -170.1,
+        "profit_factor": 0.91,
+        "total_costs": 4933.59
+      }
+    ],
+    "cost_scenarios": [
+      {
+        "scenario_name": "SLIPPAGE_0BPS",
+        "scenario_type": "COST_STRESS",
+        "params_or_assumptions": {
+          "slippage_bps": 0.0
+        },
+        "net_pnl": -1382.52,
+        "total_return_pct": -0.14,
+        "total_trades": 18,
+        "maximum_drawdown_pct": 2.47,
+        "expectancy_inr": -76.81,
+        "profit_factor": 0.95,
+        "total_costs": 3415.28
+      },
+      {
+        "scenario_name": "SLIPPAGE_20BPS",
+        "scenario_type": "COST_STRESS",
+        "params_or_assumptions": {
+          "slippage_bps": 20.0
+        },
+        "net_pnl": -7522.8,
+        "total_return_pct": -0.75,
+        "total_trades": 17,
+        "maximum_drawdown_pct": 2.68,
+        "expectancy_inr": -442.52,
+        "profit_factor": 0.77,
+        "total_costs": 9667.95
+      }
+    ],
+    "execution_scenarios": [
+      {
+        "scenario_name": "LIMIT_ORDERS_NO_MARKET_FILL",
+        "scenario_type": "EXECUTION_STRESS",
+        "params_or_assumptions": {
+          "default_entry_order_type": "LIMIT"
+        },
+        "net_pnl": 4678.7,
+        "total_return_pct": 0.47,
+        "total_trades": 22,
+        "maximum_drawdown_pct": 2.42,
+        "expectancy_inr": 212.67,
+        "profit_factor": 1.13,
+        "total_costs": 5510.959999999999
+      },
+      {
+        "scenario_name": "TIGHT_PARTICIPATION_1PCT",
+        "scenario_type": "EXECUTION_STRESS",
+        "params_or_assumptions": {
+          "max_volume_participation_rate": 0.01
+        },
+        "net_pnl": -2891.63,
+        "total_return_pct": -0.29,
+        "total_trades": 17,
+        "maximum_drawdown_pct": 2.51,
+        "expectancy_inr": -170.1,
+        "profit_factor": 0.91,
+        "total_costs": 4933.59
+      }
+    ],
+    "profitable_neighbor_fraction": 0.0,
+    "pnl_dispersion_std": 0.0,
+    "survives_high_cost_stress": false,
+    "findings": [
+      "Center configuration yielded net P&L \u20b9-2,891.63 (<= 0)."
+    ]
+  }
+}

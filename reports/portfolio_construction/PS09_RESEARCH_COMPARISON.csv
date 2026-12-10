@@ -1,0 +1,7 @@
+optimizer,total_return_pct,cagr_pct,ann_vol_pct,sharpe,max_dd_pct,mean_turnover_pct,avg_cash_pct,total_costs_inr,excess_vs_ew_pct,fallback_count
+equal_weight,-3.5871,-3.6295,6.8098,-1.3922,9.901,15.38,54.25,4042.58,0.0,0
+volatility_adjusted,-4.8307,-4.8875,8.5682,-1.2446,11.469,16.16,46.59,3494.3,-1.2436,0
+risk_parity,-4.8377,-4.8945,7.7945,-1.3773,11.3197,15.81,48.77,3769.88,-1.2506,0
+mean_variance,-3.6099,-3.6526,13.0181,-0.6829,13.4232,20.35,19.79,2231.74,-0.0228,0
+maximum_diversification,-5.8168,-5.8848,13.0543,-0.8609,14.5044,20.51,19.67,2225.64,-2.2297,0
+constrained_risk_budgeting,-4.7739,-4.83,7.8004,-1.3674,11.274,15.83,48.85,3775.14,-1.1868,0

@@ -1,0 +1,58 @@
+{
+  "experiment_id": "EXP_BASE_TREND__E1D2F3FD_14B8",
+  "experiment_type": "BASELINE",
+  "strategy_id": "trend_following",
+  "strategy_version_id": "SVER_TREND_FO_76BACD05A9",
+  "experiment_config_hash": "e1d2f3fda871aa45",
+  "data_manifest_hash": "3b87ea066c763695",
+  "period": "2026-07-01..2026-10-31",
+  "random_seed": 42,
+  "eligibility_status": "ELIGIBLE_WITH_LIMITATIONS",
+  "is_survivorship_bias_free": false,
+  "universe_method": "CURRENT_UNIVERSE_FALLBACK",
+  "generated_at": "2026-11-11T20:03:23.506016+05:30",
+  "results": {
+    "strategy_id": "trend_following",
+    "strategy_version_id": "SVER_TREND_FO_76BACD05A9",
+    "experiment_id": "EXP_BASE_TREND__E1D2F3FD_14B8",
+    "run_id": "BRUN_9EEBBD6AF4",
+    "metrics": {
+      "total_trades": 32,
+      "winning_trades": 7,
+      "losing_trades": 25,
+      "win_rate_pct": 21.88,
+      "profit_factor": 0.62,
+      "expectancy_inr": -878.38,
+      "gross_pnl": -22411.4,
+      "net_pnl": -28108.2,
+      "total_return_pct": -2.81,
+      "cagr_pct": -8.25,
+      "maximum_drawdown_pct": 4.32,
+      "sharpe_ratio": -2.195,
+      "sortino_ratio": -2.677,
+      "calmar_ratio": -1.907,
+      "avg_holding_days": 10.5,
+      "total_transaction_costs": 5696.79,
+      "total_slippage_cost": 2562.5,
+      "turnover_ratio": 5.21,
+      "average_exposure_pct": 37.44,
+      "benchmark_return_pct": -3.97,
+      "backtest_id": "BT_20260701_20261031_f2b80721",
+      "is_survivorship_bias_free": false,
+      "sample_warning": null
+    },
+    "regime_summary": [
+      {
+        "regime": "BULLISH",
+        "total_trades": 32,
+        "win_rate_pct": 21.88,
+        "net_pnl": -28108.19,
+        "expectancy": -878.38
+      }
+    ],
+    "diagnostics": [
+      "NEGATIVE_EXPECTANCY: Net P&L is \u20b9-28,108.20 (gross \u20b9-22,411.40).",
+      "SURVIVORSHIP_WARNING: Historical index membership fell back to current constituents."
+    ]
+  }
+}

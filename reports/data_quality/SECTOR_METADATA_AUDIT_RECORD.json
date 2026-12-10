@@ -1,0 +1,12 @@
+{
+  "record_id": "DQ_SECTOR_META_20261112",
+  "recorded_at_utc": "2026-11-12T04:38:00+05:30",
+  "status": "PARTIAL_METADATA_NULL_STOCK_SECTORS",
+  "stocks_total": 56,
+  "stocks_with_authoritative_sector": 0,
+  "stocks_with_nse_industry": 56,
+  "company_fundamentals_with_yfinance_sector": 5,
+  "company_fundamentals_symbols": ["RELIANCE.NS", "TCS.NS", "INFY.NS", "HDFCBANK.NS", "ICICIBANK.NS"],
+  "remediation_policy": "Preserve NULL values in stocks.sector without inferring from ticker names. Enforce INCOMPLETE_SECTOR_VALIDATION soft warnings in PS-09 PortfolioConstraintEngine (`max_sector_weight_pct.passed = False` when any active position lacks authoritative sector) and surface warning in PS-12 Overview."
+}
+

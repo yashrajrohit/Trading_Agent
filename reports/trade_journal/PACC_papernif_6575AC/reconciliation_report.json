@@ -1,0 +1,17 @@
+{
+  "check_id": "JRECON_48E5BFB964",
+  "account_id": "PACC_papernif_6575AC",
+  "checked_at": "2026-11-11T17:28:22.001568+05:30",
+  "status": "CLEAN",
+  "journal_entries_count": 0,
+  "source_orders_count": 0,
+  "source_fills_count": 0,
+  "journal_filled_qty_total": 0,
+  "source_filled_qty_total": 0,
+  "journal_net_realized_pnl_total": 0.0,
+  "ps03_account_realized_pnl": 0.0,
+  "pnl_diff_inr": 0.0,
+  "discrepancies": [],
+  "read_only_confirmed": true,
+  "summary": "CLEAN: Journal orders, fills, quantities, open positions, and realized P&L match PS-03 identically."
+}
